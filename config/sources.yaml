@@ -76,14 +76,16 @@ sources:
     au_filter: false
 
   # Government notice pages: links on the page whose text matches `match`.
+  # ID Support NSW and OAIC return 403 to GitHub's servers (bot protection),
+  # so they are off. Their notices still arrive via Google News coverage.
   - name: ID Support NSW
     type: html_links
-    enabled: true
+    enabled: false
     url: https://www.nsw.gov.au/id-support-nsw/data-breach-announcements
     match: 'breach|incident|cyber'
   - name: OAIC
     type: html_links
-    enabled: true
+    enabled: false
     url: https://www.oaic.gov.au/news/media-centre
     match: 'breach|incident|cyber'
 

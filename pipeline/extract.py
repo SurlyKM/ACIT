@@ -10,7 +10,8 @@ import re
 
 import anthropic
 
-MODEL = os.environ.get("LLM_MODEL", "claude-haiku-5-5")
+# `or` (not a get() default) because GitHub passes an unset variable as an empty string.
+MODEL = os.environ.get("LLM_MODEL") or "claude-haiku-5-5"
 
 SECTORS = ["Retail", "Health", "Government", "Finance", "Education", "Technology",
            "Telecommunications", "Logistics", "Travel and hospitality", "Energy and utilities",
@@ -69,7 +70,10 @@ _client = None
 def client():
     global _client
     if _client is None:
-        _client = anthropic.Anthropic(api_key=os.environ["LLM_API_KEY"])
+        key = os.environ.get("LLM_API_KEY")
+        if not key:
+            raise SystemExit("LLM_API_KEY is not set: add it under Settings > Secrets and variables > Actions")
+        _client = anthropic.Anthropic(api_key=key, max_retries=4)
     return _client
 
 
@@ -132,7 +136,11 @@ def extract_tracker(item, start, chunk_chars=24000):
     text, results = item["text"], []
     for pos in range(0, len(text), chunk_chars - 1500):  # small overlap between chunks
         chunk = text[pos: pos + chunk_chars]
-        out = _ask(TRACKER_PROMPT.replace("{start}", start), chunk, max_tokens=8000)
+        try:
+            out = _ask(TRACKER_PROMPT.replace("{start}", start), chunk, max_tokens=8000)
+        except anthropic.APIError as exc:  # skip this chunk, keep the rest
+            print(f"  tracker chunk failed: {exc}", flush=True)
+            continue
         for raw in out.get("incidents", []):
             inc = _clean(raw)
             if inc:  # keep only URLs that really appear on the page

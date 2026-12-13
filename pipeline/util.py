@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import time
 import unicodedata
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -25,11 +26,17 @@ def load_config():
         return yaml.safe_load(fh)
 
 
-def http_get(url, timeout=25):
-    """GET with a browser-ish user agent. Raises on HTTP errors."""
-    resp = SESSION.get(url, timeout=timeout)
-    resp.raise_for_status()
-    return resp
+def http_get(url, timeout=25, retries=2):
+    """GET with a browser-ish user agent. Backs off and retries on 429/503
+    (rate limiting), honouring Retry-After up to 30s. Raises on other errors."""
+    for attempt in range(retries + 1):
+        resp = SESSION.get(url, timeout=timeout)
+        if resp.status_code in (429, 503) and attempt < retries:
+            wait = resp.headers.get("Retry-After", "")
+            time.sleep(min(30, int(wait)) if wait.isdigit() else 10 * (attempt + 1))
+            continue
+        resp.raise_for_status()
+        return resp
 
 
 def read_json(path, default):

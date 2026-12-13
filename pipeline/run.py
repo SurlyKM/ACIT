@@ -103,7 +103,13 @@ def main():
     # ---- Trackers: every incident with the ORIGINAL links the tracker cites.
     for tr in trackers:
         log(f"Reading tracker {tr['title']}")
-        found = extract.extract_tracker(tr, settings["start_date"])
+        try:
+            found = extract.extract_tracker(tr, settings["start_date"])
+        except Exception as exc:  # one bad tracker never stops the run
+            log(f"  tracker failed: {exc}")
+            state["tracker_hashes"].pop(tr["url"], None)  # so it is retried next run
+            continue
+        log(f"  {len(found)} incidents found")
 
         def tracker_sources(inc, tr=tr):
             srcs = [{"url": u, "outlet": outlet_for(u), "title": f"{inc['organisation']}: original source",
