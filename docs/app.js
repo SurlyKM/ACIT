@@ -74,19 +74,21 @@
         <span class="val">${esc(r.display || r.value)}</span></button>`).join('') + '</div>' + (opts.note ? `<p class="note">${opts.note}</p>` : '');
   }
 
+  const LAST = new Set(['Other', 'other', 'Unknown']);
   function countBy(list, fn) {
     const m = new Map();
     list.forEach((i) => [].concat(fn(i)).filter((k) => k != null && k !== '').forEach((k) => m.set(k, (m.get(k) || 0) + 1)));
-    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+    // Biggest first, but Other / Unknown always sit at the bottom.
+    return [...m.entries()].sort((a, b) => (LAST.has(a[0]) - LAST.has(b[0])) || b[1] - a[1]);
   }
 
   function vbars(items, key, axis) {
     const max = Math.max(...items.map((b) => b.n), 1);
-    return `<div class="vbars">${items.map((b) => `
+    return `<div class="scroll-x"><div class="vbars${items.length > 9 ? ' many' : ''}" style="--bars:${items.length}">${items.map((b) => `
       <button type="button" class="vbar${b.hot ? ' hot' : ''}${F[key] === b.key ? ' on' : ''}" data-f="${key}" data-v="${esc(b.key)}"
         data-tip="${esc(b.tip)}" aria-label="${esc(b.tip)}. Filter to these">
         <span class="n">${b.n || ''}</span><span class="col" style="height:${(b.n / max) * 82}%"></span></button>`).join('')}</div>
-      <div class="axis">${axis.map((a) => `<span>${esc(a)}</span>`).join('')}</div>`;
+      <div class="axis${items.length > 9 ? ' many' : ''}" style="--bars:${items.length}">${axis.map((a) => `<span>${esc(a)}</span>`).join('')}</div></div>`;
   }
 
   // ---------------------------------------------------------------- panels
@@ -98,12 +100,15 @@
     const tiles = [
       { v: L.length, l: 'incidents in view', act: null },
       { v: fmtNum(recs), l: 'records reported exposed (at least)', act: null },
-      { v: pct(viaSupplier, L.length), l: `via a supplier (${viaSupplier})`, act: ['supplier', '*'] },
+      { v: viaSupplier ? pct(viaSupplier, L.length) : 0, l: `via a supplier (${viaSupplier})`, act: ['supplier', '*'] },
       { v: L.filter((i) => i.data_confirmed_taken === true).length, l: 'data confirmed taken', act: ['taken', 'taken'] },
       { v: L.filter((i) => i.sources.some((s) => s.primary)).length, l: 'backed by a primary source', act: ['primary', true] },
       { v: L.filter((i) => i.asx_listed === true).length, l: 'ASX-listed victims', act: ['asx', true] },
     ];
-    $('#kpis').innerHTML = tiles.map((t) => t.act
+    tiles.forEach((t) => { if (t.act && (t.v === 0 || t.v === '0%')) { t.none = true; t.act = null; } });
+    $('#kpis').innerHTML = tiles.map((t) => t.none
+      ? `<div class="kpi" style="cursor:default"><span class="v none">None yet</span><span class="l">${esc(t.l.replace(/ \(0\)$/, ''))} in this view</span></div>`
+      : t.act
       ? `<button type="button" class="kpi" data-f="${t.act[0]}" data-v="${esc(String(t.act[1]))}" aria-label="${esc(t.v + ' ' + t.l)}. Filter to these"><span class="v">${esc(t.v)}</span><span class="l">${esc(t.l)}</span></button>`
       : `<div class="kpi" style="cursor:default"><span class="v">${esc(t.v)}</span><span class="l">${esc(t.l)}</span></div>`).join('');
     const pop = (META.population && META.population.value) || 0;
@@ -169,8 +174,9 @@
     const parts = [['taken', 'Data confirmed taken', 'var(--hot)'], ['not', 'Disrupted, no data taken', 'var(--accent)'], ['unknown', 'Not yet known', 'var(--neutral)']]
       .map(([k, l, c]) => ({ k, l, c, n: L.filter((i) => takenKey(i) === k).length }));
     const tot = L.length || 1;
-    return `<div class="stack" role="group" aria-label="Outcome split">${parts.filter((p) => p.n).map((p) =>
-      `<button type="button" data-f="taken" data-v="${p.k}" style="flex:${p.n};background:${p.c}" data-tip="${p.l}: ${p.n}" aria-label="${p.l}: ${p.n}. Filter to these"></button>`).join('')}</div>
+    // The bar is a picture; the legend rows below are the (full-size) tap targets.
+    return `<div class="stack" aria-hidden="true">${parts.filter((p) => p.n).map((p) =>
+      `<span style="flex:${p.n};background:${p.c}" data-tip="${p.l}: ${p.n}"></span>`).join('')}</div>
       <div class="legend">${parts.map((p) => `<button type="button" data-f="taken" data-v="${p.k}"><span class="sw" style="background:${p.c}"></span>${p.l}: <b>${p.n}</b> (${pct(p.n, tot)})</button>`).join('')}</div>`;
   };
 
@@ -198,6 +204,7 @@
 
   P.asx = (L) => {
     const listed = L.filter((i) => i.asx_listed === true);
+    if (!listed.length) return '<p class="empty">No ASX-listed companies in this view.</p>';
     return `<button type="button" class="kpi" data-f="asx" data-v="true" style="width:100%" aria-label="${listed.length} ASX-listed victims. Filter to these">
       <span class="v">${listed.length}</span><span class="l">${pct(listed.length, L.length)} of incidents hit an ASX-listed company</span></button>
       <p class="note">${listed.slice(0, 8).map((i) => esc(i.organisation)).join(', ')}${listed.length > 8 ? '…' : ''}</p>`;
@@ -261,33 +268,33 @@
     if (!all.length) return '<p class="empty">No supplier or parent links in this view.</p>';
     const multi = all.filter((h) => h.victims.size > 1).slice(0, 6), single = all.filter((h) => h.victims.size === 1).slice(0, 10);
     const trunc = (s, n = 18) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
-    const W = 380, cw = 190, ch = 190, rowsMulti = Math.ceil(multi.length / 2), pairH = 50;
+    const W = 380, cw = 190, ch = 200, rowsMulti = Math.ceil(multi.length / 2), pairH = 58;
     const H = rowsMulti * ch + Math.ceil(single.length / 2) * pairH + 8;
     let edges = '', nodes = '';
     const vnode = (v, x, y, below) => {
       const real = !String(v.id).startsWith('rel:');
       return `<g class="node" ${real ? `tabindex="0" role="button" data-f="org" data-v="${esc(v.id)}" aria-label="${esc(v.organisation)}. Filter to this incident"` : ''} data-tip="${esc(v.organisation)}">
-        <circle class="victim" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/><text x="${x.toFixed(1)}" y="${(y + (below ? 18 : -10)).toFixed(1)}" text-anchor="middle">${esc(trunc(v.organisation))}</text></g>`;
+        <circle class="hit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="26"/><circle class="victim" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/><text x="${x.toFixed(1)}" y="${(y + (below ? 18 : -10)).toFixed(1)}" text-anchor="middle">${esc(trunc(v.organisation))}</text></g>`;
     };
     const hnode = (h, x, y, r, lx, ly, anchor) => `<g class="node" tabindex="0" role="button" data-f="supplier" data-v="${esc(h.name)}" data-tip="${esc(h.name)}: linked to ${h.victims.size}" aria-label="${esc(h.name)}, linked to ${h.victims.size}. Filter to these">
-        <circle class="${h.kind}" cx="${x}" cy="${y}" r="${r}"/><text x="${lx}" y="${ly}" text-anchor="${anchor}" font-weight="700">${esc(trunc(h.name, anchor === 'middle' ? 26 : 16))}</text></g>`;
+        <circle class="hit" cx="${x}" cy="${y}" r="26"/><circle class="${h.kind}" cx="${x}" cy="${y}" r="${r}"/><text x="${lx}" y="${ly}" text-anchor="${anchor}" font-weight="700">${esc(trunc(h.name, anchor === 'middle' ? 26 : 16))}</text></g>`;
     multi.forEach((h, k) => {
       const cx = (k % 2) * cw + cw / 2, cy = Math.floor(k / 2) * ch + ch / 2 + 8;
       const vs = [...h.victims.values()].slice(0, 6);
       vs.forEach((v, j) => {
-        const a = (Math.PI * 2 * j) / vs.length - Math.PI / 2 + Math.PI / vs.length, x = cx + Math.cos(a) * 56, y = cy + Math.sin(a) * 56;
+        const a = (Math.PI * 2 * j) / vs.length - Math.PI / 2 + Math.PI / vs.length, x = cx + Math.cos(a) * 60, y = cy + Math.sin(a) * 60;
         edges += `<line class="edge" x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
         nodes += vnode(v, x, y, Math.sin(a) >= 0);
       });
-      nodes += hnode(h, cx, cy, 10 + Math.min(6, h.victims.size), cx, cy - 78, 'middle');
+      nodes += hnode(h, cx, cy, 10 + Math.min(6, h.victims.size), cx, cy - 84, 'middle');
     });
     single.forEach((h, k) => {
-      const y = rowsMulti * ch + Math.floor(k / 2) * pairH + 22, x0 = (k % 2) * cw + 14, x1 = x0 + cw - 32;
+      const y = rowsMulti * ch + Math.floor(k / 2) * pairH + 26, x0 = (k % 2) * cw + 26, x1 = x0 + cw - 52;
       const v = [...h.victims.values()][0];
       edges += `<line class="edge" x1="${x0}" y1="${y}" x2="${x1}" y2="${y}"/>`;
       const real = !String(v.id).startsWith('rel:');
       nodes += hnode(h, x0, y, 7, x0 - 6, y - 12, 'start') + `<g class="node" ${real ? `tabindex="0" role="button" data-f="org" data-v="${esc(v.id)}" aria-label="${esc(v.organisation)}. Filter to this incident"` : ''} data-tip="${esc(v.organisation)}">
-        <circle class="victim" cx="${x1}" cy="${y}" r="6"/><text x="${x1 + 6}" y="${y + 19}" text-anchor="end">${esc(trunc(v.organisation, 22))}</text></g>`;
+        <circle class="hit" cx="${x1}" cy="${y}" r="26"/><circle class="victim" cx="${x1}" cy="${y}" r="6"/><text x="${x1 + 6}" y="${y + 19}" text-anchor="end">${esc(trunc(v.organisation, 22))}</text></g>`;
     });
     return `<div class="graph"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Network of incidents linked through shared suppliers and parent companies">${edges}${nodes}</svg></div>
       <div class="legend" style="flex-direction:row;flex-wrap:wrap;gap:12px;margin-top:6px"><span><span class="sw" style="display:inline-block;background:var(--neutral)"></span> Supplier</span>
@@ -408,7 +415,12 @@
   if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 
   // ---------------------------------------------------------------- boot
-  const normalise = (i) => Object.assign({ related_organisations: [], third_parties: [], attack_types: [], data_types: [], threat_actors: [], ransom_demands: [], sources: [] }, i);
+  const normalise = (raw) => {
+    const i = Object.assign({ related_organisations: [], third_parties: [], attack_types: [], data_types: [], threat_actors: [], ransom_demands: [], sources: [] }, raw);
+    if (i.attack_types.length > 1) i.attack_types = i.attack_types.filter((t) => t !== 'Other');
+    if (i.data_types.length > 1) i.data_types = i.data_types.filter((t) => t !== 'other');
+    return i;
+  };
 
   async function load() {
     const get = async (u) => (await fetch(u, { cache: 'no-cache' })).json();

@@ -14,6 +14,7 @@ settings:
 
 # Domains treated as primary sources (the organisation, a regulator or the ASX).
 primary_domains:
+  - cdn-api.markitdigital.com   # where ASX announcement PDFs are served
   - announcements.asx.com.au
   - asx.com.au
   - gov.au            # matches any *.gov.au
@@ -52,6 +53,13 @@ sources:
       - 'council "cyber" incident NSW OR Victoria OR Queensland {window}'
       - 'ransomware Australia {window}'
       - 'DDoS Australia {window}'
+
+  # ASX market announcements (primary sources). Headlines matching `match` are
+  # kept and the announcement PDF is read. The feed reaches back ~3 weeks.
+  - name: ASX announcements
+    type: asx
+    enabled: true
+    match: 'cyber|ransomware|unauthori[sz]ed access|data breach|hack'
 
   # Plain RSS feeds. International feeds are filtered with au_keywords.
   - name: The Record

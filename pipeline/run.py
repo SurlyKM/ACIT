@@ -70,7 +70,8 @@ def main():
         fresh.append(it)
 
     trackers = [i for i in fresh if i["kind"] == "tracker"]
-    articles = sorted((i for i in fresh if i["kind"] == "article"), key=lambda i: i["published"], reverse=True)
+    # Primary sources (ASX) first so they're never the ones deferred, then newest first.
+    articles = sorted((i for i in fresh if i["kind"] == "article"), key=lambda i: (bool(i.get("primary")), i["published"]), reverse=True)
     cap = int(settings["max_items_per_run"]) * (4 if args.mode == "seed" else 1)
     deferred = max(0, len(articles) - cap)
     articles = articles[:cap]  # the rest stay unseen and are picked up next run
@@ -124,19 +125,30 @@ def main():
 
     # ---- Articles.
     for n, it in enumerate(articles, 1):
-        body = fetch.article_text(it["url"]) if it.get("fetchable") else ""
+        google_url = None
+        if "news.google.com" in it["url"]:
+            real = fetch.decode_google(it["url"])
+            if real:
+                google_url, it["url"], it["fetchable"] = it["url"], real, True
+                if canonical_url(real) in state["urls"]:  # already read via another feed
+                    state["urls"][canonical_url(google_url)] = it["published"]
+                    stats["duplicates_skipped"] += 1
+                    continue
+        body = fetch.article_text(it["url"], kind=it["fetchable"]) if it.get("fetchable") else ""
         try:
             found = extract.extract_article(it, body)
         except Exception as exc:
             log(f"  extract failed for {it['url']}: {exc}")
             continue  # not marked seen, so it is retried next run
-        primary = is_primary_domain(it["url"], primary_domains)
+        primary = it.get("primary") or is_primary_domain(it["url"], primary_domains)
 
         def article_source(inc, it=it, primary=primary):
             return [{"url": it["url"], "outlet": it["outlet"], "title": it["title"][:200],
                      "date": it["published"], "primary": primary or inc["official_statement"]}]
         absorb(found, article_source, it["published"])
         state["urls"][canonical_url(it["url"])] = it["published"]
+        if google_url:
+            state["urls"][canonical_url(google_url)] = it["published"]
         state["titles"][title_key(it["title"])] = it["published"]
         stats["articles_processed"] += 1
         if n % 10 == 0:

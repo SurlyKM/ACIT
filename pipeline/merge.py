@@ -47,6 +47,13 @@ def find_match(new, incidents, window_days, aliases, tie_breaker=None):
     return None
 
 
+def _drop_other(rec):
+    """'Other' is only kept when nothing more specific is known."""
+    for field, other in (("attack_types", "Other"), ("data_types", "other")):
+        if len(rec[field]) > 1 and other in rec[field]:
+            rec[field].remove(other)
+
+
 def _min_date(a, b):
     vals = [v for v in (a, b) if v]
     return min(vals) if vals else None
@@ -101,6 +108,7 @@ def merge_into(rec, new, source, aliases):
         for v in many:
             if v and v not in rec[field]:
                 rec[field].append(v)
+    _drop_other(rec)
     # The largest reported figure wins: early reports often understate.
     if new["records_affected"] and (rec["records_affected"] or 0) < new["records_affected"]:
         rec["records_affected"] = new["records_affected"]

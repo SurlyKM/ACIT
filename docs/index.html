@@ -13,12 +13,12 @@
 <meta name="apple-mobile-web-app-title" content="AU Incidents">
 <link rel="stylesheet" href="styles.css">
 <script>
-  // Pick the theme before first paint so there is no flash. Saved choice wins,
-  // otherwise Xmas in December and Newsroom the rest of the year.
+  // Pick the theme before first paint so there is no flash. A saved choice wins,
+  // otherwise Newsroom. Xmas is opt-in from the toggle.
   (function () {
     var t = null;
     try { t = localStorage.getItem('theme'); } catch (e) {}
-    if (t !== 'news' && t !== 'xmas') t = new Date().getMonth() === 11 ? 'xmas' : 'news';
+    if (t !== 'news' && t !== 'xmas') t = 'news';
     document.documentElement.setAttribute('data-theme', t);
   })();
 </script>
@@ -63,6 +63,7 @@
   </details>
 
   <main>
+    <div class="top">
     <section class="hero xmas-only" aria-label="Headline figure">
       <p class="hero-label">Records reported exposed in this view</p>
       <p class="hero-num" data-hero>…</p>
@@ -70,6 +71,7 @@
     </section>
 
     <section class="kpis" id="kpis" aria-label="Key figures"></section>
+    </div>
 
     <h2 class="section-title">The scale</h2>
     <div class="grid">

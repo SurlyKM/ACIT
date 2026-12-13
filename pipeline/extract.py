@@ -23,14 +23,15 @@ DATA_TYPES = ["name", "contact", "dob", "address", "financial", "health", "id_do
 STATES = ["NSW", "VIC", "QLD", "WA", "SA", "TAS", "ACT", "NT", "National", "Unknown"]
 
 FIELDS = f"""Each incident is a JSON object with exactly these keys:
-- organisation: the victim organisation's usual name (e.g. "Woolworths Group")
+- organisation: the victim organisation's usual name (e.g. "Woolworths Group"). It MUST be named in the text.
+  If the victim is not named (e.g. "a big four bank", "a Queensland department"), leave that incident out.
 - parent_organisation: owner if it is a subsidiary or brand, else null
 - related_organisations: other victims affected by the SAME event (list, may be empty)
 - third_party: name of the supplier or platform the attacker came through, else null
 - sector: one of {SECTORS}
 - government_level: "Federal", "State" or "Local" for a government body, else null
 - state: one of {STATES} (where the organisation is based; National for nationwide brands)
-- attack_type: one of {ATTACK_TYPES} (Third party when it came via a supplier)
+- attack_type: one of {ATTACK_TYPES} (Third party when it came via a supplier). Use Other only if nothing else fits.
 - data_types: list from {DATA_TYPES}, only types the text says were exposed
 - records_affected: integer number of people or records exposed if stated, else null
 - detected_date: YYYY-MM-DD when the organisation detected it, if stated, else null
@@ -41,7 +42,9 @@ FIELDS = f"""Each incident is a JSON object with exactly these keys:
 - data_for_sale: true if stolen data is reported as listed for sale or leaked, else false
 - asx_listed: true if the victim is an ASX-listed company, false if clearly not, else null
 - official_statement: true if THIS text is the organisation's, a regulator's or the ASX's own statement
-- summary: at most 30 words in your OWN words (never copied sentences), plain facts only"""
+- summary: at most 30 words in your OWN words (never copied sentences): what happened, to whom, what was
+  affected. State facts directly. NEVER mention the headline, article, snippet, reporting or missing text
+  (no "a headline says", "the article text was unavailable", "details are unknown")."""
 
 ARTICLE_PROMPT = f"""You extract cyber security incident facts for an Australian incident tracker.
 Read the article and return ONLY JSON: {{"incidents": [ ... ]}}.
@@ -49,7 +52,8 @@ Include an incident only if an organisation in Australia (or its Australian cust
 was affected by a cyber attack, breach or cyber-caused outage. Scam warnings, opinion pieces,
 general statistics and incidents with no Australian victim return {{"incidents": []}}.
 A roundup article that lists several incidents returns one object per incident.
-Use only facts in the text. Do not guess numbers or dates.
+Use only facts in the text. Do not guess numbers or dates. If only a headline is available, extract what
+the headline itself states and leave the rest null.
 {FIELDS}"""
 
 TRACKER_PROMPT = f"""You extract cyber security incidents from a page that lists many Australian incidents.
@@ -83,19 +87,28 @@ def _ask(system, user, max_tokens=4000):
         messages=[{"role": "user", "content": user}],
     )
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+    if msg.stop_reason == "max_tokens":
+        print(f"  model output cut off at {max_tokens} tokens: use smaller chunks", flush=True)
     match = re.search(r"\{.*\}", text, re.S)
     if not match:
         return {}
     try:
         return json.loads(match.group(0))
     except json.JSONDecodeError:
+        print("  could not parse model output as JSON", flush=True)
         return {}
+
+
+UNNAMED = re.compile(r"\b(unknown|unnamed|unidentified|not named|undisclosed|anonymous)\b|^(an?|the|one of)\b", re.I)
+META_TALK = re.compile(r"\b(headline|article( text| body)?|snippet|the report(ing)?)\b[^.]*\.?\s*", re.I)
 
 
 def _clean(inc):
     """Clamp every field to the allowed shape so bad model output can't break the page."""
     if not isinstance(inc, dict) or not str(inc.get("organisation") or "").strip():
         return None
+    if UNNAMED.search(str(inc["organisation"]).strip()):
+        return None  # unnamed victims are almost always a named incident seen elsewhere
     pick = lambda v, allowed, default: v if v in allowed else default
     try:
         records = int(inc.get("records_affected")) if inc.get("records_affected") not in (None, "") else None
@@ -120,9 +133,16 @@ def _clean(inc):
         "data_for_sale": inc.get("data_for_sale") is True,
         "asx_listed": inc.get("asx_listed") if isinstance(inc.get("asx_listed"), bool) else None,
         "official_statement": inc.get("official_statement") is True,
-        "summary": re.sub(r"\s+", " ", str(inc.get("summary") or "")).strip()[:260],
+        "summary": _tidy_summary(inc.get("summary")),
         "source_urls": [u for u in (inc.get("source_urls") or []) if isinstance(u, str) and u.startswith("http")],
     }
+
+
+def _tidy_summary(text):
+    """Belt and braces: drop any sentence that talks about the source instead of the incident."""
+    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    kept = [s for s in re.split(r"(?<=[.!?])\s+", text) if s and not META_TALK.search(s)]
+    return " ".join(kept)[:260] or text[:260]
 
 
 def extract_article(item, body_text):
@@ -132,12 +152,14 @@ def extract_article(item, body_text):
     return [c for c in (_clean(i) for i in out.get("incidents", [])) if c]
 
 
-def extract_tracker(item, start, chunk_chars=24000):
+def extract_tracker(item, start, chunk_chars=8000):
+    # Small chunks: a tracker lists dozens of incidents and one answer per chunk
+    # must fit in max_tokens, or the JSON is cut off and the whole chunk is lost.
     text, results = item["text"], []
-    for pos in range(0, len(text), chunk_chars - 1500):  # small overlap between chunks
+    for pos in range(0, len(text), chunk_chars - 800):  # small overlap between chunks
         chunk = text[pos: pos + chunk_chars]
         try:
-            out = _ask(TRACKER_PROMPT.replace("{start}", start), chunk, max_tokens=8000)
+            out = _ask(TRACKER_PROMPT.replace("{start}", start), chunk, max_tokens=12000)
         except anthropic.APIError as exc:  # skip this chunk, keep the rest
             print(f"  tracker chunk failed: {exc}", flush=True)
             continue

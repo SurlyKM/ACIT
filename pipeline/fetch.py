@@ -18,6 +18,8 @@ from bs4 import BeautifulSoup
 from .util import domain_of, http_get, parse_day, today
 
 GN_URL = "https://news.google.com/rss/search?q={q}&hl=en-AU&gl=AU&ceid=AU:en"
+ASX_LIST = "https://asx.api.markitdigital.com/asx-research/1.0/markets/announcements?page={p}&itemsPerPage=100"
+ASX_FILE = "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/{key}"
 
 
 def _strip_html(html):
@@ -61,6 +63,43 @@ def fetch_google_news(src, mode, start):
                     "source": src["name"], "kind": "article", "fetchable": False,
                 })
     return items
+
+
+def fetch_asx(src, mode, start):
+    """ASX market announcements, newest first. The feed reaches back about three
+    weeks (10,000 items), so daily runs read a few pages and seed reads them all.
+    Only headlines matching the cyber pattern are kept; each links to the PDF."""
+    pattern = re.compile(src.get("match", r"cyber|ransomware|unauthori[sz]ed access|data breach|hack"), re.I)
+    stop = (today() - timedelta(days=3)) if mode != "seed" else start
+    items = []
+    for page in range(100):
+        rows = (http_get(ASX_LIST.format(p=page)).json().get("data") or {}).get("items") or []
+        if not rows:
+            break
+        for r in rows:
+            if not pattern.search(r.get("headline", "")):
+                continue
+            name = ((r.get("companyInfo") or [{}])[0].get("displayName") or r.get("symbol", "")).title()
+            items.append({
+                "url": ASX_FILE.format(key=r["documentKey"]), "title": f"{name} ({r.get('symbol')}): {r['headline']}",
+                "outlet": "ASX announcement", "published": r["date"][:10], "snippet": "",
+                "source": src["name"], "kind": "article", "fetchable": "pdf", "primary": True,
+            })
+        if parse_day(rows[-1]["date"]) < stop:
+            break
+    return items
+
+
+def decode_google(url):
+    """Google News RSS links are redirect pages. Turn one into the publisher's real
+    URL so links on the site go straight to the story and the article body can be read.
+    Returns None if it can't be decoded (the Google link is then kept)."""
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        res = gnewsdecoder(url, interval=1)
+        return res.get("decoded_url") if res.get("status") else None
+    except Exception:
+        return None
 
 
 def fetch_rss(src, mode, start, au_keywords):
@@ -128,9 +167,18 @@ def fetch_tracker(src, mode, start, state):
     }]
 
 
-def article_text(url, limit=6000):
-    """Readable paragraph text of an article, used ONLY as model input and
+def article_text(url, limit=6000, kind=True):
+    """Readable text of an article (or an ASX PDF), used ONLY as model input and
     never stored or republished."""
+    if kind == "pdf":
+        try:
+            from io import BytesIO
+            from pypdf import PdfReader
+            reader = PdfReader(BytesIO(http_get(url, timeout=30).content))
+            text = " ".join((p.extract_text() or "") for p in reader.pages[:3])
+            return re.sub(r"\s+", " ", text)[:limit]
+        except Exception:
+            return ""
     try:
         soup = BeautifulSoup(http_get(url, timeout=20).text, "html.parser")
     except Exception:
@@ -150,6 +198,8 @@ def collect(config, mode, state, log):
             kind = src["type"]
             if kind == "google_news":
                 got = fetch_google_news(src, mode, start)
+            elif kind == "asx":
+                got = fetch_asx(src, mode, start)
             elif kind == "rss":
                 got = fetch_rss(src, mode, start, au_kw)
             elif kind == "html_links":
