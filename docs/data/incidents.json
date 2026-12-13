@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-13T09:35:28+00:00",
+  "updated": "2026-12-13T10:14:11+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,16 +8,16 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 71,
-  "source_count": 410,
+  "incident_count": 82,
+  "source_count": 489,
   "pipeline": {
-   "articles_processed": 480,
-   "duplicates_skipped": 888
+   "articles_processed": 720,
+   "duplicates_skipped": 1692
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 1147
+    "items": 1151
    },
    "ASX announcements": {
     "ok": true,
@@ -295,7 +295,9 @@
     "energy queensland"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "Yurika"
+   ],
    "third_parties": [
     "InfoDynamics"
    ],
@@ -461,7 +463,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-11",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -1720,7 +1722,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-09",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -1761,7 +1763,9 @@
     "Data breach",
     "Ransomware"
    ],
-   "data_types": [],
+   "data_types": [
+    "other"
+   ],
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-09",
@@ -1810,7 +1814,8 @@
    "government_level": null,
    "state": "Unknown",
    "attack_types": [
-    "Data breach"
+    "Data breach",
+    "Unauthorised access"
    ],
    "data_types": [
     "other"
@@ -1822,7 +1827,7 @@
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
-   "asx_listed": null,
+   "asx_listed": false,
    "summary": "Pathology provider 4Cyte Pathology is investigating a data breach. A hacker claims laboratory data was exposed. The claim is unverified.",
    "summary_from_primary": false,
    "first_seen": "2026-12-09",
@@ -1831,6 +1836,27 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZDRnZFA1eFBkOUJ0dTVmSmNXZU4xS2VtWnZFWVBoMUhqd0N3aTZLRXl5WVdxWW9oYXFfem5xYV9vT01HY29qQk1kU1NCa2tYNV8xdzVXMHJSSWZrUS0xRldRbWdXbmNzSXdxMjhKNHg4VFNMMkgxS1FOaTV3WjF5YVI2ejN2WFZlR1JvV2ZOcXM4Q1N5Q25FdFZOclBIdVJLT2VHZ0dQY0JKakRLVEJqUjZoV3BSSWVvcTB3WldwS3M?oc=5",
      "outlet": "Cyber Daily",
      "title": "Exclusive: 4Cyte Pathology investigating data breach, hacker claims lab data exposed",
+     "date": "2026-12-09",
+     "primary": false
+    },
+    {
+     "url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed",
+     "outlet": "Cyber Daily",
+     "title": "4Cyte Pathology: original source",
+     "date": "2026-12-09",
+     "primary": false
+    },
+    {
+     "url": "https://www.ransomware.live/map/AUS",
+     "outlet": "ransomware.live",
+     "title": "4Cyte Pathology: original source",
+     "date": "2026-12-09",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
      "date": "2026-12-09",
      "primary": false
     }
@@ -1854,7 +1880,7 @@
    ],
    "data_types": [],
    "records_affected": null,
-   "detected_date": null,
+   "detected_date": "2026-12-09",
    "disclosed_date": "2026-12-08",
    "data_confirmed_taken": false,
    "threat_actors": [],
@@ -2654,6 +2680,13 @@
      "title": "Listed in breach tracker",
      "date": "2026-12-05",
      "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300",
+     "outlet": "ABC News",
+     "title": "PetSure: original source",
+     "date": "2026-12-05",
+     "primary": false
     }
    ]
   },
@@ -3432,6 +3465,13 @@
      "title": "Governments dust off Covid-era rules to restock shelves amid Woolworths cyber attack",
      "date": "2026-12-13",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOWljLWppWHZ5TUNLRnhMLTdmdTVKNTlkR0RkUVdQRmMxVk9wUFpLXzFxN2Fwd0UxM3lYNms1emVjOTFvVDJ2NmpGaGlzNGcyX2o4Zzg5X1Q4UkZiLTU0SDZIUG9Zekk3LVBqZGhzQkZHRWt0QUc5a0xCemp2QXFpUGd5RldsMHhJRUpKbGU2S25pb2F5aGtOa0c3NXdGakZfbkR1OTBNVzRVUDAxYWFJSm9qdlhQWkp5eGJucEFtV0tGbXJfV2wyajJrcVVVQnFlMlVTUDdmaFBjQ1YydTJSZUF6QndzbkpkYzhIYkVmdjJyOFNmYXVTUHVjNnVQV0dzcmIzZlBpT2E?oc=5",
+     "outlet": "The Australian",
+     "title": "Woolies’ crisis deepens as cyber attack paralyses key systems",
+     "date": "2026-12-13",
+     "primary": false
     }
    ]
   },
@@ -3726,7 +3766,7 @@
     "contact",
     "address"
    ],
-   "records_affected": null,
+   "records_affected": 28000,
    "detected_date": null,
    "disclosed_date": "2026-12-03",
    "data_confirmed_taken": true,
@@ -3826,7 +3866,8 @@
    "data_types": [
     "health",
     "financial",
-    "name"
+    "name",
+    "contact"
    ],
    "records_affected": 18000,
    "detected_date": "2026-12-01",
@@ -4270,7 +4311,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-25",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -4310,14 +4351,17 @@
    "government_level": "Federal",
    "state": "National",
    "attack_types": [
-    "Third party"
+    "Third party",
+    "Data breach"
    ],
    "data_types": [],
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-25",
    "data_confirmed_taken": null,
-   "threat_actors": [],
+   "threat_actors": [
+    "OpenAI"
+   ],
    "ransom_demands": [],
    "data_for_sale": false,
    "asx_listed": null,
@@ -4325,6 +4369,13 @@
    "summary_from_primary": false,
    "first_seen": "2026-11-25",
    "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRGJtLUJ5QlZzbzQ5N2N3TDRGc3JiNzhzNVJXbFZ5YWRTUHZDUVFTcUNFTUNYVC1XLTV2WVVhQkktUll6WkliUExLTXJTV2VUOUZQYkVzTzB5M1hlb3RiNUVCWFhnMVJaNDlhbEw3V2FNeWgtd3puY2p3YkNXZjdkaXI0X2Q2RWNkYm90bFFZWXMzVWFGdnJGZllmQl8yeERKaUd5ZnJ3?oc=5",
+     "outlet": "Region Canberra",
+     "title": "No charges against OpenAI for its data breach against Services Australia",
+     "date": "2026-11-10",
+     "primary": false
+    },
     {
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0NtcG50dGphV2tNOVJCa0N6SFNLTHNGVVdJTlg2VXI4cFFfdVNONjRpd1paSm5EZkg0MkpOZ1pSTllHYnNPeVJOUng1aXBrT3lyT2dyLUxSNld2SEdCZmhrY0htc0pvTTBwZ0xOc0FGV1hRcV9OT0x6S3ZkYzZ6SkpCUGFvaEUySkVzUmVHS0JQUzJEUDg1U0ZBS3d1TEtrbGRzWkV2OGVoQ2p4cTJWVHE3OA?oc=5",
      "outlet": "Capital Brief",
@@ -4390,7 +4441,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-23",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -4525,7 +4576,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-19",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -4713,12 +4764,13 @@
    "government_level": null,
    "state": "National",
    "attack_types": [
-    "Unauthorised access"
+    "Unauthorised access",
+    "Data breach"
    ],
    "data_types": [],
    "records_affected": null,
    "detected_date": null,
-   "disclosed_date": "2026-11-16",
+   "disclosed_date": "2026-11-15",
    "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
@@ -4728,6 +4780,76 @@
    "summary_from_primary": false,
    "first_seen": "2026-12-13",
    "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUl5NmMxS2prU1l4aDVXR3VEb2hBTkMxU0dIekRVc1FPTnpBZmdaZEZRT3NaUGd1QlhjZFBsWjRZekhaMVhvWHczdFhINXVCN0RySzVmMnhHOHZPcHdza2pUeUlyWFJuVExtblJmN3VKalBVaE1ZVzlIRjRUNHpsQ3dSM2JSYTlxRV9lSmM4NG42dGJleHpqZnpLVkRYUmlBYkp6eXdIN1oxdw?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Coles investigates cyber attack but provides little detail",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWRHdTg2WDNULXN0X1hIXzFxdXotY0NnZ3ptTnR4c0hFcjZCNlVkdEQxZkx2VkxuckI4MUNEbFhpUHAtTnFnX3RvRHVGU3dVWUpIdGd2SVJVa0doYURxWWNSS0hfOElja2ZtMjdTMHBBaUVmckRqMi0ybm8wWHdlUzVYQ3NhSkMxSFp4Ng?oc=5",
+     "outlet": "InDaily South Australia",
+     "title": "‘Shop as normal’: Coles investigates cyber attack",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdXp0LXBpNDVINFJTT3ZhLUN6Q1YwOFRVN0x0cHB3bks4dWMtaDE4V3hpUWQyTkVkejhIR1BPc2hQVFBfMXV3dmFQMVdPQTVoY1p6NEdrbHRKU1pKYUthRmRkNnBhc2RFaDhyUTAybFBDV1hyMHRvX0ppTjFXSzd1NmxDdDBLQjJI?oc=5",
+     "outlet": "The Guardian",
+     "title": "Coles investigates cyber-attack and apologises to customers",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPem44RXZPUGlzSnlCN3R6SWstZ083YmFmOE9BYjhlLWItcDMtcjlfbUJnVDB1eFBwc0ZPcHpQR0JGX0xXeUdxVWRxWmhRdkY1VU81MmhoVnByZUw3T0h2REptc1IzOVNWeS1zQzdwenotU1JXeE1EVHpRSUhfTzc5cERyYktGTHVyR3owY0ZCbGxZVzl0Sm1kMU9seVhoanl1LWcyM2dsejRZc1pXUl8w0gG0AUFVX3lxTE1hTnlpTk9LaWJMU3FpV0ZWbXkycTMxRHR3bXhNRVcyREVER1k0b2VSbjBOQ3BJekhEd2I4anFqdUxRRVJQM1Z0NnRxOEs4R2lpUWFweGVMTlNoYW9BaEJ0Y1ZDdjFpWkVLamdwS28xdldobngxellpRndocEhoSmJMQW9PUzBIS2U0bzVNQnBkaHFnSklUZndhM2pFQ1Z6TVUtRXB4T1dwMDdhcHZZS1h6V3RCaQ?oc=5",
+     "outlet": "7NEWS",
+     "title": "Supermarket giant Coles confirms it was hacked in ‘cyber security incident’",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVZGcXZUUnFONS15VmtRTXpxbGxoQXlMMU1Ya3pWempLTnpRMk41U2RZRzNOUUhNM1VESGk4SmxTUzdrXzVMMTlxbjh6RkpjZnhXZVZZZ1F1Tk4zMjJYVENXRV9ZT2VId0RFQUhxbzU3UXJBU0N0dXNxNy1fUFVVQ2ZNaTZJN3c1bWc?oc=5",
+     "outlet": "Yahoo Finance Australia",
+     "title": "Australian Shares End Lower; Coles Group Probes Cyber Security Incident",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPak9URi1UUFFzT0JqTzBZWXdmRVQxRVdoUl9JdHRGU3BMWDdNWFU4QmpfN2ZlNFprV3MwQ2c4ZkQ3Zzc2c2paeG11OWdaTEFSLXdQckpxSGd1WWhxTFQwRXRlNGZNX1Q3YkZTNUszQk9TQTViQzdoMGE0NldRVUI1SE9VZ3VOVXIzLUpoRXNmNXNSR1NvOG5RT2RDanV4QzBoUndONUo0NmNUWVpNbWFsRG1RYVU?oc=5",
+     "outlet": "Yahoo News Australia",
+     "title": "Coles investigating cyber security breach amid rise in 'incidents' overseas",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVFpyNlhVcGxoSnRheFdHZkFXa3Y2d2Y1cTFNYVlKbk1ZNUUzWngwMzYySktBdzYwOUJzTG5pSVdHV244Y0dnR01xUlBBdWp0Z0xqNnpwUzNfRlR2N0NlMWxSRFRjUF9NMXJ3TUFlWnpYcmRrMXpUaTFyUFlzUW9pdGNYR3JBakdObHExNVlUYzlaSVpRNHBIVDZHUXVNTkVGMVVrU3lR?oc=5",
+     "outlet": "The Canberra Times",
+     "title": "Coles warns customers to be vigilant after cyber attack",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vN3VYZEhnUmswbFFOUF84NkFNX3E4SnY1d0NoUEhPZGtLR2xnZURjcHRBdm02aVVlRXJSUUMzb0dlXzh4a1l1cDJueWVKdDFxMmsxM0FFWDNWYWV3M2RxaHR3eVdtbXJGREtUWV9KSE40eEQxSkE?oc=5",
+     "outlet": "BigGo Finance",
+     "title": "Coles Probes Cyber Incident, Says No Evidence Customer Data Stolen",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXJjc1lfRmNlZWREZ3hnWDItZWwyUS05ZkxpWWZ0bVdqalEtSi1ldEJTbmtsYk1MMmozdDhqd2V4RGxYbFlhcGgwN3ZqN1E4NUNYN2VFVkhJQ0N2cnpIeWk0SHFJVnJHbkhWSEFMUGljLWtxMEpGN0VuYXVYWUptd1pFZTBqWGQxSmFlbGRNakhYMEU?oc=5",
+     "outlet": "JournalArta",
+     "title": "Supermarket Giant Coles Investigating Cyber Attack, Says Shop as Normal",
+     "date": "2026-11-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRFo2QzdPMUQzRFluMGZSMnVtQUY0NnlIb2c2eGhuSUdjTEdZaS1pZzZIU1R4eFVkVkZLcUlyR2lFYVdTbUZMQ0RiTUVUMXZkblZHRDRNNWo5ZFpSc21tQVg4U2ZhbGFsRi03d1JtRm5pS1VUeTNoMnR4YW9yYnFQUm9meXdUMVh1UmZKdEYtV0FuWHBSQV9iQ1Ztbm9SRlhFTmttcUVXV3p3V1ZPd1FqdW03cVA0a19nR2NoT0JoWXFJbFU?oc=5",
+     "outlet": "Proactive financial news",
+     "title": "Coles shares hold firm despite cyber security incident",
+     "date": "2026-11-15",
+     "primary": false
+    },
     {
      "url": "https://ia.acs.org.au/article/2026/coles-launches-investigation-into-cyber-incident.html",
      "outlet": "ia.acs.org.au",
@@ -4746,6 +4868,160 @@
      "url": "https://assured.au/insights/australian-breach-tracker/",
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0MzT1pxX0phWGloVjhIWVhyV3JLOV9XcmZ1cVZRd2d2VEtWTHBwb0NmSzFwSWZBaU1XYmdUSUliZ3YybkFxNmI2MzJSVzUzd2UtMy1MdGxvRV80X09RbmhHWHFENDdTaWViSmxmdVlWT0JfRGRpT0dKTk8yWmdGY1hOQnVoTTE1S0F4UHhGd1JzOTBERlZfbVluZzVibFJ4T3J4LTRkUEg0NTN0S1dzdEVhTklkcC1sTEpiRURYbXBza3VreXNBcm1Ia3dJeEh3LUk3YmpR?oc=5",
+     "outlet": "Australian Cyber Security Magazine",
+     "title": "Coles probes cyber security incident as Woolworths customers report digital gift card fraud",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnRuLW1FUmw1Y2ZoNTkxVnpKT0hZRzVUX3A2YWZtdWR0UXhhU2N4YXlGTUJqYWljTDNQSkxLSl80N1JkUlpINUhvVFZ5M00zMXh1RW9jbG5FQl9BTjIwMXZNRTNPNUZTY1VsSTBjMzVnT0hLbHcweGUtMTJibERYU2pka1dKc1U?oc=5",
+     "outlet": "iTnews",
+     "title": "Coles Group investigating a cyber incident",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaTVkSU52TU83U0JsTkExTGx6MndIeTNWUUZ1cU1YVmdOUnBRMk43cWdId1hFQmxzSmxzQTRVQ3FmVW9kUzEwWWVyOUJMeEFWMXZGdEw4aVQwOVozaEY4c0haUGhQaGdnZzFqLVpvUkZZZTExNldTQnc4TG5hU003X0Q4ZjdzcnlwVHl5WlBvU0hBeEFIY3N4MVEzMA?oc=5",
+     "outlet": "Inside Retail Australia",
+     "title": "Coles investigating ‘cybersecurity incident’",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ1FLcUxOU3hqUnFjUXQ2WTVhRkZXeE1pNDBCQzV0ckNrdXZTZG1FbDcwNjIwQ2cyRGVscHJyOVlFM0JfYWU5WnYxWUYxeHdfVUJISWVKcVJNRmttVEMxT2tKcEdEN3VXa01tX0FJMEVNY3gxb1VhNjhpN1JRYW0zZEdmR29ZN1hZYWMwZ1NEOVFWUURLMjVmTllmbTBTNENScEg5Wk5GSEVHWkhkcTA0eHVVRTJ1MkNnd0tJVVd4TQ?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Breached! Australian supermarket giant Coles investigating cyber security incident",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGhlSW9nZXhrUDJsRHUxYmJLRFo5V3pqUWpoS0p3TXpwaG9SMXFFRmtrRXhTUGlBamNFMzZ1SHBWaDNzTGRRSkhqM0FzM0liekFKWE9XazhPZU55cTRHN25CbTBiUHI5QnhoUmMxX0pxMmJmRFprQmZHOHNqanpDd01ObnRsQ2thcUFYYlNR?oc=5",
+     "outlet": "Forbes Australia",
+     "title": "Coles investigates cyber security incident",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnJ2b0FUNUJTMnhTUG1MTmROcUFlQ1RVUVdMbVljSlVYdVNUQ3VKcnZTZzliNF80UDhaVms0RzJ3VGUzbFNxOTlvaDRZbVNwcmZzdTVEbm5qdFM0cU1kd2NtUFhRQkZXTmxreGg3SEZtUmR3WGJsbnF6ZEV5Q0c5T2hvMWhUSmN6ZzdkdzdlWlZrWjJrWjA0aDlHdmxnbTBhTk85dXBtbDJUT2VFYVQ4S2VOVdIBuAFBVV95cUxQdURfUzAzcktJVWYwU1NheG9SSndsRUJSNFFZQ3NocVZUZ2daVDlGdUd2eklfd2RWaVBYTGJ1bFNNMzdLWXQ0X2l1VVBMeHRlVXI0cGFBWTJNQVBsbUVEb21vbXFDTmF3aVEtaVQ3YXBDYVpVQmE5Y0RLcC10ZUNWUnAwYWtVak00eXpXaF9leGtqSjRUWktGbnBCUG1lWDJHMU1tTWtyOEYxdU10Z2pLYkhpTlItb2Y4?oc=5",
+     "outlet": "BleepingComputer",
+     "title": "Australian retail giant Coles investigates cybersecurity incident",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSU9KelpkdEN0TXBEZm94eWtReE5hTFRLd2dVY1ZDWHJiQ2xyZHFoVkNwVzdZOXAwbkt4clRiTlFXd3N1VG91dVJyZEp4b01IOFlCUURhRnlCc28teHoxTmNFbVp4VWhBc201dUtldmh5TWdyNTgzajBraHphMURQWmdNYTZtbGlmbG4tbG12N2VIS2lNUGJxRmJhdHJYU2xtN0V2RjVjUTVlSVU3V3ljTGR3WjVPdw?oc=5",
+     "outlet": "Retailbiz",
+     "title": "Coles investigates security incident as Australia’s cyber threats escalate",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGtfNnlDcEVOWFM5cENQRWUzM2pDRDMtdTVyeVV0LU5xZjZTeDRVZ3lVcDRzQWNqdHVpd0tlUVVSN0l1R1lUZXByOERyU1haZ1lqVm1NVElaSzkyY0F3RFdfSG42c1RxS1pQcERXcW94M2N2dThnRDNzZmNlbHZ6eHM0US1rOF9TSF9yR0I5eHlZcDUyeEkyMkhkWndOOFMtenhNcktrWXVNRkJONTJDTlBPRXVPQVBiNkNvcmVHNkt0UQ?oc=5",
+     "outlet": "Insurance Business",
+     "title": "Coles investigates cyber security incident, no data loss found",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObUtwZkFOaHdxdXdYU3N3WW5fVU5rZmo1MDdHRVVBX2FnakIyVlZjZENtZlRuWVh4bGdUNEc3Q3l6RVpldTBtUktrQjh4LUo5Tzh4aXhmSE5yM2lxcU9lWXQ0ak5wR1AtN0RpdDcyRFB3M0ZpZ2tFMGt1YU15LU44OXNxWkFRSzBvOTdYQjdyclZEYTZVcHlmR2dvMDVacFhxeVFzb1htNm1UWm9lTFlRbjFEeFB3ZnIxYm5Md1c0MWx2bkNoODJITW1ObWRyelFGcTc5Tk1QUzlSU2gtQzlXcEg2Mzk0X1kyNVUzSE04MWV5YUdGSzJNMGV1TFJPamNyMHJEOHpTeUQ2c0Qwc0Raaw?oc=5",
+     "outlet": "The Courier Mail",
+     "title": "Supermarket giant Coles hit by cyber hack",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXpFc19rczVHUHdEdjRyQ1NRNnl2andUaEV6UUdjVDUzaVR3SmtZSU5FR0VKQnpNTjd5Zm83SV9qaU1mN3ZIUXZZRGU1M1l5clpzMjNEYVFlWGo2RThRR2dleXdVSThYUjVwcmZVYUY0NVdTUTNuSmF3d1E0M3F6eHZtTXhUaklLMFE5dV8yUm9DcC1DT3E3RjhYSQ?oc=5",
+     "outlet": "Beinsure",
+     "title": "Coles supermarket cyber attack: Australia’s retailer investigates security breach",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWlpxVV9IVGNqelRFa25LVXJQcGFUeVdvdzBaaDhuMEtxUmtTRlVuSTcxbFNjTFBNeGd4QjZSWUlEVmdiUEJhblJTSFZtanRZOG54NGJKZncyMkhqU2ZYNFBldVlydUFjN3UtUVNQbzY4enBENEp0Y2d5VTN1MlBTZ0pNaUw2TmE0bENxdVpQcWtYa3pqbk1oTGk2WDV3TU01NDVQNUxpd0stc3VrbVN6ZWJpQTJqaGRrUUdPaEFsQ1pUVFFMQTlTRnI5WmN5dFdySnkybEtR?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Coles hack: Disclose early and maintain trust, expert says of supermarket’s cyber incident admission",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTZNWENCTWM0Ql9RZVdiZlR2Mk1rMVhGWXhmd3J1aXg4b2Y0bFBlOEl4eUNfcVkybzctc2NJWUJUczZhdHdpemdUOUdSVG5oazROdFVfQmlBNUlDVXoyMFR6UGRUNnlRbFNFa053QVZTN0xMemlZM1dTOHNkdWNkN2F4QXRvQVpJS2UwMUc5Z3dEZW9NblYxTU95ME8wbGtnampIekp4YVA1ZzYyMjdxZGdpdw?oc=5",
+     "outlet": "Mi-3.com.au",
+     "title": "Coles investigates cybersecurity incident, says no evidence data was compromised",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYzF0SVYxX3dwN25NMmdReV9xOXRJQlh1ZFo4UGtTdWUwbkE5andQTVJ3YldyOU5FbkJ3NDBpT0dmXzN3QW5vclBleHhzQm96eUFYRkJybWQxS3hDTUV1WVZ3Q0YybnJBcjJjRE9OY0pYVXVaTC14ZkFhOWFBb2ttUUpWcnA?oc=5",
+     "outlet": "Pickr",
+     "title": "Coles investigating \"cyber security incident\"",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTG0xS2MwUFRzQXRGWE5mb0tRQjRwYXRxRFZlcGhxU2xCM0Z0YnMtcEZrWHZqWjY3Y0E2dkVOVXBrLTl6X0lfcWFMNTFLRWVzSW1IWGdqdVQ5Njh4R1A2aUVQZU94TkI4RkNFWjdBWm92bjNqNW1UU1cxcjExaUJvY1V6TzBKNUNHTG94WVhqdw?oc=5",
+     "outlet": "Ticker News",
+     "title": "Coles probes cyber incident but says no evidence data was taken",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWFZVYjZCajluZ3llWUVnNHZXOHc3elBSeTBsSXA2dE95cDFCbG9iLXlLbWZMVjU2eTd5cVIwaTE3T1VhUm8xT05Qb0ZueExBOGVqaWhNTW5DcUEtVEE4Qm1UVEZncEswSlBtSzd0SncxME1PNEFvQS0xTk40bEd5dnBka2FjTWJuQk5wSEFOMTlaMTY4Sk9VLVVkUnFCcVpGZGRwN29CV2lMMnNkcUhDT0RBT1FHRWJCT2twbjZ0Z0lyaUxMaEhlalhPUm1vTHd4M2xXZ0RZNlpsZ25sRXBBWXFmVmJUS3h2b19ucl9raE5lRV9nNTVVWmFyNlhnYmpaelJ1TlJSdlhEN0phVkxv0gGUAkFVX3lxTE1TdHU0Q3VTbGhTY05ya2ZMbE1NeVIzVE9nT2tFdFdud1gwUFFEaWdwNEZOS0FVdEdoNUZWSWlldHFVSFItSTFqRm00czE0dFRRMnYyLWVwejgzdENHdEQyMmxFam9ETFY4ZktCWTdfZE14VUdpOXpidlYwbkNPLS1MaTg1ZEs0RE1WakZkekREajRsbS15QVplbVFrZVRVRDhHTzh6SWNtZGZGSVFTSEZGTE5aWXVJRHJXTmNYWUxMTVppSlp5Ukw5WnhBUGtwUEJPYS1obm5zSHpTamhjNVhpeHNHVWVrc0dpZG54TkFBcnlBanpfVkVjVWhZVUdDQm9ZVkxjVHZZdmhZaVZDTFU1T2ZmSA?oc=5",
+     "outlet": "News24",
+     "title": "Major supermarket chain Coles suffers cyber attack",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSjd6VndpLXlIQXY0Um5OVGlEV3hCTW9WM0E2U3dpaTUzQmFKZ05qQklsWFp4ME01Q2xVWVRoeVdwSWNVbVJ6VHlNYjUyMERmOVd3cFZ5MWNJalZ1OEhuOUFkWTB1YWZfYm1zcV9UWk1tT3ZyeDFvcVQxVnRXYXY1U3pQYTA?oc=5",
+     "outlet": "Retail World Magazine",
+     "title": "Coles investigates cybersecurity incident",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkwwNkpadjNwVHcwN2NNd0RUaDJPYlhfbndqQkZLNl9ONUdmVl9IQmh1Wl80Q3NSM3Z0NndxQm9qMm5LWDY5dnBSaFlBN1dsVnE2NTZheFQ0SDMtQzdpczA3aDJUTnU3MXNKVkFKQlBzbE5Zd0xKRWh0aHdVNmswazJYUWNGbHZ6MmE0OWdqS2lBRmdfb1VjQlh4QU1YTU5Vb0JFV3Nwam5Hd2tvU3RqLUM5ekxGMmRm?oc=5",
+     "outlet": "SBS",
+     "title": "What Coles shoppers need to know about the cyber attack on the retailer",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzhUdWdoYzlGcTd3Vk5xVng1VEdITU90VGtpQWp5SFJzSFIwcXlXczhMVk1VRXhsYzd6VGIxd0ExaUJidUkxenRQY3puaTJ5M3hYb2ZBVEFOZmgyTG0xc2ZnSUtackJXbkpiWDdYeXpzNDBJSTZ5b1RKWTEwX3F0WXV0RTY0cGNCNEc3T3VxdFZnbHZtOUFYaEhKYXN6LXlIRmd6c0NVVkM3RE1nemNDYUhIcTlXck5sZ2FIZVBzVi1lN1VUd1l6YzZOdTFfaWJMY2lrdzFB?oc=5",
+     "outlet": "teiss",
+     "title": "Australian retailer Coles investigates cyber security incident, finds no evidence of customer data breach",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQy1IY28zMEV2ZTlTV0N1TlBjOVFPXzdXemVFeG52bEpNaVphOXJGdUhIUk9ybFQyYnR2UHI1ZUF4alYzVzBLbU1oamRiN0RYUlg5M3VFMG4zWXJNc001ckczV0ZJUmtIajhjTWs3WlZpNWtDeDJfVVBaTE04eWhEajBn?oc=5",
+     "outlet": "Retail News Asia",
+     "title": "Coles Investigates Cyber Attack After ASX Disclosure",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUV3NsNjVoMXBCUUVGMDNRalJJQzVRbU9DdDJRLVZhUEt1VUlBX0thbHpwcTJSSWVjWDdwbHlreU9RMmdIT2VZdFowdnpvMGFQYzVJVFhOMXljLURXMnBmZnFic1RhY0ozY3NRci1FV09mQTg?oc=5",
+     "outlet": "Stocks Down Under",
+     "title": "Coles (ASX:COL) Hit by Cyber Breach. How Bad Could It Get?",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGMzcmtWeVpKcW9pa1NuUFdVdlJYZVpnSGJSNVFhc2U4V3ROX083SDBldUZlN0ExQzJuMkNtWVV0ektPNGRiLTk1YnJ4VkgzajJ0cnZRNUkwbHFyX20xdUMzeFQ4LVo0MWZUNTIwU3NkUm1hdlFoT2NNb29aYnZ0bmkzZjUxNC1Rekl0WTBaeWRNT2VKNHc?oc=5",
+     "outlet": "shattered.io",
+     "title": "Coles Cyber Incident: 0 Evidence Data Was Compromised",
+     "date": "2026-11-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16SDBkakFHWVVXb1Z4akZFaTE5S0xoSV81eWZta3dmTEV1R2JCTk9FS1FRVEw4dXotOXVPUFllelczcG12TmxHZFBRczcwRERpa1U5ODBUaEVsMDVrYmFuVTQyd0VINE9BZDV3TGxGYW15UWdxNjhmZklMQ3pBQdIBgwFBVV95cUxNWUJUTjRxOVFERURoZjJ1SFNIc05vRXpQc2p6NWxiTHhxWVFjWjdONlVTcUtBWGZxMGk0NmN0aS1UcDYzZHNkRUtKSHlFelhaNC1yUENZajBPNjNsMGF2X2pzS1dEMEZ3YlJtS1JYMHR5cWJPQUdaOXFzZzhvbVEyODNQZw?oc=5",
+     "outlet": "CyberSecurityNews",
+     "title": "Australia's Supermarket Chain Coles Investigates Cyber Security Incident",
      "date": "2026-11-16",
      "primary": false
     },
@@ -4769,6 +5045,50 @@
      "title": "Coles and Woolworths shoppers issued urgent warning after cyber breach and gift card theft",
      "date": "2026-11-17",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONllBcEluMEM5WTZNMWV6UHBvZGUtV1FVdXROVkhfbkxGaklnazJKTnFISTc1WThKakhnd0JYX2dyU2xYUFM3NV9INmR3LW8ySHRMMjFQMFdyUGYyNHU4NDFYdlFmaEFuUm5pVmlvMVdUdzJuTTUxUmdEQXJjMXNkS1BuTXlOcVNvYnB4UjBNczVTTkgxV0dKdTlvLW9ybll3SzdOcFhFdVU1NkZkSklqdFZKUzRPRFFoUWhISHFJdkdGVjVZbnpPUlFsS0wzUGpfQ3c?oc=5",
+     "outlet": "bay 93.9",
+     "title": "Coles hit by cyber incident, Woolworths shoppers say their gift cards vanished. What’s going on?",
+     "date": "2026-11-17",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "muji-2026-11-15",
+   "organisation": "MUJI",
+   "keys": [
+    "muji"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-11-15",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "MUJI, a retailer serving Australian shoppers, has been reported as the subject of a data breach. No details on the data exposed are available.",
+   "summary_from_primary": false,
+   "first_seen": "2026-11-15",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GX2U5aUhfOG5LNi01ZnlWX09ZU0VLdXRVZmFoMUNLak9IUTJTLWthNGM1a3VYTkdyaFhfUnJlanBJVFFSNVRBMVRDZmx1T19rTUx2eEdLeXZDTGdGb3F1ZzZCR1hCRXRGcU56MzV3?oc=5",
+     "outlet": "NewsCop",
+     "title": "MUJI Data Breach: 5 Vital Facts for Australian Shoppers",
+     "date": "2026-11-15",
+     "primary": false
     }
    ]
   },
@@ -4787,7 +5107,8 @@
    "government_level": null,
    "state": "National",
    "attack_types": [
-    "Unauthorised access"
+    "Unauthorised access",
+    "Data breach"
    ],
    "data_types": [
     "name",
@@ -4869,7 +5190,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-10",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -4895,6 +5216,129 @@
    ]
   },
   {
+   "id": "medicare-2026-11-10",
+   "organisation": "Medicare",
+   "keys": [
+    "medicare"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "OpenAI"
+   ],
+   "sector": "Government",
+   "government_level": "Federal",
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-11-10",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "A reported breach linked to OpenAI affected Medicare.",
+   "summary_from_primary": false,
+   "first_seen": "2026-11-10",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTNzSWNoQWRURW1zYUZYUWE5TFhEUUo2SGowWUVWUGl2N0dkT096eUkxdUNwSnpRUjJZYkUyYjVzTXNMZ3VOMTFBWFNYNC1sUXVIUTJWWTdaUmxzSzBMblZkV0RMdjRwdlhhMnZrb29OeTFIVkg1YzZpeFVVQ090UGNIX3pKS0NyYnRrbQ?oc=5",
+     "outlet": "Greek City Times",
+     "title": "Australia Establishes AI Regulator After OpenAI Medicare Breach",
+     "date": "2026-11-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "who-gives-a-crap-2026-11-10",
+   "organisation": "Who Gives a Crap",
+   "keys": [
+    "who gives a crap"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Unnamed supplier"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Data breach",
+    "Third party"
+   ],
+   "data_types": [
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-11-07",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Australian toilet paper retailer Who Gives a Crap suffered a data breach and is responding to its aftermath. Affected data and numbers of people impacted are not stated.",
+   "summary_from_primary": false,
+   "first_seen": "2026-11-10",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1hYbUN2OFhzZmgybkRYN216QWI1ajRIS0ZHbXhneTliODVxR1BfVkM2Q2w5VDVjUFZIbVpsb1UxM1FUMThhSnFlX0xOQmdSLXBNajhTYkV6NUM4aDBjZWZKNmlWaUZYTWJkR2J6RzV4U2RBZ0p6UFU4TVJvZjFwVzUzSV8xdmFPZUwzRDVHTUxGUW9kaXlJWDhzcmtmWUZvS3Q1YUlCVHRMQnF0RzFmSlNXU1FrOU1wSEVzT09lSdIBxAFBVV95cUxQZy14V1d2OGtwX1dEeVBrZFBaRzBsZ3J5YzA2aWVBbHZNeDNtZzdlR2YtWjdiVG85dzl5Z0NoV0tmRU9rVDNyVGVIZHQ5YWpzSmU2VF9OcW9OSG4wejdUZjlLVnJkcHUxTGV3NDQzN2hvRWh5c0N5dEE5ZzJCTEpzVkRtaEdNbUxWWkhnRk5saU1kNXNJZ293OVJ0cjl2YVpZMkU0RlJURUJKMzJtc3JUNEtMWXh4cHltYTE5UGY3OVFFUzEw?oc=5",
+     "outlet": "7NEWS",
+     "title": "Who Gives A Crap customers caught up in data breach after third-party provider hacked",
+     "date": "2026-11-07",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObWZOOEM3VnNMSkUzbUNCa2JQVWdGZEJQbklYNmpvZDkwZFNKRVNiOUhXbUhINnZ3M1BRNXVsLWo1Zzg3UkxEYU5vTWZYRnZzZzFhN04yZTl0WHlnX3dxWjlxSU4wZ2cxaVdXV3hrcWtsVm42Njlyc2tsMWhsbkRaZDhMVlFNRWZVRkFWUTBwbzUtNmZ1elFPMjNnSjJQaVB2ZmdzclFYSHQxaUR5cktJ?oc=5",
+     "outlet": "Nacionale",
+     "title": "Was my data exposed in the Who Gives A Crap breach? What customers need to know",
+     "date": "2026-11-07",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxNRVQtUWV0b0FoM3NEb2lDdmRiR1Y4YlpqeDBLQVU3djYtRkRuOFV3Rlp6MTNpTjgyOXpXNWppek5Fai1QNmN1eHppN3FINmU1dUFrMU5NX1BOT2RLMndvMEZpUHhmdW5ZaV9pTGk2a3Bxa2R3QmFUV1l5ZVc2UWtSSGwyUGplSTk2SXJQeUs3THRlUWkxOUY5My1XWS00a3hObHFReHlXZF8tWEd2UG43UWRaeGRqQ003NURqczZZdW5Ca1JWZUJFWUxLcjZzSy04YkxFQjh4aGw5bF9LZUhIdm94ZUNjZmRSNHoxcW1aWGFQcE9hV25ZV1VuUS1wanFkTzBQYzdaVjlYb3VHUnB1SkY3TXM1azU4Mm9jcm8yTkpyQllVZlB5cWNKT1RnNDZCeGpkMjBrZjNtQTlLeEhiUEczNHlOWTNjNS1CWVNHQXZ3NDdkb0ZRei1uUUlDX05kX3BaQzNXNHBXeVJ5amJveG9acTZDRmhPcWF2TXFXT2c4NjNxemxtWGZGbUlUanVBdDlSYm1KVlBYQm9Ud0JLYWdwdXpjZGRwM2ZidS1oSm80ZG5LYzBZRXJyQjBIOHlfSXZwUEIzb1ljR21iQ3JyLU51cDFudFZVNkVmaDg1T0NwQndwakpoNmxVMzZkZTFYU0Mw?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Aussie recycled toilet paper brand Who Gives a Crap discloses data breach",
+     "date": "2026-11-08",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcWxMSUlMdlNwQjFOT29ORTJoVFMyNkZrNk8wN0dPYl95dnBwUXBtcm83U2F5RkxiNGpoRXJ1Yy1tRlJGZ05vY2xXR2swb3JDWEtNSjg1aktrTUdONWdIWWNLNW1mdGNtUE1md2ZPcGY0QVdNV1RmZVBrYW9DQ3lQdFVESy1RZzhvUk9xWGl3Q1dKY01ENUNXQXBBSEhWU3hYUEhza1hpWlI2SWlsT3BZWTBZUWFpSEZmU09jTVdaSzFYYkppejdlQXlNRm0yUQ?oc=5",
+     "outlet": "SmartCompany",
+     "title": "Who Gives A Crap data breach raises questions over third-party security risks",
+     "date": "2026-11-09",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVi1FSHRrNUlXcW9qRXFtU3dpN2w5Zk5WVVl6NkJaSThhR3Nxd1pvS1pmbk45SjRQc3RuLVRPM2ZLQktwRGpITzV0ZWRWOG5oMVNfODFlb2o4SzRFMFZTVXNQd1JWNU5zT0RXWFJNa2wzTUI0eGNEQjM3TGF3M2JUZUdFOWZ4U3Y0VDBwbUtleHJCcklvOXRnMDBYMEduSmV5YzdOZWNXREp6eV9mNm1TbHczRWd6SHRlYWNLQk9naUhCRU1FWGxFakxBUFBPNjZGQmlra1VDU29HdEFyTkNiTUROdlpSMTFwSWl3?oc=5",
+     "outlet": "TechRadar",
+     "title": "Who Gives A Crap: Data breach at ethical toilet paper company exposes customer information across UK, US and Australia",
+     "date": "2026-11-09",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObW81SHhhYTZhZllDRG55a2VqM2ROYmFnbF9YTHNZYU5SdG9Kc0dCZWhOcGRVV3ltbkl4WFFBeFlVYXhDenNENHZFQzFjSDA3eUhkWExmNmxKTEtRNThMUWJQVkNHRVIzUmI2MmNZLU03N3lxM0pxR3lDQ0lFOFM2bWJwWWV0LTduRVZkSjV0U01tNUJGUTZqT1dhbzZhZTBndzNwMkY3clB3RUZud204UUdPNA?oc=5",
+     "outlet": "PCMag UK",
+     "title": "Toilet Paper Delivery Service Who Gives a Crap Confirms Customer Data Breach",
+     "date": "2026-11-09",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOERLYkZQYUMzVFN1MXVyb2VEWVl3VlNETW90RTZ0cGMzdmRKNlRWM1ZLNWlxaldTcHROcTRBS2p5OFhxYzlObHFkbUFrQmtCTi1xcjdfNUo3aktSQkx1bjFUMUFPVDRYbHY4NXExNGVYT0VtbFM1WTV5bXdObmxzNlRpNjVOVnlvN29XN0xn?oc=5",
+     "outlet": "Information Age | ACS",
+     "title": "Who Gives a Crap mopping up after data breach",
+     "date": "2026-11-10",
+     "primary": false
+    }
+   ]
+  },
+  {
    "id": "epichealth-medical-clinics-2026-11-05",
    "organisation": "Epichealth Medical Clinics",
    "keys": [
@@ -4907,13 +5351,16 @@
    "government_level": null,
    "state": "VIC",
    "attack_types": [
-    "Unauthorised access"
+    "Unauthorised access",
+    "Ransomware"
    ],
-   "data_types": [],
+   "data_types": [
+    "other"
+   ],
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-05",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -4934,6 +5381,87 @@
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
      "date": "2026-11-05",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPblVJb2xwMWY5Q1ZJdk9TY1pVWVN6QjZlN2dtdi03OXdqLW1MRGZXcnI2Q19nNGswVTFtajM0b0V5R2c1clh0aXBwNHhJREk1dGtEWUw4cEMwMHEtSHNDNFFrMmgyZmpaS0QwUi1HVkw3a3ZubnlUVmVORloza1d5STYzTlVlX3JQUHd6SFd5bU1YSmZvQUZYczZSbWlUbDBmY1FmZFNGN09Wc0xSQ2EyTkE0d201S1Fs?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Epichealth Medical Clinics confirms ransomware-related data breach",
+     "date": "2026-11-05",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "viq-solutions-2026-11-05",
+   "organisation": "VIQ Solutions",
+   "keys": [
+    "viq solutions"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Technology",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-11-05",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "A court found VIQ Solutions suffered a data breach. The Office of the Australian Information Commissioner then ended its inquiry into the matter.",
+   "summary_from_primary": false,
+   "first_seen": "2026-11-05",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU25LdFZxSlM5NnBzUU9QTEthZXJfTVlrUnBTdmgzemV1QWJIaDNPWTBJNHByMV9YWUxZWjdIcDc5V183UUt2ZDdiYUk2N25udjFwMlhWeU96NVExSThHZ1RPZGZ0UlFwX0FieUNENDBwNHliUlFZMGdJMk5RSTNMNXZUT18wNUkxRUk4Tk5hcFJjTXBQWUhuaFZYLWVDd9IBWEFVX3lxTE1YMGxrYldOYk1MY2s3Q3NqMVk2M1NnOHAtSUo5QW90WE9XeGVzNThLcFVJVWQzc25VdXNUWXV5ck1Ua0JDbU9KQWZRNy1OemdWUkM3RWdZYlU?oc=5",
+     "outlet": "Law360",
+     "title": "OAIC Ends VIQ Inquiry Despite Court Data Breach Finding",
+     "date": "2026-11-05",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "ihg-hotels-and-resorts-2026-11-04",
+   "organisation": "IHG Hotels & Resorts",
+   "keys": [
+    "ihg hotels and resorts"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Travel and hospitality",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-11-04",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Alleged breach at IHG Hotels & Resorts potentially affecting dozens of Australian hotels. Details of the data involved were not available.",
+   "summary_from_primary": false,
+   "first_seen": "2026-11-04",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaDdPWVpNSDItVk90aXYxNnk3Z3dhNjctR0ZTV3dVUXpiWDZwQzg3Y0JFWEVJS1ZSbFVzUTFjaTgtYi1xZ1pLbU81UmcxOUIyNDk2dS1tTnY1Q0RGQWtSQ3J2RExRTTU0T2g3cU0zeTFSQVpvbUJDWGRjQVJhVFNtQ21NaVVkamNIVFNuRE5uYTZZeUZkeXlUdGs2TWc5R3ZoVW4xTnZIUnZDTkhyeFRzQnoxWW14ajMwSEhqdmJxSmlfWmRoYnZPcWh1UXpkQTJCRFE?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Dozens of Australian hotels potentially impacted by alleged IHG Hotels & Resorts breach",
+     "date": "2026-11-04",
      "primary": false
     }
    ]
@@ -4958,9 +5486,9 @@
     "name",
     "contact"
    ],
-   "records_affected": null,
+   "records_affected": 100000,
    "detected_date": "2026-10-29",
-   "disclosed_date": "2026-11-04",
+   "disclosed_date": "2026-11-03",
    "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
@@ -4983,6 +5511,20 @@
      "title": "NSW Health: original source",
      "date": "2026-11-04",
      "primary": true
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmtqWTNkWW1lZ2VKOGhrQ3FXNDRCRkZsR21QV0ljLUdiMXgxcWFGbXJ2OG9zYV9obDI3TDVnWWJLZGc4LVluOTNtNzZCdE5iNDhfTTI4b2trYVZ5Y1N1Z0ZLUGVacXdYQXB1TXhscUhCRWhfSUZ1VDJ5ckc2TnMxVFltbjhTRUFiSmdFZ19mMXA5XzlxS0lnNVFpNVNic243WVNUemJLU3lTWnZxNGF5TVRTM1BaZVBSUm43UFdLSHE?oc=5",
+     "outlet": "Nine.com.au",
+     "title": "Minister says patient data safe after major cyber breach at NSW health",
+     "date": "2026-11-03",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOblhCT1pqdnpoeDJ1T05zN2RfckpUWXhtUUhnZU80MDM1OE1xRC1pOUtjWVAxbFd0SzBSSVdOLXRfMHBVNjNoUFVMSmFsR1FScmpnN3BNY005bVU0ZFBaR0N0eDVEY3N4S3BmYjJxaEtXZFB0M1JRaW9TODlIUFdVbDBqQmV4SGVpQTdUbjNqTnVoQWZGUWxOdDZ2VTVOQVBzM3NWSg?oc=5",
+     "outlet": "Nine.com.au",
+     "title": "NSW Health hit by cyber attack",
+     "date": "2026-11-03",
+     "primary": false
     },
     {
      "url": "https://www.medicalrepublic.com.au/police-investigating-nsw-health-cyber-breach/130686",
@@ -5010,6 +5552,154 @@
      "outlet": "Bright Defense list",
      "title": "Listed in breach tracker",
      "date": "2026-11-04",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbEF0UHRLaThtNXJqS2JIMFJsbkFDTWxlSE5mVWlJLU1fdFJZeGZXRk9idExLdHIzcjMydVFvZU1fNld0aVljeXR0TUVWNEo4ZlYwOWdhZjF1RzczQXhPb3Zoa0IwWXpFYVB0akZNLUUxSDZ3Um5RdnZDOGxRcXNiUEt4V3hTS3JkUTNMdndJOGVpMlJWNUl2U2xFdnJiNG56ZW5LRXJBbm8?oc=5",
+     "outlet": "SBS",
+     "title": "Cybercrime squad investigating 'major' NSW Health data breach",
+     "date": "2026-11-04",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZDdHRzIyUWlGdHJjTl9rbFlMMTc4SHZxbXV0X3hURExiQ080QlFVemgtdG9pUjR6YWZoaGtmNEd5NlMwQ0dGNDJ3UGRLZzd2YVpoODVpWl9xY2JyZWw0d0toMGVuQUxKdEFlQVN1S3cwNXJWRmpBZnB2SGpGa2RZZUVfdmZ0WnZQMUlkSUtCUm1FRi1hTGV5em9ZajNfaTN5VmtOLTR2cWItOW51Vko4M2IxUQ?oc=5",
+     "outlet": "SMH.com.au",
+     "title": "100,000 documents stolen from ‘isolated’ NSW Health server",
+     "date": "2026-11-04",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0RJMmlsd1dSRkZkeUpkSzVkMDZfTVk3emQybGhKdzBQZndjSkg1SVZOUnNFMVQ1NDRFS2hKWkpvbkctU2JYT0NtVl9SNnR1M1c4UjNJVWt4RTY1cUs3Um80YTNCX09IbTY4aWpJQ2RZSHBjM2paVVdaQlRoZGpUdmR5akJ4ZkI0X0tCN2lTSi1oUW50WGJQQmdSZ05JUkZCb05YNzdqQ3Nydk1uWlE?oc=5",
+     "outlet": "Newcastle Herald",
+     "title": "Cyber breach at NSW Health declared ‘major incident’",
+     "date": "2026-11-04",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "qantas-airways-2026-11-08",
+   "organisation": "Qantas Airways",
+   "keys": [
+    "qantas airways",
+    "qantas"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Amadeus"
+   ],
+   "sector": "Travel and hospitality",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party",
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-11-01",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "A global airline booking provider suffered a data breach affecting Qantas passengers, who have been warned. Further details were not available in the source.",
+   "summary_from_primary": false,
+   "first_seen": "2026-11-08",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeFNVX0NJY21XUENQeDl3TlBQeWtOMXJFQ3d5cmw0YkZQXzJFaUpVd21sTkRxMk5ld0RQdVFMc2RjT1JuRWpPS2psdTZCRmw4QlNuV2ZWbmJnRS1rUlNDeXdudFo1cm1aR1h3LXUxNzFjazAzaENyN2VMZnRJYkoycFpySkEwXzdwZV8xMkRoM0w3YlM1azlBbVF5d0ZaeHN5MGIwQXNfREU2c193SWtsWld0X3dxNl9aYzJqYWdNell1UDI1Ql9ya3l3bzNCR25uZmpqRzFrLS1yUdIB3wFBVV95cUxNajBIaUpqSVp2OHN1RHFzb3A4eXhGcG9KdF9XWFB4RWVKUHpOS3BMZWdFa0d1cFd4NW82ZUtTTzhWZFZnNktGb29xT0ZHMGx6MGVjUTl5TTdxSHp3amRUN3lTaWlnNUJQWGRjS2JZaFhoMGI2N3RnVkt5Xy1ob0ZwRER5QUpncmphZjF2TXBuWEdmRWR6Y0xsSTQwUmE1N0JOc1hGTTFERG1lakVUZkZXczVJQ2xpVHdsalpLemNEbTZvaExqblRFMjdNVktJVkd1Y3ZZa2ItOEk1U0VIQ2Q4?oc=5",
+     "outlet": "7NEWS",
+     "title": "Qantas among several airlines probing data breach and customer booking impacts after Amadeus cyber attack",
+     "date": "2026-11-01",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNC12c0JOSzJtRDlZWnVMLUgwZ20xUy1fMDhOa1NrdWZhRzlNTmVGdUZnSUpObE9aMnAxd0tOODNEU1BRaW1DRU5mYjJOdVNSQWQwckVVcF9uNk1hUGhqdFhhdnJJYS1WR0Q2ZTBlVWFNS3hfeENhRUtVaHNNa25kektIajRDVS1NYWRsNzZoVmd0Mzdienc0Mi1yeVQ?oc=5",
+     "outlet": "Australian Aviation",
+     "title": "Qantas customer data possibly exposed in Amadeus hack",
+     "date": "2026-11-02",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVpUemR4ZTd1a1Z2SEx6Ql9LTnpKLXlqbHhLN3VMZkVBUlJUaUk1UGxWWTZxYlFDak9CS19vZFk1MTBBM1RteXpGeEl2VVUtSnJqd1FFN3lFWk5ZZjdPb19naW9tVUR0Wjd5MDBFWmxQbEtBcjZFQUxrOW9nckxsQmRWR3lDdGdhci11UEhfRWV5YTlWa3g0dXctQmQ?oc=5",
+     "outlet": "Information Age | ACS",
+     "title": "Qantas customers caught up in global airline data breach",
+     "date": "2026-11-04",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVzBRc0lSUjNFUDNKZzl1aWJXTmlNc21vendkaFJvSThPN29Bc3pQMlJNWVZIQnl2V0dodi1PRWxpTEZmNjNvc3FnWlZJSnN2MzZ5bzZtcGt2Z3FkTy1oM2VGR1pMMHJkamZEUm15eGlXcGU3YkZMUjJ2TDVEMGNYZU1LX1doV3AtZ1J3QkJWUTZlRWZTUW01Ql84bzV5Zw?oc=5",
+     "outlet": "The Canberra Times",
+     "title": "Warning for Qantas passengers as global airline booking giant suffers data breach",
+     "date": "2026-11-08",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "rms-cloud-2026-10-27",
+   "organisation": "RMS Cloud",
+   "keys": [
+    "rms cloud"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Quest Apartment Hotels"
+   ],
+   "third_parties": [],
+   "sector": "Technology",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "other",
+    "id_documents"
+   ],
+   "records_affected": null,
+   "detected_date": "2026-10-26",
+   "disclosed_date": "2026-10-27",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Hotel booking software provider's breach exposed guest names, contacts, reservations and some passports across multiple hotel groups. Scammers then impersonated accommodation providers. A later credential breach was contained.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://support.rmscloud.com/hc/en-gb/articles/18149918999823-Security-Incident-Alert-Phishing-Scam",
+     "outlet": "support.rmscloud.com",
+     "title": "RMS Cloud: original source",
+     "date": "2026-10-27",
+     "primary": false
+    },
+    {
+     "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
+     "outlet": "questapartments.com.au",
+     "title": "RMS Cloud: original source",
+     "date": "2026-10-27",
+     "primary": false
+    },
+    {
+     "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-update",
+     "outlet": "questapartments.com.au",
+     "title": "RMS Cloud: original source",
+     "date": "2026-10-27",
+     "primary": false
+    },
+    {
+     "url": "https://www.brightdefense.com/resources/data-breach-australia/",
+     "outlet": "Bright Defense list",
+     "title": "Listed in breach tracker",
+     "date": "2026-10-27",
      "primary": false
     }
    ]
@@ -5155,61 +5845,60 @@
    ]
   },
   {
-   "id": "ofx-2026-10-15",
-   "organisation": "OFX",
+   "id": "napoleon-perdis-2026-10-17",
+   "organisation": "Napoleon Perdis",
    "keys": [
-    "ofx"
+    "napoleon perdis"
    ],
    "parent_organisation": null,
    "related_organisations": [],
-   "third_parties": [],
-   "sector": "Finance",
+   "third_parties": [
+    "Retail Express"
+   ],
+   "sector": "Retail",
    "government_level": null,
-   "state": "NSW",
+   "state": "National",
    "attack_types": [
+    "Third party",
     "Data breach"
    ],
    "data_types": [
-    "other"
+    "name",
+    "dob",
+    "contact",
+    "address"
    ],
-   "records_affected": null,
+   "records_affected": 339055,
    "detected_date": null,
-   "disclosed_date": "2026-10-15",
+   "disclosed_date": "2026-10-17",
    "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
-   "asx_listed": true,
-   "summary": "An unauthorised party accessed data on some clients and non-clients, including job applicants. OFX says client platform databases, client accounts and funds were not compromised, and no identity documents were held.",
+   "asx_listed": false,
+   "summary": "A cyberattack on former data provider Retail Express exposed about 339,055 Napoleon Perdis customer records, including birth dates, contact details and purchase histories. Bank and card details were unaffected.",
    "summary_from_primary": false,
    "first_seen": "2026-12-13",
    "sources": [
     {
-     "url": "https://www.ofx.com/en-au/security/incident/",
-     "outlet": "ofx.com",
-     "title": "OFX: original source",
-     "date": "2026-10-15",
-     "primary": false
-    },
-    {
-     "url": "https://www.cyberdaily.au/security/14269-asx-listed-fintech-firm-discloses-cyber-incident-impacting-client-data",
-     "outlet": "Cyber Daily",
-     "title": "OFX: original source",
-     "date": "2026-10-15",
-     "primary": false
-    },
-    {
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+     "url": "https://www.abc.net.au/news/2026-10-17/napoleon-perdis-cyber-attack-cosmetics-company-300000/107279426",
      "outlet": "ABC News",
-     "title": "OFX: original source",
-     "date": "2026-10-15",
+     "title": "Napoleon Perdis: original source",
+     "date": "2026-10-17",
      "primary": false
     },
     {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
+     "url": "https://www.aliasfleet.com/blog/napoleon-perdis-data-breach",
+     "outlet": "aliasfleet.com",
+     "title": "Napoleon Perdis: original source",
+     "date": "2026-10-17",
+     "primary": false
+    },
+    {
+     "url": "https://www.brightdefense.com/resources/data-breach-australia/",
+     "outlet": "Bright Defense list",
      "title": "Listed in breach tracker",
-     "date": "2026-10-15",
+     "date": "2026-10-17",
      "primary": false
     }
    ]
@@ -5300,6 +5989,261 @@
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
      "date": "2026-10-13",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "icon-cancer-centre-2026-10-12",
+   "organisation": "Icon Cancer Centre",
+   "keys": [
+    "icon cancer centre"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [
+    "health",
+    "other"
+   ],
+   "records_affected": 31000,
+   "detected_date": null,
+   "disclosed_date": "2026-10-12",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "A breach allegedly exposed about 31,000 patient documents from Icon Cancer Centre.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://www.brightdefense.com/resources/data-breach-australia/",
+     "outlet": "Bright Defense list",
+     "title": "Listed in breach tracker",
+     "date": "2026-10-12",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "icon-oncology-group-2026-10-12",
+   "organisation": "Icon Oncology Group",
+   "keys": [
+    "icon oncology"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Unnamed supplier"
+   ],
+   "sector": "Health",
+   "government_level": null,
+   "state": "QLD",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "address",
+    "health",
+    "id_documents"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-12",
+   "data_confirmed_taken": true,
+   "threat_actors": [
+    "2019"
+   ],
+   "ransom_demands": [],
+   "data_for_sale": true,
+   "asx_listed": false,
+   "summary": "Patient correspondence documents held on a supplier's fax-to-email system were accessed without authorisation. A hacker claimed over 31,000 documents for sale. Clinical systems stayed secure.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://www.cyberdaily.au/security/14285-exclusive-australian-patient-data-compromised-in-icon-cancer-centre-hack",
+     "outlet": "Cyber Daily",
+     "title": "Icon Oncology Group: original source",
+     "date": "2026-10-12",
+     "primary": false
+    },
+    {
+     "url": "https://cybersecurityhunter.com/icon-group-data-breach-october-2026/",
+     "outlet": "cybersecurityhunter.com",
+     "title": "Icon Oncology Group: original source",
+     "date": "2026-10-12",
+     "primary": false
+    },
+    {
+     "url": "https://aegentra.com.au/reports/australian-cyber-risk-report",
+     "outlet": "aegentra.com.au",
+     "title": "Icon Oncology Group: original source",
+     "date": "2026-10-12",
+     "primary": false
+    },
+    {
+     "url": "https://www.brightdefense.com/resources/data-breach-australia/",
+     "outlet": "Bright Defense list",
+     "title": "Listed in breach tracker",
+     "date": "2026-10-12",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "st-andrews-hospital-2026-10-08",
+   "organisation": "St Andrew's Hospital",
+   "keys": [
+    "st andrews hospital"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "SA",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "address",
+    "dob",
+    "id_documents"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-08",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Attackers downloaded patient personal data from the Adelaide hospital's servers. Exposed details included names, contacts, addresses, birth dates, Medicare numbers and healthcare identifiers. Systems were taken offline and affected patients notified.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-10-08/group-of-individuals-impacted-by-st-andrews-hospital-data-breach/107243514",
+     "outlet": "ABC News",
+     "title": "St Andrew's Hospital: original source",
+     "date": "2026-10-08",
+     "primary": false
+    },
+    {
+     "url": "https://7news.com.au/news/patients-notified-after-personal-data-stolen-in-cyberattack-on-st-andrews-hospital-in-adelaide-c-22986855",
+     "outlet": "7news.com.au",
+     "title": "St Andrew's Hospital: original source",
+     "date": "2026-10-08",
+     "primary": false
+    },
+    {
+     "url": "https://www.brightdefense.com/resources/data-breach-australia/",
+     "outlet": "Bright Defense list",
+     "title": "Listed in breach tracker",
+     "date": "2026-10-08",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "ofx-2026-10-15",
+   "organisation": "OFX",
+   "keys": [
+    "ofx"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Finance",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Data breach",
+    "Unauthorised access"
+   ],
+   "data_types": [
+    "name",
+    "address",
+    "dob"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-02",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Attackers accessed files holding customer names, addresses and birth dates, and possibly job applicant information. Customer platform databases were not accessed. No account misuse was found and follow-up scam warnings were issued.",
+   "summary_from_primary": true,
+   "first_seen": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03143561-2A1701353",
+     "outlet": "cdn-api.markitdigital.com",
+     "title": "OFX: original source",
+     "date": "2026-10-02",
+     "primary": true
+    },
+    {
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03148712-2A1704211",
+     "outlet": "cdn-api.markitdigital.com",
+     "title": "OFX: original source",
+     "date": "2026-10-02",
+     "primary": true
+    },
+    {
+     "url": "https://www.afr.com/companies/financial-services/hacked-payments-firm-warns-customers-to-brace-for-follow-up-scams-20261211-p61ll2",
+     "outlet": "AFR",
+     "title": "OFX: original source",
+     "date": "2026-10-02",
+     "primary": false
+    },
+    {
+     "url": "https://www.brightdefense.com/resources/data-breach-australia/",
+     "outlet": "Bright Defense list",
+     "title": "Listed in breach tracker",
+     "date": "2026-10-02",
+     "primary": false
+    },
+    {
+     "url": "https://www.ofx.com/en-au/security/incident/",
+     "outlet": "ofx.com",
+     "title": "OFX: original source",
+     "date": "2026-10-15",
+     "primary": false
+    },
+    {
+     "url": "https://www.cyberdaily.au/security/14269-asx-listed-fintech-firm-discloses-cyber-incident-impacting-client-data",
+     "outlet": "Cyber Daily",
+     "title": "OFX: original source",
+     "date": "2026-10-15",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+     "outlet": "ABC News",
+     "title": "OFX: original source",
+     "date": "2026-10-15",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-10-15",
      "primary": false
     }
    ]
