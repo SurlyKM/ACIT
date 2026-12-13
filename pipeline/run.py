@@ -179,7 +179,8 @@ def main():
 
         def article_source(inc, it=it, primary=primary):
             return [{"url": it["url"], "outlet": it["outlet"], "title": it["title"][:200],
-                     "date": it["published"], "primary": primary or inc["official_statement"]}]
+                     "date": it["published"], "primary": primary or inc["official_statement"],
+                     "note": inc.get("report_note") or ""}]
         absorb(found, article_source, it["published"])
         state["urls"][canonical_url(it["url"])] = it["published"]
         if google_url:

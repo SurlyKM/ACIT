@@ -1,7 +1,7 @@
 /* AU Cyber Incident Tracker: front end.
    Loads data/incidents.json, applies filters, draws every panel from the
    filtered incidents, and lets any chart element drill down by adding a filter.
-   No libraries: plain DOM, so the installed app works offline. */
+   No libraries: plain DOM. */
 (function () {
   'use strict';
 
@@ -69,7 +69,7 @@
     const max = Math.max(...rows.map((r) => r.value), 1);
     return '<div class="hbars">' + rows.map((r) => `
       <button type="button" class="bar-row${F[key] === r.key ? ' on' : ''}" data-f="${key}" data-v="${esc(r.key)}"
-        data-tip="${esc(r.tip || `${r.label}: ${r.value}`)}" aria-label="${esc(r.label)}: ${r.value}. Filter to these">
+        data-tip="${esc(r.tip || `${r.label}: ${r.value}`)}" aria-label="${esc(r.label)}: ${r.value}. ${key === '_open' ? 'Open its timeline' : 'Filter to these'}">
         <span class="lab">${esc(r.label)}</span><span class="track"><span class="fill${r.alt ? ' alt' : ''}" style="display:block;width:${(r.value / max) * 100}%"></span></span>
         <span class="val">${esc(r.display || r.value)}</span></button>`).join('') + '</div>' + (opts.note ? `<p class="note">${opts.note}</p>` : '');
   }
@@ -111,11 +111,6 @@
       : t.act
       ? `<button type="button" class="kpi" data-f="${t.act[0]}" data-v="${esc(String(t.act[1]))}" aria-label="${esc(t.v + ' ' + t.l)}. Filter to these"><span class="v">${esc(t.v)}</span><span class="l">${esc(t.l)}</span></button>`
       : `<div class="kpi" style="cursor:default"><span class="v">${esc(t.v)}</span><span class="l">${esc(t.l)}</span></div>`).join('');
-    const pop = (META.population && META.population.value) || 0;
-    $('[data-hero]').textContent = fmtNum(recs);
-    $('[data-hero-note]').textContent = pop
-      ? `About ${Math.round((recs / pop) * 10)} records for every 10 Australians, mostly from the biggest few breaches. One person can appear in several.`
-      : '';
   };
 
   P.timeline = (L) => {
@@ -159,7 +154,7 @@
     const pop = (META.population && META.population.value) || 0;
     const total = L.reduce((s, i) => s + (i.records_affected || 0), 0);
     return hbars(top.map((i) => ({ key: i.id, label: i.organisation, value: i.records_affected, display: fmtNum(i.records_affected),
-      tip: `${i.organisation}: ${i.records_affected.toLocaleString('en-AU')} records${pop ? `, ${((i.records_affected / pop) * 100).toFixed(1)}% of the population` : ''}` })), 'org',
+      tip: `${i.organisation}: ${i.records_affected.toLocaleString('en-AU')} records${pop ? `, ${((i.records_affected / pop) * 100).toFixed(1)}% of the population` : ''}` })), '_open',
       { note: pop ? `All records in view equal ${((total / pop) * 100).toFixed(0)}% of Australia's population. Counts are records, not unique people.` : '' });
   };
 
@@ -248,7 +243,7 @@
     const top = [...L].sort((a, b) => b.sources.length - a.sources.length).slice(0, 5);
     const srcs = L.reduce((s, i) => s + i.sources.length, 0);
     const dupes = (META.pipeline && META.pipeline.duplicates_skipped) || 0;
-    return hbars(top.map((i) => ({ key: i.id, label: i.organisation, value: i.sources.length, tip: `${i.organisation}: ${i.sources.length} sources merged into one card` })), 'org',
+    return hbars(top.map((i) => ({ key: i.id, label: i.organisation, value: i.sources.length, tip: `${i.organisation}: ${i.sources.length} sources merged into one card` })), '_open',
       { note: `${srcs} sources merged into ${L.length} incidents in this view${dupes ? `; ${dupes.toLocaleString('en-AU')} repeat articles skipped by the pipeline so far` : ''}.` });
   };
 
@@ -294,7 +289,7 @@
     const cw = 190, W = cols * cw, ch = 200, rowsMulti = Math.ceil(multi.length / cols), pairH = 58;
     const H = rowsMulti * ch + Math.ceil(single.length / cols) * pairH + 8;
     let edges = '', nodes = '';
-    const vnode = (v, x, y, ty, anchor) => `<g class="node" tabindex="0" role="button" data-f="org" data-v="${esc(v.id)}" aria-label="${esc(v.organisation)}. Filter to this incident" data-tip="${esc(v.organisation)}">
+    const vnode = (v, x, y, ty, anchor) => `<g class="node" tabindex="0" role="button" data-f="_open" data-v="${esc(v.id)}" aria-label="${esc(v.organisation)}. Open its timeline" data-tip="${esc(v.organisation)}">
         <circle class="hit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="26"/><circle class="victim" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/>
         <text x="${(anchor === 'end' ? x + 6 : x).toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${anchor}">${esc(trunc(v.organisation, anchor === 'end' ? 22 : 18))}</text></g>`;
     const hnode = (h, x, y, r, lx, ly, anchor) => `<g class="node" tabindex="0" role="button" data-f="supplier" data-v="${esc(h.name)}" data-tip="${esc(h.name)}: exposed ${h.victims.size}" aria-label="Supplier ${esc(h.name)}, linked to ${h.victims.size}. Filter to these">
@@ -330,8 +325,9 @@
     const first = i.sources.slice(0, 3).map(src).join('');
     const rest = i.sources.slice(3).map(src).join('');
     return `<article class="card"><p class="date">${fmtDate(dayOf(i))}</p>
-      <div class="main"><h3>${esc(i.organisation)}</h3><ul class="tags">${tags}</ul>
-      <p class="summary">${esc(i.summary)}</p>${extra ? `<p class="merged">${extra}</p>` : ''}</div>
+      <div class="main"><h3><button type="button" class="title-btn" data-f="_open" data-v="${esc(i.id)}">${esc(i.organisation)}</button></h3><ul class="tags">${tags}</ul>
+      <p class="summary">${esc(i.summary)}</p>${extra ? `<p class="merged">${extra}</p>` : ''}
+      <button type="button" class="tl-btn" data-f="_open" data-v="${esc(i.id)}">View timeline <span aria-hidden="true">→</span></button></div>
       <div class="srcs"><p class="src-head">${i.sources.length === 1 ? 'Source' : `${i.sources.length} sources merged`}</p>
       <ul class="sources">${first}</ul>${rest ? `<details><summary class="more">Show all ${i.sources.length}</summary><ul class="sources">${rest}</ul></details>` : ''}</div></article>`;
   }
@@ -383,6 +379,7 @@
     if (t.dataset.week) { [F.from, F.to] = t.dataset.week.split('|'); F.day = null; syncForm(); render(); return; }
     const k = t.dataset.f; if (!k) return;
     let v = t.dataset.v;
+    if (k === '_open') { openTimeline(v, t); return; }
     if (k === 'week') { [F.from, F.to] = v.split('|'); syncForm(); render(); return; }
     if (k === 'dow') v = +v;
     if (['asx', 'kit', 'primary'].includes(k)) v = true;
@@ -422,17 +419,75 @@
     document.documentElement.dataset.theme = t;
     try { localStorage.setItem('theme', t); } catch (e) { /* private mode: theme just won't persist */ }
     document.querySelectorAll('[data-set-theme]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setTheme === t)));
-    $('meta[name="theme-color"]').content = t === 'xmas' ? '#0e1712' : '#fbfaf7';
+    $('meta[name="theme-color"]').content = t === 'xmas' ? '#0b1d15' : '#fbfaf7';
     render();
   }
 
   let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => ALL.length && render(), 200); });
 
-  // ---------------------------------------------------------------- install app (PWA)
-  let deferredPrompt = null;
-  window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferredPrompt = e; $('#install').hidden = false; });
-  $('#install').addEventListener('click', async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; $('#install').hidden = true; });
-  if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+
+  // ---------------------------------------------------------------- incident timeline drawer
+  let opener = null;
+  function timelineEvents(i) {
+    const ev = [];
+    const labels = new Set((i.milestones || []).map((m) => m.label.toLowerCase()));
+    (i.milestones || []).forEach((m) => ev.push({ date: m.date, kind: 'milestone', label: m.label }));
+    if (i.detected_date && !labels.has('detected')) ev.push({ date: i.detected_date, kind: 'milestone', label: 'Detected' });
+    if (i.disclosed_date && !labels.has('disclosed')) ev.push({ date: i.disclosed_date, kind: 'milestone', label: 'Disclosed' });
+    i.sources.forEach((s) => ev.push({ date: (s.date || '').slice(0, 10), kind: 'report', s }));
+    // date order; on the same day milestones come before reports
+    return ev.filter((e) => e.date).sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'milestone' ? -1 : 1));
+  }
+  function openTimeline(id, from) {
+    const i = ALL.find((x) => x.id === id);
+    if (!i) return;
+    opener = from || document.activeElement;
+    $('#dr-title').textContent = i.organisation;
+    const tags = [i.sector, ...i.attack_types, i.state, i.records_affected ? fmtNum(i.records_affected) + ' records' : null].filter(Boolean);
+    let html = `<ul class="tags">${tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p class="summary">${esc(i.summary)}</p>`;
+    let day = '';
+    html += '<ol class="tl">';
+    for (const e of timelineEvents(i)) {
+      if (e.date !== day) { day = e.date; html += `<li class="tl-day">${fmtDate(day)}</li>`; }
+      if (e.kind === 'milestone') {
+        html += `<li class="ev ms"><span class="dot" aria-hidden="true"></span><strong>${esc(e.label)}</strong></li>`;
+      } else {
+        const s = e.s;
+        html += `<li class="ev rp${s.primary ? ' primary' : ''}"><span class="dot" aria-hidden="true"></span>
+          <div>${s.primary ? '<span class="badge">PRIMARY</span>' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.outlet)}</a>
+          <div class="ev-title">${esc(s.title)}</div>${s.note ? `<div class="ev-note">${esc(s.note)}</div>` : ''}</div></li>`;
+      }
+    }
+    html += '</ol>';
+    $('#dr-body').innerHTML = html;
+    $('#scrim').hidden = false; $('#drawer').hidden = false;
+    document.body.classList.add('drawer-open');
+    history.replaceState(null, '', '#incident=' + encodeURIComponent(id));
+    $('#dr-copy').textContent = 'Copy link';
+    $('#dr-close').focus();
+  }
+  function closeTimeline() {
+    if ($('#drawer').hidden) return;
+    $('#drawer').hidden = true; $('#scrim').hidden = true;
+    document.body.classList.remove('drawer-open');
+    history.replaceState(null, '', location.pathname + location.search);
+    if (opener && opener.focus) opener.focus();
+  }
+  $('#dr-close').addEventListener('click', closeTimeline);
+  $('#scrim').addEventListener('click', closeTimeline);
+  $('#drawer').addEventListener('keydown', (e) => { if (e.key === 'Escape') closeTimeline(); });
+  $('#dr-copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(location.href); $('#dr-copy').textContent = 'Copied'; }
+    catch (e) { $('#dr-copy').textContent = 'Copy failed'; }
+  });
+  const openFromHash = () => { const m = location.hash.match(/^#incident=(.+)$/); if (m) openTimeline(decodeURIComponent(m[1])); };
+  window.addEventListener('hashchange', openFromHash);
+
+  // ---------------------------------------------------------------- old app install clean-up
+  // The site used to install as an offline app. Remove any service worker and
+  // caches left on visitors' devices so nobody gets stuck on a stale copy.
+  if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.unregister())).catch(() => {});
+  if (window.caches) caches.keys().then((ks) => ks.forEach((k) => caches.delete(k))).catch(() => {});
 
   // ---------------------------------------------------------------- boot
   const normalise = (raw) => {
@@ -466,6 +521,7 @@
     if (matchMedia('(max-width: 600px)').matches) $('#filters').open = false;
     syncForm(); bindForm();
     setTheme(document.documentElement.dataset.theme);
+    openFromHash();  // shareable links: …/#incident=<id>
   }
   load().catch((err) => { $('#cards').innerHTML = `<p class="empty">Could not load data: ${esc(err.message)}</p>`; });
 })();

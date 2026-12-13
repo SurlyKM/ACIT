@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "incident-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/incidents.json state/seen.json
+          git add docs/data/incidents.json state/   # state/ = seen.json + filter-log.json
           git diff --cached --quiet && exit 0
           git commit -m "data: update $(date -u +%Y-%m-%dT%H:%MZ)"
           # If you pushed code while this ran, replay the data commit on top of yours.

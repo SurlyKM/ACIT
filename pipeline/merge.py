@@ -81,12 +81,24 @@ def new_incident(new, source, aliases):
         "asx_listed": new["asx_listed"],
         "summary": new["summary"],
         "summary_from_primary": bool(source and source["primary"]),
+        "milestones": [],
         "first_seen": new.get("_published"),
         "sources": [],
     }
+    _add_milestones(rec, new)
     if source:
         add_source(rec, source)
     return rec
+
+
+def _add_milestones(rec, new):
+    """Union of dated milestones; the same label on the same day is kept once."""
+    have = {(m["date"], m["label"].lower()) for m in rec.setdefault("milestones", [])}
+    for m in new.get("milestones") or []:
+        if (m["date"], m["label"].lower()) not in have:
+            rec["milestones"].append(m)
+            have.add((m["date"], m["label"].lower()))
+    rec["milestones"].sort(key=lambda m: m["date"])
 
 
 def add_source(rec, source):
@@ -112,6 +124,7 @@ def merge_into(rec, new, source, aliases):
     if len(rec["third_parties"]) > 1 and "Unnamed supplier" in rec["third_parties"]:
         rec["third_parties"].remove("Unnamed supplier")
     _drop_other(rec)
+    _add_milestones(rec, new)
     # The largest reported figure wins: early reports often understate.
     if new["records_affected"] and (rec["records_affected"] or 0) < new["records_affected"]:
         rec["records_affected"] = new["records_affected"]

@@ -13,13 +13,15 @@
 }
 :root[data-theme="xmas"] {
   color-scheme: dark;
-  --bg: #0e1712; --panel: #16241b; --panel-line: #263a2c; --ink: #f1ede4; --muted: #b5b0a4;
-  --accent: #f2c75c; --accent-ink: #0e1712; --link: #f2c75c; --alt: #e57368; --neutral: #8fa596;
-  --chip: #263a2c; --hot: #e57368; --track: #1f3026; --rule: #263a2c;
-  --ramp-0: #1d2d22; --ramp-1: #3a3a22; --ramp-2: #6b5a26; --ramp-3: #a3842f; --ramp-4: #d3a83f; --ramp-5: #f2c75c;
-  --head: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bg: #0b1d15; --panel: #11281d; --panel-line: #1f3d2d; --ink: #f5efe2; --muted: #bcb6a6;
+  --accent: #f2c75c; --accent-ink: #0b1d15; --link: #f6d57e; --alt: #e0645c; --neutral: #93a89a;
+  --chip: #1c3a2a; --hot: #e0645c; --track: #183326; --rule: #1f3d2d;
+  --ramp-0: #163023; --ramp-1: #3a3a22; --ramp-2: #6b5a26; --ramp-3: #a3842f; --ramp-4: #d3a83f; --ramp-5: #f2c75c;
+  --head: "Fraunces", "Iowan Old Style", Georgia, serif;
   --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --radius: 16px; --panel-pad: 22px;
+  --radius: 18px; --panel-pad: 24px;
+  /* fairy lights: gold, cranberry, mint, ice blue */
+  --l1: #f2c75c; --l2: #e0645c; --l3: #7fd1a8; --l4: #8ec5ff;
 }
 
 * { box-sizing: border-box; }
@@ -66,13 +68,13 @@ h1 { margin: 0; font-family: var(--head); font-size: clamp(30px, 5vw, 48px); lin
 
 /* ---- hero + KPIs */
 .top { display: grid; gap: 16px; margin-top: 16px; }
-:root[data-theme="xmas"] .top { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: stretch; }
-.hero { padding: 24px; background: #1a2b20; border-radius: var(--radius); display: flex; flex-direction: column; justify-content: center; }
+
+.hero { padding: 24px; background: var(--panel); border-radius: var(--radius); display: flex; flex-direction: column; justify-content: center; }
 .hero-label { margin: 0; color: var(--muted); }
 .hero-num { margin: 6px 0 0; font-family: var(--head); font-size: clamp(56px, 7vw, 88px); font-weight: 700; line-height: 1; color: var(--accent); }
 .hero-note { margin: 10px 0 0; max-width: 60ch; }
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
-:root[data-theme="xmas"] .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+:root[data-theme="xmas"] .kpis { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .kpi .v.none { font-size: 22px; color: var(--muted); padding: 9px 0; }
 .kpi { text-align: left; padding: 16px; background: var(--panel); border: 1px solid var(--panel-line); border-radius: var(--radius); cursor: pointer; min-height: 44px; }
 :root[data-theme="news"] .kpis { gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--panel-line); grid-template-columns: repeat(6, minmax(0, 1fr)); }
@@ -185,7 +187,7 @@ h1 { margin: 0; font-family: var(--head); font-size: clamp(30px, 5vw, 48px); lin
 /* ---- mobile (the installed app lives here) */
 @media (max-width: 1100px) {
   .c3 { grid-column: span 6; }
-  :root[data-theme="news"] .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  :root[data-theme="news"] .kpis, :root[data-theme="xmas"] .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   :root[data-theme="news"] .kpi:nth-child(4) { border-left: 0; padding-left: 0; }
 }
 @media (max-width: 900px) {
@@ -216,3 +218,129 @@ h1 { margin: 0; font-family: var(--head); font-size: clamp(30px, 5vw, 48px); lin
   .filter-row label { flex: 1 1 140px; }
 }
 @media (forced-colors: active) { .bar-row .fill, .vbar .col { background: CanvasText; } }
+
+
+/* =====================================================================
+   Xmas theme details. Everything below only applies when data-theme="xmas".
+   ===================================================================== */
+:root[data-theme="xmas"] body {
+  background: radial-gradient(1100px 520px at 50% -12%, rgba(242, 199, 92, .11), transparent 62%), var(--bg);
+}
+:root[data-theme="xmas"] .wrap { position: relative; z-index: 1; }
+
+/* A strand of fairy lights: four coloured bulbs on a thin wire, repeated. */
+.lights, :root[data-theme="xmas"] .panel::before, :root[data-theme="xmas"] .card::before {
+  background-image:
+    radial-gradient(circle at 8px 9px, var(--l1) 3.5px, transparent 4.5px),
+    radial-gradient(circle at 32px 11px, var(--l2) 3.5px, transparent 4.5px),
+    radial-gradient(circle at 56px 9px, var(--l3) 3.5px, transparent 4.5px),
+    radial-gradient(circle at 80px 11px, var(--l4) 3.5px, transparent 4.5px),
+    linear-gradient(to bottom, transparent 5px, rgba(188, 182, 166, .35) 5px, rgba(188, 182, 166, .35) 6px, transparent 6px);
+  background-size: 96px 18px;
+  filter: drop-shadow(0 0 3px rgba(242, 199, 92, .55));
+}
+.lights { height: 18px; margin: 6px 0 2px; animation: twinkle 3.2s ease-in-out infinite alternate; }
+:root[data-theme="xmas"] .panel, :root[data-theme="xmas"] .card { position: relative; overflow: hidden; }
+:root[data-theme="xmas"] .panel::before, :root[data-theme="xmas"] .card::before {
+  content: ""; position: absolute; top: -5px; left: 18px; right: 18px; height: 18px;
+  background-size: 64px 18px; opacity: .8; pointer-events: none;
+}
+:root[data-theme="xmas"] .panel { padding-top: 30px; border: 1px solid var(--panel-line); }
+@keyframes twinkle { from { opacity: .75; } to { opacity: 1; } }
+
+/* Gentle snowfall: two layers of faint flakes drifting slowly. */
+.snow {
+  position: fixed; inset: -200px 0 0; z-index: 0; pointer-events: none;
+  background-image:
+    radial-gradient(1.6px 1.6px at 20px 30px, rgba(255, 255, 255, .55), transparent),
+    radial-gradient(1.2px 1.2px at 120px 90px, rgba(255, 255, 255, .4), transparent),
+    radial-gradient(2px 2px at 220px 160px, rgba(255, 255, 255, .35), transparent),
+    radial-gradient(1.4px 1.4px at 300px 40px, rgba(255, 255, 255, .45), transparent);
+  background-size: 340px 220px;
+  animation: snow 38s linear infinite;
+  opacity: .55;
+}
+@keyframes snow { from { transform: translateY(0); } to { transform: translateY(220px); } }
+@media (prefers-reduced-motion: reduce) { .snow, .lights { animation: none; } }
+
+/* Masthead */
+:root[data-theme="xmas"] h1 { font-weight: 800; letter-spacing: -.01em; }
+:root[data-theme="xmas"] .kicker { color: var(--accent); }
+:root[data-theme="xmas"] .masthead { padding-bottom: 4px; }
+
+/* Gift-tag hero: dashed tag edge, a cranberry ribbon, a gold label with a punched hole. */
+:root[data-theme="xmas"] .hero {
+  position: relative; overflow: hidden; border: 1px dashed rgba(242, 199, 92, .45);
+  background:
+    linear-gradient(90deg, transparent calc(100% - 92px), rgba(224, 100, 92, .85) calc(100% - 92px),
+      rgba(224, 100, 92, .85) calc(100% - 64px), transparent calc(100% - 64px)),
+    var(--panel);
+}
+.tag-label {
+  display: none; align-self: flex-start; margin: 0 0 10px; padding: 4px 12px 4px 22px; position: relative;
+  background: var(--accent); color: var(--accent-ink); border-radius: 4px 14px 14px 4px;
+  font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+}
+.tag-label::before { content: ""; position: absolute; left: 8px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: var(--panel); }
+:root[data-theme="xmas"] .tag-label { display: inline-block; }
+:root[data-theme="xmas"] .hero-label { margin-top: 0; }
+:root[data-theme="xmas"] .hero { padding-right: 124px; }  /* keep text clear of the ribbon */
+@media (max-width: 600px) {
+  :root[data-theme="xmas"] .hero {
+    padding-right: 64px;
+    background:
+      linear-gradient(90deg, transparent calc(100% - 40px), rgba(224, 100, 92, .85) calc(100% - 40px),
+        rgba(224, 100, 92, .85) calc(100% - 22px), transparent calc(100% - 22px)),
+      var(--panel);
+  }
+  :root[data-theme="xmas"] .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+:root[data-theme="xmas"] .hero-num { font-weight: 800; text-shadow: 0 0 28px rgba(242, 199, 92, .35); }
+
+/* Numbers and headings in the festive serif */
+:root[data-theme="xmas"] .kpi .v, :root[data-theme="xmas"] .big { font-family: var(--head); font-weight: 800; }
+:root[data-theme="xmas"] .kpi { background: var(--panel); }
+:root[data-theme="xmas"] .panel h3, :root[data-theme="xmas"] .card h3 { font-weight: 600; font-size: 21px; }
+:root[data-theme="xmas"] .section-title { font-size: 32px; font-weight: 800; margin-top: 40px; }
+:root[data-theme="xmas"] .section-title::before { content: "\2726"; color: var(--accent); font-size: .6em; vertical-align: .35em; margin-right: 10px; }
+
+/* Cards: gift boxes with lights along the lid */
+:root[data-theme="xmas"] .card { padding-top: 30px; }
+:root[data-theme="xmas"] .card .date { color: var(--accent); font-weight: 600; }
+:root[data-theme="xmas"] .tags li.rec { background: rgba(242, 199, 92, .14); }
+:root[data-theme="xmas"] .banner { background: var(--chip); }
+
+
+/* ---- incident timeline drawer (right-hand panel; full screen on phones) */
+.title-btn { border: 0; background: none; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.title-btn:hover, .title-btn:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.tl-btn { margin-top: 10px; min-height: 36px; padding: 0 12px; border: 1px solid var(--panel-line); border-radius: calc(var(--radius) / 2 + 4px);
+  background: transparent; color: var(--link); font-size: 13px; font-weight: 600; cursor: pointer; }
+.tl-btn:hover { background: var(--chip); }
+.scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, .38); z-index: 30; }
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(560px, 100vw); z-index: 31; overflow-y: auto;
+  background: var(--bg); color: var(--ink); border-left: 1px solid var(--panel-line); box-shadow: -12px 0 40px rgba(0, 0, 0, .25);
+  padding: max(20px, env(safe-area-inset-top)) 24px 40px; animation: slidein .18s ease-out; }
+@keyframes slidein { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .drawer { animation: none; } }
+body.drawer-open { overflow: hidden; }
+.dr-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--panel-line); position: sticky; top: calc(-1 * max(20px, env(safe-area-inset-top))); background: var(--bg); padding-top: 4px; z-index: 1; }
+.dr-head h2 { margin: 0; font-family: var(--head); font-size: 28px; line-height: 1.1; }
+.dr-actions { display: flex; gap: 8px; flex: none; }
+#dr-body .summary { font-size: 16px; }
+:root[data-theme="news"] #dr-body .summary { font-family: var(--head); font-size: 17px; }
+
+/* the timeline itself: a vertical line with dots; key dates stand out */
+.tl { list-style: none; margin: 18px 0 0; padding: 0 0 0 22px; position: relative; }
+.tl::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 2px; background: var(--panel-line); }
+.tl-day { margin: 18px 0 6px -22px; padding-left: 22px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.tl-day:first-child { margin-top: 0; }
+.ev { position: relative; padding: 6px 0; font-size: 14px; }
+.ev .dot { position: absolute; left: -21px; top: 11px; width: 10px; height: 10px; border-radius: 50%; background: var(--neutral); box-shadow: 0 0 0 3px var(--bg); }
+.ev.ms .dot { width: 14px; height: 14px; left: -23px; top: 8px; background: var(--hot); }
+.ev.ms strong { font-size: 15px; }
+.ev.primary .dot { background: var(--accent); }
+.ev-title { margin-top: 2px; }
+.ev-note { margin-top: 4px; color: var(--muted); font-size: 13px; }
+:root[data-theme="xmas"] .ev.ms .dot { background: var(--l2); box-shadow: 0 0 0 3px var(--bg), 0 0 10px rgba(224, 100, 92, .7); }
+:root[data-theme="xmas"] .ev .dot { box-shadow: 0 0 0 3px var(--bg), 0 0 8px rgba(242, 199, 92, .35); }

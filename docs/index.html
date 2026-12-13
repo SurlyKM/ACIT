@@ -5,12 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AU Cyber Incident Tracker</title>
 <meta name="description" content="Publicly reported Australian cyber incidents, deduplicated, charted and linked to their sources. Updated twice daily.">
-<link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#fbfaf7">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="AU Incidents">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script>
   // Pick the theme before first paint so there is no flash. A saved choice wins,
@@ -24,6 +23,7 @@
 </script>
 </head>
 <body>
+<div class="snow xmas-only" aria-hidden="true"></div>
 <a class="skip" href="#incidents">Skip to incidents</a>
 <div class="wrap">
   <header class="masthead">
@@ -42,10 +42,10 @@
         <button type="button" data-set-theme="xmas">Xmas</button>
       </div>
       <a class="btn" href="data/incidents.json" data-json-link>Raw JSON</a>
-      <button type="button" class="btn" id="install" hidden>Install app</button>
     </div>
   </header>
 
+  <div class="lights xmas-only" aria-hidden="true"></div>
   <p class="banner" id="banner" hidden></p>
 
   <details class="filters" id="filters" open>
@@ -64,12 +64,6 @@
 
   <main>
     <div class="top">
-    <section class="hero xmas-only" aria-label="Headline figure">
-      <p class="hero-label">Records reported exposed in this view</p>
-      <p class="hero-num" data-hero>…</p>
-      <p class="hero-note" data-hero-note></p>
-    </section>
-
     <section class="kpis" id="kpis" aria-label="Key figures"></section>
     </div>
 
@@ -77,29 +71,29 @@
     <div class="grid">
       <section class="panel c8" id="p-timeline"><h3><span class="news-only">Incidents disclosed per day</span><span class="xmas-only">The days of breaches</span></h3><div class="body"></div></section>
       <section class="panel c4" id="p-map"><h3><span class="news-only">By state</span><span class="xmas-only">Where they landed</span></h3><div class="body"></div></section>
-      <section class="panel c4" id="p-biggest"><h3>Biggest five</h3><div class="body"></div></section>
-      <section class="panel c4" id="p-stolen"><h3>Stolen vs disrupted</h3><div class="body"></div></section>
-      <section class="panel c4" id="p-leaked"><h3>What leaked</h3><div class="body"></div></section>
+      <section class="panel c4" id="p-biggest"><h3><span class="news-only">Biggest five</span><span class="xmas-only">The big five</span></h3><div class="body"></div></section>
+      <section class="panel c4" id="p-stolen"><h3><span class="news-only">Stolen vs disrupted</span><span class="xmas-only">Stolen vs just disrupted</span></h3><div class="body"></div></section>
+      <section class="panel c4" id="p-leaked"><h3><span class="news-only">What leaked</span><span class="xmas-only">What was in the sack</span></h3><div class="body"></div></section>
     </div>
 
     <h2 class="section-title">Who and how</h2>
     <div class="grid">
       <section class="panel c4" id="p-sector"><h3><span class="news-only">By sector</span><span class="xmas-only">Naughty list by sector</span></h3><div class="body"></div></section>
       <section class="panel c4" id="p-type"><h3><span class="news-only">By attack type</span><span class="xmas-only">How they got in</span></h3><div class="body"></div></section>
-      <section class="panel c4" id="p-gov"><h3>Government by level</h3><div class="body"></div></section>
+      <section class="panel c4" id="p-gov"><h3><span class="news-only">Government by level</span><span class="xmas-only">Government, by level</span></h3><div class="body"></div></section>
       <section class="panel c8" id="p-graph"><h3><span class="news-only">Supply chain links</span><span class="xmas-only">Tangled lights: supply chain</span></h3><div class="body"></div></section>
       <div class="c4 col-stack">
-        <section class="panel" id="p-actors"><h3>Threat actors named</h3><div class="body"></div></section>
+        <section class="panel" id="p-actors"><h3><span class="news-only">Threat actors named</span><span class="xmas-only">The Grinches (named actors)</span></h3><div class="body"></div></section>
         <section class="panel" id="p-asx"><h3>ASX-listed victims</h3><div class="body"></div></section>
       </div>
     </div>
 
     <h2 class="section-title">Timing and coverage</h2>
     <div class="grid">
-      <section class="panel c3" id="p-lag"><h3>Detection to disclosure</h3><div class="body"></div></section>
-      <section class="panel c3" id="p-dow"><h3>Day of the week disclosed</h3><div class="body"></div></section>
+      <section class="panel c3" id="p-lag"><h3><span class="news-only">Detection to disclosure</span><span class="xmas-only">Time to unwrap</span></h3><div class="body"></div></section>
+      <section class="panel c3" id="p-dow"><h3><span class="news-only">Day of the week disclosed</span><span class="xmas-only">Which day they told us</span></h3><div class="body"></div></section>
       <section class="panel c3" id="p-wow"><h3>Week on week</h3><div class="body"></div></section>
-      <section class="panel c3" id="p-covered"><h3>Most-covered incidents</h3><div class="body"></div></section>
+      <section class="panel c3" id="p-covered"><h3><span class="news-only">Most-covered incidents</span><span class="xmas-only">Most talked about</span></h3><div class="body"></div></section>
     </div>
 
     <section id="incidents" aria-label="Incidents">
@@ -116,6 +110,17 @@
     <p><a href="data/incidents.json">incidents.json</a> · <span data-pop-label></span> (<a data-pop-source href="#">source</a>)</p>
   </footer>
 </div>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-title" hidden>
+  <div class="dr-head">
+    <div><p class="kicker">Incident timeline</p><h2 id="dr-title"></h2></div>
+    <div class="dr-actions">
+      <button type="button" class="btn" id="dr-copy">Copy link</button>
+      <button type="button" class="btn" id="dr-close" aria-label="Close timeline">✕</button>
+    </div>
+  </div>
+  <div id="dr-body"></div>
+</aside>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 <script src="app.js"></script>
 </body>

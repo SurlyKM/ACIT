@@ -44,6 +44,11 @@ FIELDS = f"""Each incident is a JSON object with exactly these keys:
 - data_for_sale: true if stolen data is reported as listed for sale or leaked, else false
 - asx_listed: true if the victim is an ASX-listed company, false if clearly not, else null
 - official_statement: true if THIS text is the organisation's, a regulator's or the ASX's own statement
+- report_note: at most 18 words, your own words: what THIS report adds about the incident (e.g. "Second
+  incident found; online shopping and rewards shut down"). Plain facts, never mention the article itself.
+- milestones: dated events this text states for the incident, as a list of {{"date": "YYYY-MM-DD", "label": "..."}}
+  with short labels such as "Detected", "Disclosed", "Data listed for sale", "Ransom demanded",
+  "Second incident", "Services restored", "Customers notified", "Regulator notified". Only dates the text gives.
 - summary: at most 30 words in your OWN words (never copied sentences): what happened, to whom, what was
   affected. State facts directly. NEVER mention the headline, article, snippet, reporting or missing text
   (no "a headline says", "the article text was unavailable", "details are unknown")."""
@@ -159,6 +164,10 @@ def _clean(inc):
         "asx_listed": inc.get("asx_listed") if isinstance(inc.get("asx_listed"), bool) else None,
         "official_statement": inc.get("official_statement") is True,
         "summary": _tidy_summary(inc.get("summary")),
+        "report_note": _tidy_summary(inc.get("report_note"))[:160],
+        "milestones": [{"date": m["date"], "label": re.sub(r"\s+", " ", str(m.get("label", ""))).strip()[:40]}
+                       for m in (inc.get("milestones") or [])
+                       if isinstance(m, dict) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(m.get("date"))) and m.get("label")][:8],
         "source_urls": [u for u in (inc.get("source_urls") or []) if isinstance(u, str) and u.startswith("http")],
     }
 
