@@ -106,8 +106,11 @@ def merge_into(rec, new, source, aliases):
                         ("threat_actors", [new["threat_actor"]] if new["threat_actor"] else []),
                         ("ransom_demands", [new["ransom_demand"]] if new["ransom_demand"] else [])):
         for v in many:
-            if v and v not in rec[field]:
+            if v and v.lower() not in (x.lower() for x in rec[field]):
                 rec[field].append(v)
+    # A named supplier makes 'Unnamed supplier' redundant.
+    if len(rec["third_parties"]) > 1 and "Unnamed supplier" in rec["third_parties"]:
+        rec["third_parties"].remove("Unnamed supplier")
     _drop_other(rec)
     # The largest reported figure wins: early reports often understate.
     if new["records_affected"] and (rec["records_affected"] or 0) < new["records_affected"]:

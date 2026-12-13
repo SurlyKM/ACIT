@@ -45,7 +45,7 @@
     if (F.day && d !== F.day) return false;
     if (F.org && i.id !== F.org) return false;
     if (F.taken && takenKey(i) !== F.taken) return false;
-    if (F.supplier && !(F.supplier === '*' ? i.third_parties.length : (i.third_parties.includes(F.supplier) || i.parent_organisation === F.supplier || i.organisation === F.supplier))) return false;
+    if (F.supplier && !(F.supplier === '*' ? suppliersOf(i).length : suppliersOf(i).some((s) => s.toLowerCase() === F.supplier.toLowerCase()))) return false;
     if (F.asx && i.asx_listed !== true) return false;
     if (F.kit && !isKit(i)) return false;
     if (F.q) {
@@ -96,10 +96,10 @@
 
   P.kpis = (L) => {
     const recs = L.reduce((s, i) => s + (i.records_affected || 0), 0);
-    const viaSupplier = L.filter((i) => i.third_parties.length).length;
+    const viaSupplier = L.filter((i) => suppliersOf(i).length).length;
     const tiles = [
       { v: L.length, l: 'incidents in view', act: null },
-      { v: fmtNum(recs), l: 'records reported exposed (at least)', act: null },
+      { v: fmtNum(recs), l: 'records exposed (at least)', act: null },
       { v: viaSupplier ? pct(viaSupplier, L.length) : 0, l: `via a supplier (${viaSupplier})`, act: ['supplier', '*'] },
       { v: L.filter((i) => i.data_confirmed_taken === true).length, l: 'data confirmed taken', act: ['taken', 'taken'] },
       { v: L.filter((i) => i.sources.some((s) => s.primary)).length, l: 'backed by a primary source', act: ['primary', true] },
@@ -144,11 +144,11 @@
     const counts = new Map(countBy(L, (i) => i.state));
     const max = Math.max(...counts.values(), 1);
     const dark = document.documentElement.dataset.theme === 'xmas';
-    return `<div class="tiles">${Object.entries(POS).map(([st, [c, r]]) => {
+    return `<div class="tiles">${Object.entries(POS).filter(([st]) => st !== 'Unknown' || counts.get(st)).map(([st, [c, r]]) => {
       const n = counts.get(st) || 0;
       const step = n ? Math.max(1, Math.ceil((n / max) * 5)) : 0;
       const fg = dark ? (step >= 4 ? '#0e1712' : 'var(--ink)') : (step >= 3 ? '#fff' : 'var(--ink)');
-      return `<button type="button" class="tile${F.state === st ? ' on' : ''}" data-f="state" data-v="${st}" style="grid-column:${c};grid-row:${r};background:var(--ramp-${step});color:${fg}"
+      return `<button type="button" class="tile${n ? '' : ' zero'}${F.state === st ? ' on' : ''}" data-f="state" data-v="${st}" style="grid-column:${c};grid-row:${r};background:var(--ramp-${step});color:${fg}"
         data-tip="${st}: ${n} incidents" aria-label="${st}: ${n} incidents. Filter to these">${st === 'National' ? 'Nat.' : st}<small>${n}</small></button>`;
     }).join('')}</div><p class="note">National = nationwide brands. Darker = more incidents.</p>`;
   };
@@ -252,70 +252,88 @@
       { note: `${srcs} sources merged into ${L.length} incidents in this view${dupes ? `; ${dupes.toLocaleString('en-AU')} repeat articles skipped by the pipeline so far` : ''}.` });
   };
 
+  // Supplier names cleaned the same way as the pipeline (also tidies older data).
+  const GENERIC = new Set(`unnamed unknown undisclosed third party provider providers platform platforms supplier suppliers
+    system systems service services vendor software web website portal hosting host booking accommodation reservation
+    reservations fundraising employee inquiry enquiry loyalty program programme app application cloud it technology tech
+    shared marketing email crm payment payments review reviews data a an the of its for and external outsourced partner`.split(/\s+/));
+  function supplierName(name, inc) {
+    if (!name) return null;
+    const n = String(name).replace(/\s*\([^)]*\)/g, '').replace(/^[\s.,-]+|[\s.,-]+$/g, '');
+    const words = n.toLowerCase().replace(/-/g, ' ').match(/[a-z0-9]+/g) || [];
+    if (!words.length || words.every((w) => GENERIC.has(w))) return 'Unnamed supplier';
+    if ([inc.organisation, inc.parent_organisation].some((x) => x && x.toLowerCase() === n.toLowerCase())) return null;
+    return n;
+  }
+  const suppliersOf = (i) => {
+    const s = [...new Set(i.third_parties.map((t) => supplierName(t, i)).filter(Boolean))];
+    return s.length > 1 ? s.filter((x) => x !== 'Unnamed supplier') : s; // a named one makes 'unnamed' redundant
+  };
+
   P.graph = (L) => {
-    // Hubs are suppliers (third parties) and parents / shared tech linking victims.
-    // Hubs with 2+ victims are drawn as clusters; single links as compact pairs below.
-    const byName = new Map(ALL.map((i) => [i.organisation.toLowerCase(), i]));
+    // Supply chain = NAMED suppliers whose breach exposed one or more victims.
+    // Parent companies and the victim's own brands are not supply chain links.
     const hubs = new Map();
-    const link = (hub, kind, v) => { if (!hub) return; const h = hubs.get(hub) || { name: hub, kind, victims: new Map() }; if (kind === 'parent') h.kind = 'parent'; h.victims.set(v.id, v); hubs.set(hub, h); };
-    const asVictim = (name) => byName.get(name.toLowerCase()) || { id: 'rel:' + name, organisation: name };
+    let unnamed = 0;
     L.forEach((i) => {
-      i.third_parties.forEach((t) => link(t, 'hub', i));
-      link(i.parent_organisation, 'parent', i);
-      i.related_organisations.forEach((r) => link(i.organisation, 'parent', asVictim(r)));
+      const sup = suppliersOf(i);
+      if (sup.includes('Unnamed supplier') && sup.length === 1) unnamed++;
+      sup.filter((s) => s !== 'Unnamed supplier').forEach((s) => {
+        const key = s.toLowerCase();
+        const h = hubs.get(key) || { name: s, victims: new Map() };
+        h.victims.set(i.id, i); hubs.set(key, h);
+      });
     });
+    const unnamedLine = unnamed ? `<button type="button" class="kpi" data-f="supplier" data-v="Unnamed supplier" style="width:100%;margin-top:10px" aria-label="${unnamed} incidents through an unnamed supplier. Filter to these">
+      <span class="v" style="font-size:28px">${unnamed}</span><span class="l">incident${unnamed === 1 ? '' : 's'} came through a supplier that wasn't named</span></button>` : '';
     const all = [...hubs.values()].sort((a, b) => b.victims.size - a.victims.size);
-    if (!all.length) return '<p class="empty">No supplier or parent links in this view.</p>';
-    const multi = all.filter((h) => h.victims.size > 1).slice(0, 6), single = all.filter((h) => h.victims.size === 1).slice(0, 10);
+    if (!all.length) return (unnamed ? '' : '<p class="empty">No supplier-linked incidents in this view.</p>') + unnamedLine;
+    const multi = all.filter((h) => h.victims.size > 1).slice(0, 6), single = all.filter((h) => h.victims.size === 1).slice(0, 12);
     const trunc = (s, n = 18) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
-    const W = 380, cw = 190, ch = 200, rowsMulti = Math.ceil(multi.length / 2), pairH = 58;
-    const H = rowsMulti * ch + Math.ceil(single.length / 2) * pairH + 8;
+    const box = $('#p-graph .body'), cols = box && box.clientWidth > 600 ? 4 : 2;
+    const cw = 190, W = cols * cw, ch = 200, rowsMulti = Math.ceil(multi.length / cols), pairH = 58;
+    const H = rowsMulti * ch + Math.ceil(single.length / cols) * pairH + 8;
     let edges = '', nodes = '';
-    const vnode = (v, x, y, below) => {
-      const real = !String(v.id).startsWith('rel:');
-      return `<g class="node" ${real ? `tabindex="0" role="button" data-f="org" data-v="${esc(v.id)}" aria-label="${esc(v.organisation)}. Filter to this incident"` : ''} data-tip="${esc(v.organisation)}">
-        <circle class="hit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="26"/><circle class="victim" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/><text x="${x.toFixed(1)}" y="${(y + (below ? 18 : -10)).toFixed(1)}" text-anchor="middle">${esc(trunc(v.organisation))}</text></g>`;
-    };
-    const hnode = (h, x, y, r, lx, ly, anchor) => `<g class="node" tabindex="0" role="button" data-f="supplier" data-v="${esc(h.name)}" data-tip="${esc(h.name)}: linked to ${h.victims.size}" aria-label="${esc(h.name)}, linked to ${h.victims.size}. Filter to these">
-        <circle class="hit" cx="${x}" cy="${y}" r="26"/><circle class="${h.kind}" cx="${x}" cy="${y}" r="${r}"/><text x="${lx}" y="${ly}" text-anchor="${anchor}" font-weight="700">${esc(trunc(h.name, anchor === 'middle' ? 26 : 16))}</text></g>`;
+    const vnode = (v, x, y, ty, anchor) => `<g class="node" tabindex="0" role="button" data-f="org" data-v="${esc(v.id)}" aria-label="${esc(v.organisation)}. Filter to this incident" data-tip="${esc(v.organisation)}">
+        <circle class="hit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="26"/><circle class="victim" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/>
+        <text x="${(anchor === 'end' ? x + 6 : x).toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${anchor}">${esc(trunc(v.organisation, anchor === 'end' ? 22 : 18))}</text></g>`;
+    const hnode = (h, x, y, r, lx, ly, anchor) => `<g class="node" tabindex="0" role="button" data-f="supplier" data-v="${esc(h.name)}" data-tip="${esc(h.name)}: exposed ${h.victims.size}" aria-label="Supplier ${esc(h.name)}, linked to ${h.victims.size}. Filter to these">
+        <circle class="hit" cx="${x}" cy="${y}" r="26"/><circle class="hub" cx="${x}" cy="${y}" r="${r}"/><text x="${lx}" y="${ly}" text-anchor="${anchor}" font-weight="700">${esc(trunc(h.name, anchor === 'middle' ? 26 : 16))}</text></g>`;
     multi.forEach((h, k) => {
-      const cx = (k % 2) * cw + cw / 2, cy = Math.floor(k / 2) * ch + ch / 2 + 8;
+      const cx = (k % cols) * cw + cw / 2, cy = Math.floor(k / cols) * ch + ch / 2 + 8;
       const vs = [...h.victims.values()].slice(0, 6);
       vs.forEach((v, j) => {
         const a = (Math.PI * 2 * j) / vs.length - Math.PI / 2 + Math.PI / vs.length, x = cx + Math.cos(a) * 60, y = cy + Math.sin(a) * 60;
         edges += `<line class="edge" x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
-        nodes += vnode(v, x, y, Math.sin(a) >= 0);
+        nodes += vnode(v, x, y, y + (Math.sin(a) >= 0 ? 18 : -10), 'middle');
       });
       nodes += hnode(h, cx, cy, 10 + Math.min(6, h.victims.size), cx, cy - 84, 'middle');
     });
     single.forEach((h, k) => {
-      const y = rowsMulti * ch + Math.floor(k / 2) * pairH + 26, x0 = (k % 2) * cw + 26, x1 = x0 + cw - 52;
+      const y = rowsMulti * ch + Math.floor(k / cols) * pairH + 26, x0 = (k % cols) * cw + 26, x1 = x0 + cw - 52;
       const v = [...h.victims.values()][0];
       edges += `<line class="edge" x1="${x0}" y1="${y}" x2="${x1}" y2="${y}"/>`;
-      const real = !String(v.id).startsWith('rel:');
-      nodes += hnode(h, x0, y, 7, x0 - 6, y - 12, 'start') + `<g class="node" ${real ? `tabindex="0" role="button" data-f="org" data-v="${esc(v.id)}" aria-label="${esc(v.organisation)}. Filter to this incident"` : ''} data-tip="${esc(v.organisation)}">
-        <circle class="hit" cx="${x1}" cy="${y}" r="26"/><circle class="victim" cx="${x1}" cy="${y}" r="6"/><text x="${x1 + 6}" y="${y + 19}" text-anchor="end">${esc(trunc(v.organisation, 22))}</text></g>`;
+      nodes += hnode(h, x0, y, 7, x0 - 6, y - 12, 'start') + vnode(v, x1, y, y + 19, 'end');
     });
-    return `<div class="graph"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Network of incidents linked through shared suppliers and parent companies">${edges}${nodes}</svg></div>
-      <div class="legend" style="flex-direction:row;flex-wrap:wrap;gap:12px;margin-top:6px"><span><span class="sw" style="display:inline-block;background:var(--neutral)"></span> Supplier</span>
-      <span><span class="sw" style="display:inline-block;background:var(--alt)"></span> Parent / shared tech</span><span><span class="sw" style="display:inline-block;background:var(--accent)"></span> Victim</span></div>
-      <p class="note">Click a supplier to see everyone it touched, or a victim to see its incident.</p>`;
+    return `<div class="graph"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Named suppliers and the organisations exposed through them">${edges}${nodes}</svg></div>
+      <div class="legend" style="flex-direction:row;flex-wrap:wrap;gap:12px;margin-top:6px"><span><span class="sw" style="display:inline-block;background:var(--neutral)"></span> Supplier breached</span>
+      <span><span class="sw" style="display:inline-block;background:var(--accent)"></span> Organisation exposed through it</span></div>${unnamedLine}`;
   };
 
   // ---------------------------------------------------------------- cards
   function card(i) {
     const tags = [i.sector, ...i.attack_types, i.state, i.government_level ? i.government_level + ' government' : null].filter(Boolean)
       .map((t) => `<li>${esc(t)}</li>`).join('') + (i.records_affected ? `<li class="rec">${fmtNum(i.records_affected)} records</li>` : '');
-    const extra = [i.parent_organisation && `Part of ${esc(i.parent_organisation)}`, i.third_parties.length && `Via ${esc(i.third_parties.join(', '))}`,
+    const extra = [i.parent_organisation && i.parent_organisation !== i.organisation && `Part of ${esc(i.parent_organisation)}`, suppliersOf(i).length && `Via ${esc(suppliersOf(i).join(', '))}`,
       i.threat_actors.length && `Actor: ${esc(i.threat_actors.join(', '))}`, i.data_for_sale && 'Data reported for sale or leaked'].filter(Boolean).join(' · ');
     const src = (s) => `<li>${s.primary ? '<span class="badge">PRIMARY</span>' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.outlet)}</a>: ${esc(s.title)}${s.date ? ` <span class="muted">(${esc(shortDate(s.date.slice(0, 10)))})</span>` : ''}</li>`;
     const first = i.sources.slice(0, 3).map(src).join('');
     const rest = i.sources.slice(3).map(src).join('');
-    return `<article class="card"><p class="date">${fmtDate(dayOf(i))}</p><div>
-      <h3>${esc(i.organisation)}</h3><ul class="tags">${tags}</ul>
-      <p class="summary">${esc(i.summary)}</p>${extra ? `<p class="merged">${extra}</p>` : ''}
-      <ul class="sources">${first}</ul>${rest ? `<details><summary class="more">Show all ${i.sources.length} sources</summary><ul class="sources">${rest}</ul></details>` : ''}
-      ${i.sources.length > 1 ? `<p class="merged">${i.sources.length} reports merged into this incident</p>` : ''}</div></article>`;
+    return `<article class="card"><p class="date">${fmtDate(dayOf(i))}</p>
+      <div class="main"><h3>${esc(i.organisation)}</h3><ul class="tags">${tags}</ul>
+      <p class="summary">${esc(i.summary)}</p>${extra ? `<p class="merged">${extra}</p>` : ''}</div>
+      <div class="srcs"><p class="src-head">${i.sources.length === 1 ? 'Source' : `${i.sources.length} sources merged`}</p>
+      <ul class="sources">${first}</ul>${rest ? `<details><summary class="more">Show all ${i.sources.length}</summary><ul class="sources">${rest}</ul></details>` : ''}</div></article>`;
   }
 
   // ---------------------------------------------------------------- render
@@ -407,6 +425,8 @@
     $('meta[name="theme-color"]').content = t === 'xmas' ? '#0e1712' : '#fbfaf7';
     render();
   }
+
+  let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => ALL.length && render(), 200); });
 
   // ---------------------------------------------------------------- install app (PWA)
   let deferredPrompt = null;

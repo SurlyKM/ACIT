@@ -26,8 +26,10 @@ FIELDS = f"""Each incident is a JSON object with exactly these keys:
 - organisation: the victim organisation's usual name (e.g. "Woolworths Group"). It MUST be named in the text.
   If the victim is not named (e.g. "a big four bank", "a Queensland department"), leave that incident out.
 - parent_organisation: owner if it is a subsidiary or brand, else null
-- related_organisations: other victims affected by the SAME event (list, may be empty)
-- third_party: name of the supplier or platform the attacker came through, else null
+- related_organisations: other organisations whose data was exposed in the SAME event (list, may be empty)
+- third_party: the NAMED company whose systems were breached and exposed this victim's data (e.g. "Salesforce",
+  "Bazaarvoice"). If a supplier was involved but not named, use exactly "Unnamed supplier". If no supplier was
+  involved, null. Never the victim itself and never its parent company (owners go in parent_organisation).
 - sector: one of {SECTORS}
 - government_level: "Federal", "State" or "Local" for a government body, else null
 - state: one of {STATES} (where the organisation is based; National for nationwide brands)
@@ -103,6 +105,28 @@ UNNAMED = re.compile(r"\b(unknown|unnamed|unidentified|not named|undisclosed|ano
 META_TALK = re.compile(r"\b(headline|article( text| body)?|snippet|the report(ing)?)\b[^.]*\.?\s*", re.I)
 
 
+SUPPLIER_GENERIC = set("""unnamed unknown undisclosed third party third-party provider providers platform platforms
+supplier suppliers system systems service services vendor software web website portal hosting host booking
+accommodation reservation reservations fundraising employee inquiry enquiry loyalty program programme app
+application cloud it technology tech shared marketing email crm payment payments review reviews data a an the
+of its for and external outsourced partner""".split())
+
+
+def clean_supplier(name, victim="", parent=""):
+    """Canonical supplier name, 'Unnamed supplier' for generic descriptions,
+    or None if it is really the victim itself or its parent company."""
+    if not name:
+        return None
+    name = re.sub(r"\s*\([^)]*\)", "", str(name)).strip(" .,-")  # drop '(shared technology)' etc.
+    words = re.findall(r"[a-z0-9]+", name.lower().replace("-", " "))
+    if not words or all(w in SUPPLIER_GENERIC for w in words):
+        return "Unnamed supplier"
+    low = name.lower()
+    if low in (str(victim or "").lower(), str(parent or "").lower()):
+        return None
+    return name[:80]
+
+
 def _clean(inc):
     """Clamp every field to the allowed shape so bad model output can't break the page."""
     if not isinstance(inc, dict) or not str(inc.get("organisation") or "").strip():
@@ -116,9 +140,10 @@ def _clean(inc):
         records = None
     return {
         "organisation": str(inc["organisation"]).strip()[:120],
-        "parent_organisation": (str(inc.get("parent_organisation") or "").strip() or None),
+        "parent_organisation": (lambda p: p if p and p.lower() != str(inc["organisation"]).strip().lower() else None)(
+            str(inc.get("parent_organisation") or "").strip() or None),
         "related_organisations": [str(x)[:120] for x in (inc.get("related_organisations") or []) if x][:10],
-        "third_party": (str(inc.get("third_party") or "").strip() or None),
+        "third_party": clean_supplier(inc.get("third_party"), inc.get("organisation"), inc.get("parent_organisation")),
         "sector": pick(inc.get("sector"), SECTORS, "Other"),
         "government_level": pick(inc.get("government_level"), ["Federal", "State", "Local"], None),
         "state": pick(inc.get("state"), STATES, "Unknown"),
