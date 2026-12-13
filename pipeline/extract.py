@@ -127,7 +127,7 @@ def _clean(inc):
 
 def extract_article(item, body_text):
     user = (f"Headline: {item['title']}\nOutlet: {item['outlet']}\nPublished: {item['published']}\n"
-            f"Snippet: {item.get('snippet', '')}\n\nArticle text:\n{body_text or '(not available)'}")
+            f"Summary: {item.get('snippet', '')}\n\nArticle text:\n{body_text or '(not available)'}")
     out = _ask(ARTICLE_PROMPT, user, max_tokens=2500)
     return [c for c in (_clean(i) for i in out.get("incidents", [])) if c]
 

@@ -102,7 +102,9 @@ def main():
 
     # ---- Trackers: every incident with the ORIGINAL links the tracker cites.
     for tr in trackers:
-        log(f"Reading tracker {tr['title']}")
+        log(f"Reading tracker {tr['title']} ({len(tr['text']):,} characters of text)")
+        if len(tr["text"]) < 2000:
+            log("  page text is very short: it probably loads its list with JavaScript, so a plain fetch can't read it")
         try:
             found = extract.extract_tracker(tr, settings["start_date"])
         except Exception as exc:  # one bad tracker never stops the run

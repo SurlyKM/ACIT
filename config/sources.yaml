@@ -96,10 +96,14 @@ sources:
     type: tracker
     enabled: true
     url: https://assured.au/insights/australian-breach-tracker/
-  - name: Ironsights breach tracker
-    type: tracker
+  # Ironsights rate-limits page scraping (429), so its RSS feed is used instead.
+  # fetch_body: false = use the feed's summary only, never open each article page.
+  - name: Ironsights breach feed
+    type: rss
     enabled: true
-    url: https://ironsights.com.au/australian-data-breach-tracker
+    url: https://ironsights.com.au/australian-data-breach-tracker/feed.xml
+    au_filter: false
+    fetch_body: false
   - name: Bright Defense list
     type: tracker
     enabled: true

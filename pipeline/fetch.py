@@ -66,8 +66,11 @@ def fetch_google_news(src, mode, start):
 def fetch_rss(src, mode, start, au_keywords):
     feed = feedparser.parse(http_get(src["url"]).content)
     items = []
+    use_body = src.get("fetch_body", True)
     for e in feed.entries:
-        title, snippet = e.get("title", ""), _strip_html(e.get("summary"))[:500]
+        # Without page fetches, keep more of the feed's own summary for the model.
+        title = e.get("title", "")
+        snippet = _strip_html(e.get("summary") or (e.get("content") or [{}])[0].get("value"))[: 500 if use_body else 3000]
         if src.get("au_filter"):
             hay = f"{title} {snippet}".lower()
             if not any(k in hay for k in au_keywords):
@@ -75,7 +78,7 @@ def fetch_rss(src, mode, start, au_keywords):
         items.append({
             "url": e.get("link", ""), "title": title, "outlet": src["name"],
             "published": _entry_date(e), "snippet": snippet,
-            "source": src["name"], "kind": "article", "fetchable": True,
+            "source": src["name"], "kind": "article", "fetchable": use_body,
         })
     return items
 
