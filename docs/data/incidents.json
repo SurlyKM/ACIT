@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-13T10:14:11+00:00",
+  "updated": "2026-12-13T10:29:45+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,16 +8,18 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 82,
-  "source_count": 489,
+  "incident_count": 92,
+  "source_count": 514,
   "pipeline": {
-   "articles_processed": 720,
-   "duplicates_skipped": 1692
+   "articles_processed": 844,
+   "duplicates_skipped": 2734,
+   "prefilter_skipped": 66,
+   "prefilter_attached": 2
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 1151
+    "items": 1150
    },
    "ASX announcements": {
     "ok": true,
@@ -78,7 +80,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-13",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -1818,7 +1820,7 @@
     "Unauthorised access"
    ],
    "data_types": [
-    "other"
+    "employment"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -2425,6 +2427,13 @@
      "title": "Cyber criminals steal data of millions in separate attacks on Woolies and Australia Post",
      "date": "2026-12-10",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLUpvNkV0V1YtQ0kyX2U3Q29BZ3ltNGZEMVdPVWx5aHJzcFlXZlhtcWFaZE13T1VVVmhFRVVnZ3FsbDRRY3BBcUlLYW1pYWlpX3FqSjVyTU8xdGEwel9qTVdwWUFjVjZuT0duN1Foa0x4MFNKVVJ2U3BsVHhWRG5IRVRRRFRsZmk2bGZvZV9JeVZrdW41WnBTLUlSNFF5XzZLUk40bkVJLUhXREdySXRtTjVKSGZyNmY1SnlXYmpLX2xTU1R5Z3FJYk1icERJSDJBSjNWY1V4TlhveWdwWktXVg?oc=5",
+     "outlet": "SMH.com.au",
+     "title": "A supermarket, Australia Post and a big four bank: Why this spate of cyberattacks is different",
+     "date": "2026-12-11",
+     "primary": false
     }
    ]
   },
@@ -2756,7 +2765,8 @@
    ],
    "data_types": [
     "contact",
-    "credentials"
+    "credentials",
+    "name"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -3558,7 +3568,8 @@
    "state": "NSW",
    "attack_types": [
     "Third party",
-    "Data breach"
+    "Data breach",
+    "Unauthorised access"
    ],
    "data_types": [
     "other"
@@ -4039,7 +4050,7 @@
    "third_parties": [],
    "sector": "Technology",
    "government_level": null,
-   "state": "Unknown",
+   "state": "National",
    "attack_types": [
     "Unauthorised access"
    ],
@@ -5652,15 +5663,17 @@
    "third_parties": [],
    "sector": "Technology",
    "government_level": null,
-   "state": "Unknown",
+   "state": "National",
    "attack_types": [
-    "Unauthorised access"
+    "Unauthorised access",
+    "Data breach"
    ],
    "data_types": [
     "name",
     "contact",
-    "other",
-    "id_documents"
+    "id_documents",
+    "address",
+    "financial"
    ],
    "records_affected": null,
    "detected_date": "2026-10-26",
@@ -5708,7 +5721,8 @@
    "id": "bathurst-rsl-club-2026-10-26",
    "organisation": "Bathurst RSL Club",
    "keys": [
-    "bathurst rsl club"
+    "bathurst rsl club",
+    "bathurst rsl"
    ],
    "parent_organisation": null,
    "related_organisations": [],
@@ -5718,7 +5732,8 @@
    "state": "NSW",
    "attack_types": [
     "Unauthorised access",
-    "Data breach"
+    "Data breach",
+    "Ransomware"
    ],
    "data_types": [
     "other"
@@ -5727,7 +5742,9 @@
    "detected_date": null,
    "disclosed_date": "2026-10-26",
    "data_confirmed_taken": null,
-   "threat_actors": [],
+   "threat_actors": [
+    "Qilin"
+   ],
    "ransom_demands": [],
    "data_for_sale": false,
    "asx_listed": false,
@@ -5748,6 +5765,13 @@
      "title": "Listed in breach tracker",
      "date": "2026-10-26",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1o0SXZ1eEJCRjFvU1FWaDBXRy1kTTVnRUZaVVA2UVZISzdvNzMwa1ZUeXNMWWRzVEtXMVZudW53RmUyM1JrbG5ic3pZVWR4Vi1lOGxYNFREbFZJRkROYnhnRjZXQ2pEM2ZWU2ZXanRia0xCQ1VNZXd3OUFtNUw4ZUxn?oc=5",
+     "outlet": "shattered.io",
+     "title": "Bathurst RSL Ransomware Attack: Qilin Claim, Club Reply",
+     "date": "2026-10-26",
+     "primary": false
     }
    ]
   },
@@ -5756,7 +5780,8 @@
    "organisation": "Campbelltown Anglican Schools Council (St Peter's Anglican)",
    "keys": [
     "campbelltown anglican schools council st peters anglican",
-    "campbelltown anglican schools council"
+    "campbelltown anglican schools council",
+    "campbelltown anglican schools"
    ],
    "parent_organisation": null,
    "related_organisations": [],
@@ -5765,7 +5790,8 @@
    "government_level": null,
    "state": "NSW",
    "attack_types": [
-    "Unauthorised access"
+    "Unauthorised access",
+    "Ransomware"
    ],
    "data_types": [],
    "records_affected": null,
@@ -5792,6 +5818,133 @@
      "outlet": "Cyber Daily",
      "title": "Campbelltown Anglican Schools Council: original source",
      "date": "2026-10-22",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOHRnVFBHWHdaR2NsNUJGYjRYZWpORjBxcW1kRE5uQlZVN2JIU1RVejFfRzdKWGxweWpBbDdEZTdpM1MtYlAtcVFSQXpkSkt2cHZjRmc3WGJRMlQ1NmhsNFZCaGU5V0RCZ09LZktGSEFndnljRmRwVmtWVTdNZEtaOGtnRzJIY3AySm4zZ2V4OXVwekR2elBXNlhMUkFQdExsNEJFVHNzRTU3QmZNWTRiVGRsSnZ5YWVlVW45bWRFUTBJRUZmajBPM2JRc2lfUlh1UzFzeHdfUm8yMUM1X0dIQ2VmQ3R5YzBYeWc?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Campbelltown Anglican Schools Council investigating cyber incident following ransomware claims",
+     "date": "2026-10-22",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQnFEWTlkdDl4SUp5czAxSEJFN1pSRnNBWGR5QU4xM1ZNMGp0NlBtaEV3UWJGUmdPd0FpX3JDQ01qY2JQclV1V1FxaDlHZkNsOFlsZ2ptRHB4MEtjZUE2V3F1blVQMlRaRVVmRkw1YmpDOHFrZWFncm9QNXp2VjdsdWJuVDl0eUx2YjdzaDl1OEFyUjdCZXg1cUVOdmRua2hKT1pjRk12cjloNmhPc3Q5Ukc2X25xQ0p3XzNBMHh2ZXd4bWY2YW5mck1MMHRrN094UDB1SnVYUVZXaXFaaExoRGhvdVJHLWhfUkloSDZ1MkhwLUM3OTRyNUxjLVBwbnNHaUw1d3hQZjBSZHVhLXNEb2o2b2hzZ2p6N0dz?oc=5",
+     "outlet": "The Daily Telegraph",
+     "title": "Campbelltown Anglican Schools hit by ‘cyber incident’",
+     "date": "2026-10-26",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "australian-broadcasting-corporation-2026-10-22",
+   "organisation": "Australian Broadcasting Corporation",
+   "keys": [
+    "australian broadcasting"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Media",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Other"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-22",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "The Australian Broadcasting Corporation wiped staff devices after they were exposed to a new, sophisticated cyber attack.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-22",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSGRINGhhX043MDNKZlcxVmxpUklxOWU2UGtVcVEwR3ZDV0lPWWpMQ1I1NXh3bzhXa1ktSldpc0JlMHl0dXdHQmJuVkpYYl8zNnpJRVJwWmhKd2kyU0pvaENKajRJS2RWcGpjaEhGcVlrV1dMSnl3OTI2Ul8xenh4QkRDYzM1NTdYbDNhSXpaWnNhNWtI?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "ABC wipes staff devices exposed to new, sophisticated cyber attack",
+     "date": "2026-10-22",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "virtual-ideas-2026-10-22",
+   "organisation": "Virtual Ideas",
+   "keys": [
+    "virtual ideas"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Other",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Ransomware"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-22",
+   "data_confirmed_taken": null,
+   "threat_actors": [
+    "Lamashtu"
+   ],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Sydney-based visualisation firm Virtual Ideas was hit by a Lamashtu ransomware attack.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-22",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcXFheFEyMm5RMW00RXRac3d3T0ZCSFR4X0dNRHZuNzdkdmN5WHozZjNEelJ5NGloVTNGMFZGb0JtT2FMWHNXQlZmSGFQZkZQdzJNX0p5Sk5ZUW9SOG5HaDE3RUNYR3dYT0Z0WWJlLVN3cHQxbU9lTm43eHNVbmIwOVh1OHVRUmdrTWdjcGNjTjNRV3FIMjF4c0czMzdKSVVCLWdKTGViV2ZwbnlkR1lTYmZ3Zzh2NVFETWNGam0wWnNFcDVxQldIcl9B?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Sydney-based visualisation firm Virtual Ideas hit by Lamashtu ransomware attack",
+     "date": "2026-10-22",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "nick-scali-2026-10-21",
+   "organisation": "Nick Scali",
+   "keys": [
+    "nick scali"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Other"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-21",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Furniture retailer Nick Scali was hit by a cyber attack and has incurred a near $1 million bill in responding to it.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-21",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaEc5T2I3eXM4ZHd4MndpZ2xJZlF2bnNYNUM2eE83dWpTcHlqdnRucnctTmt1cDlZMzBLOVVXQVNvNWl3X0JLdU5PX2k5bXFsRnBLUmtrQ2RpVGhScWlMYm5BcUhKX3p0V29xeHEyb1BUa2oyVjZFdTRxOVFfNVp4YTMzVWNXd1V4cElYX2lfN0lQbE9OY1FMeF9DRTcxV0htYzFCZ1hzdnNuRHJKd1FIVmwyYkl5RnVEUTdELWdydHVOZDBSb2dibmxB?oc=5",
+     "outlet": "Capital Brief",
+     "title": "Nick Scali racks up near $1m bill fighting cyber attack",
+     "date": "2026-10-21",
      "primary": false
     }
    ]
@@ -5904,6 +6057,82 @@
    ]
   },
   {
+   "id": "poole-group-2026-10-16",
+   "organisation": "Poole Group",
+   "keys": [
+    "poole"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Other",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Ransomware"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-16",
+   "data_confirmed_taken": null,
+   "threat_actors": [
+    "LockBit"
+   ],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Poole Group is investigating a LockBit ransomware attack. Details of affected systems and data were not available.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-16",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOF9BaUlfWF9iNkVjTFo3WktiMllGdXktelZWV1lTLUp5MV84U1AwVEVPOElmWGJ5TmM5UHEtbTE2S3VLcHVhX3E2b0pvTV8tOE1KU0NOVEtPdmFWNVVpOW8yNnNQM2lxUVdDc3I1RVNyMEhEeUNEa1dOMUxJZWNnc1pGYkFPV1lEd25jRTl4VW04SVFnMzNId0VpaFExWmRlZ0VyWQ?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Poole Group investigating LockBit ransomware attack",
+     "date": "2026-10-16",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "hunter-neurology-2026-10-15",
+   "organisation": "Hunter Neurology",
+   "keys": [
+    "hunter neurology"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-15",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Hunter Neurology is investigating claims that patient data was breached. The claims are unconfirmed and no details of affected records are available.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-15",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXJ6TF8tOGZUV0FTcVNadlZNRGNzejRWeElHMG1wZ3NBM1ZoY0VNNlhIYVFOVlN2ZnViQ2lzTFFJMHp6SExrOF9rdWZvUzd5dWlWb1NtQlVKYjlTM0x6SEVmbHFXUE1qcEVIZTBSRldjZkNZOG1KQmltNmdGUXBpRW5RS0xnaTY5Si1pcndGNWdpdElEX0g0dGlCN0Jva2ZTZU5tY1g3NXJJUXZL?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Hunter Neurology investigating patient data breach claims",
+     "date": "2026-10-15",
+     "primary": false
+    }
+   ]
+  },
+  {
    "id": "mandurah-ses-2026-10-14",
    "organisation": "Mandurah SES",
    "keys": [
@@ -5916,7 +6145,8 @@
    "government_level": "State",
    "state": "WA",
    "attack_types": [
-    "Unauthorised access"
+    "Unauthorised access",
+    "Ransomware"
    ],
    "data_types": [
     "other"
@@ -5944,6 +6174,13 @@
      "url": "https://assured.au/insights/australian-breach-tracker/",
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
+     "date": "2026-10-14",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3Q1SFVZMmtfa0ptQ2JmNXNZazgtb3RSVlBabUJKeFQtbU5PbTVhc1JzejBZelgxSGI1aHlHamJzalB2aldsRlhVMUhQeDkxa0FwdVhPMFFpelFKdWctcHI2bnY4bzZiN2hoQW40U1dVMDNWMVVyNG85ZVJpOEh5RHdlRW9SQ0gyU2dyb3dacGFBd3BZYWRlSDlGczdOQXItS3dTRkxwRnF3aG5WbHVnZDlQdHRoUQ?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Mandurah SES confirms operations unaffected by ransomware attack",
      "date": "2026-10-14",
      "primary": false
     }
@@ -5990,6 +6227,50 @@
      "title": "Listed in breach tracker",
      "date": "2026-10-13",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMmtESVBiZTBnejNNdTZiZ1BIWVFIenI2NktEbTFjNDJ3NDJaZlpMbVQxYXp6dUJaWG5FTDNCVWxRS3VVelJHQUlscjJhQTNxeUNNY2FlNDBtOTlmcTgyMlNUaWwwZVNtcFNHRWN1RlYtZllYYVk2bGstSnE1RnMweDJyU0V5TU5EMGtXU183RmZhb1JOTnNDbE9LQ2dLTnlYWW5HRFFsdk1zZ2JzbUtLMUNrVEZoSXN4cVFXMFlyRU14R01TbmpUT290cFRwa2Yza3FJ?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: All Souls St Gabriels School investigating cyber incident in wake of ransomware claims",
+     "date": "2026-10-13",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "icon-2026-10-13",
+   "organisation": "Icon",
+   "keys": [
+    "icon"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-13",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Icon fell victim to a data breach. The organisation is a health business operating in Australia.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-13",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZU2YtMGFtMWE2VGxNYlpFYmt1VEk0Zm55Zl9xaVdGQ1l2Ym45c3BQYWMzWExVQ1Z4S0d3Y2pUcTNBbkxITllOSnFoUjZQaEJBLThPNEgtb3R4NWxVYnpvZWlpS0ltMGVk?oc=5",
+     "outlet": "Australian Journal of Pharmacy",
+     "title": "Icon falls victim to data breach",
+     "date": "2026-10-13",
+     "primary": false
     }
    ]
   },
@@ -6030,6 +6311,13 @@
      "title": "Listed in breach tracker",
      "date": "2026-10-12",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOS19BaFJRMEdMZVdxUmxRMWRrUGlKbDNaelI0ZHZ4V0NVQlBzVEpFYVpSeTFrMkZCdGJnUjhlRV9sbDFWRGd3UzJ6TG40eVRKWm5OajBzOElHOVF5Z1AtaElKM0RBWm9WbG9uY2NjVlVWbFhwWHd0RlZBOXlyRTRzeTg5YXhWTTl4cGJldXJFSVJGeTZWZjB3QXpONlZ4SENBbnJYZ3kwTmFoU29hS2xJdmN0WEtBRVFPc1pvdmZSa2JURnFqVnJGbFdYSmdKS24wUDJoVHZVRHllVHdMWXE5Q3lZMlB0V3NXTWdrRkVZaW9fZmNYQ2Y3c3pkNUZzZG1EVXBJODlUMndpV2MyU2F4MDFoRDlycjFjN2ZrNXhvcVVfVmxNVTlUcXd3YUNZX2hFcXd6dTJ4eGpsMnNubE1fYTRYWHB6Z09aaEItNWZ6b08?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Australian patient data compromised in Icon Cancer Centre hack",
+     "date": "2026-10-12",
+     "primary": false
     }
    ]
   },
@@ -6040,7 +6328,9 @@
     "icon oncology"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "Icon Cancer Centre"
+   ],
    "third_parties": [
     "Unnamed supplier"
    ],
@@ -6124,7 +6414,7 @@
    ],
    "records_affected": null,
    "detected_date": null,
-   "disclosed_date": "2026-10-08",
+   "disclosed_date": "2026-10-07",
    "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
@@ -6134,6 +6424,13 @@
    "summary_from_primary": false,
    "first_seen": "2026-12-13",
    "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMEZINWRBTUlmNkdaeFRUX2F5Q1ZzSWpyQ3J4YXN4VXZUSFVzQ09OX0xkUlJCd2l5UUdubFBxZmEzbmFoWGM5UjVZSFBUbWFCUlhLNTFwNll3VEtUWGg0VjRqSEl2UG9MT3RUUzV5eFdwY2E2RmpVZm9GTFUtSVRDWFpCdFVIcXNfVUJfTW9HcGphaG0xcEk1Qy1pLWhHZndFNVdiNHlfd2Y4d3NxQWhwUjhEWE5VaEljTDMwcXdubkhhN3F0Uno4RGE1UdIB0AFBVV95cUxNR3paY1JJTVZETDJBTk9WcWJmSTVUVENyWHhKRjA0VWxKZXlGamFtdUJORWI5VFhqUnBoMVZ6VWdFbW16OUN2R2MtOGtuenpGN3lJUkgzR1k2Q0RFMnRrdl9RT1NWaFRYNGlZZGhndE5Nb3Z3c1F2dDZKMUg1Z3NhcFdPYUZETTV0TjJudEZ2WE5oeGg1MFMyUk1SRkxFZXNFTGtOX214WDF4ZWV2UV9QY1dXQ3ZCdUhFbkVVSVQtTy1IY1ZPV2N3d3lQTHBKQlZx?oc=5",
+     "outlet": "7NEWS",
+     "title": "Patients notified after personal data stolen in cyberattack on St Andrew’s Hospital in Adelaide",
+     "date": "2026-10-07",
+     "primary": false
+    },
     {
      "url": "https://www.abc.net.au/news/2026-10-08/group-of-individuals-impacted-by-st-andrews-hospital-data-breach/107243514",
      "outlet": "ABC News",
@@ -6158,6 +6455,102 @@
    ]
   },
   {
+   "id": "asos-2026-10-06",
+   "organisation": "ASOS",
+   "keys": [
+    "asos"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-06",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Online fashion retailer ASOS suffered a data breach affecting customers in the UK and Australia.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-06",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVVOT1FqT3JOVXRMYnE0N0t0MDdsQjI2bWUteUJvRXg3OEpxcGxuRVUyVEdPbXdqeHhIMWpZNG1ZZnZhaXoxLXRLSG9ZZHpDeXZVOHZiZE5XVGpjTnktNjFwYVhWa0pzUWV4TVUtNUJuMXRhYmJEN0YwcGhHUThXNzVGWWpQWmc?oc=5",
+     "outlet": "Beinsure",
+     "title": "ASOS hacked in data breach affecting UK and Australia",
+     "date": "2026-10-06",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "medicare-2026-10-06",
+   "organisation": "Medicare",
+   "keys": [
+    "medicare"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Government",
+   "government_level": "Federal",
+   "state": "National",
+   "attack_types": [
+    "Data breach",
+    "Unauthorised access"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-03",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "A Medicare data breach in Australia is linked to OpenAI, which has responded and promised faster incident reporting. Other details are not stated.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-06",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU3I1Ykp4TGdLdlFxbjk0d1k5OGUyY0duNk9VSlVTaXAyeVVmWmVvUVd2ekt2N1Z5cUExLTBvcWhSemoyTkJKMDBySWJSUWpyQjVCUTlMVVBIS3FYR2pXODRVLUd4cUEtZ2xoZHRUZjZzZldrUU9Vdnd0RmpobVc1QUV1RUQyZnM0T29OSnVwZnZRNjZLd25JM0t6N2FrMjJMdGJpOTg5QXBrRnRjcHlCOWdtWkloYU0?oc=5",
+     "outlet": "The Conversation",
+     "title": "Australia’s Medicare breach reveals a new kind of cyber threat. How must NZ respond?",
+     "date": "2026-10-01",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRnBpck00bWUwT3VkX2tXenhiSG11dVFtTWNPd3hnb21hMEFlSnJHSVVDVVBtVF9ZaHdzd0xwa3o1aDBGNWRPcjIyc2drNzNGbVdkVUF6WVdnR3ZKLUxJTlAtRnp5clRFaUwwbGRWbFlVZUpad2xqcktfN0locmV5THNYNG5jdS1kWWJyMGRXQmN1SVlEVXVSaDE2N0FyZW1PMmlMOTE0UmhJM3ZNTzdFU3RnNWJiRHJjVEpXTVZJZUx4NEZNZUZtSlpEWEc?oc=5",
+     "outlet": "VicNews",
+     "title": "What does the OpenAI Medicare hack reveal about Australia’s cyber security?",
+     "date": "2026-10-01",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOFA0bFJYUzRUYS1kQzdyS3BpUVlKd1RzaVhBZUdsUzR0ZjU1SS1WSDd6NW0xQUpSdnhuMmZZeUI2M1BFdXpCamU1UDYzd1VhODV1U3pYZlNwUG8yRDEyTmJGMTBRNmNvY21ZakloSGdiTFlGZUswY2V0ODBRY212V3R1T3Vid2NuZ2xuZ2htTTZaSExjTmZIM0IzOXFTRTVQQXlCYkJ5c3JsbXlzLVhON1pfckNnQlJNaXRKUnh0bE1kX2NaazBkREpWTW55V0ZTdDBrekl0VGFweHJ1aXZ3dXBsV3dpSTBRdHpyNVBZQQ?oc=5",
+     "outlet": "The Guardian",
+     "title": "OpenAI’s Medicare attack has exposed Australia’s ‘tech debt’. Fixing it could bring a big bill for taxpayers",
+     "date": "2026-10-03",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUExjQ1VzSnhsVGFzWXlEMDBmZVFXcVlfNkZKZVNQZjVtZGFGdVBEVENFNkZqSXlBYVFNSmJxTWlsbTBOUnF3QXd6bTRoRmt5cFEtMWtnSER1d1ZfTTFid0JSZ3pLZGZUb1lXdG9ZNzNDZXk2N1dHV05ZVC1uUzh0TWtDbzVSdm5IMzJjeDFfck9MU3RYX1BuTFI4VHJXMXZrLTBEZlVXcHdSejB0SUZPQkRpN2tFdXpLak52QjdpNGJwWXMxbGxLcmp30gHPAUFVX3lxTE1vRERGYi1nU3VWa1BpVzZQUnlqdVVrNVhPY2VkQzdXbFV2VzBPZkgxZ2xadmE5Wmd2bnlaa1N4bS1GbXgwUW5IcTZtclh4ekVGRXhNZmoxTTd4enotdVZVMzN3N1JqU1pVMXZmcE5tSjVnV1hBb193UTF6S29reUNLRWJnSkxCUnJYSElvVExGZ0gxcG0waHYwUTgtSDFUSVJ5Q2diTUtKRkZFRmJRYnhfQUg1V3lIMTlKX2tORS05elh0SVBMU19VbTR1NDNIdw?oc=5",
+     "outlet": "Firstpost",
+     "title": "OpenAI addresses medicare data breach in Australia, promises faster incident reporting",
+     "date": "2026-10-06",
+     "primary": false
+    }
+   ]
+  },
+  {
    "id": "ofx-2026-10-15",
    "organisation": "OFX",
    "keys": [
@@ -6176,7 +6569,9 @@
    "data_types": [
     "name",
     "address",
-    "dob"
+    "dob",
+    "employment",
+    "credentials"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -6219,6 +6614,27 @@
      "primary": false
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSnRwY2tfcU52ZnNuaU5iZjBnZFJlMURjMmVYeU04SXlfenJIVUM3cS1tVTFwd2xrWmZubEpiTnBRTUJjVGo0R2JUYXlXVDh2Ui1QWHpaMUl4SWtfUW44SmVjajJqUjZwMXFpaXZIdWc2blVqZ1JZU1liLWxEcmh5MElWVWwwd1NCQURXOTZNN3NjR0JuaTB3d2dUZ3RzbUl1cGtobTJSejM5OEFIa0JBM0YwNEpxRms1TXVZbmIyZHBjeGk1V1JicE11SlhCd2syVXhfS3lXalZ3ZktXQXfSAeoBQVVfeXFMT1JPOWN0VlpDcUZaLXF6bzBlYXNTTUdXTHRJeTVtZGRocFh3QVZpbHRaR3l2NVRGOEFIS2VGNVRGVFV4bXkycG83VXhyREFZb2l0a1F1cENOMG51MWtGTE8zcE9LamZTWDRfWmxGSDJkN1pvTUFFOFdpamZ5bmItRmUtbkF1OEMyYW5XN3NJUVNxSGk4ME85bXZvMGh5dzdvOWhtOHc5Q25JMnJwaXVlbVd3ejZiT3pySTlHOUR3cGZjb3AzZkhZdUUtdDFVckhkcEVnblVieTlKU0VuRnBET3lqOE8welhENTd3?oc=5",
+     "outlet": "Business News Australia",
+     "title": "OFX investigates cyber incident involving client data as $247m Equals takeover remains pending",
+     "date": "2026-10-02",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRngya1d2dGpUN3hLbm9EQllJRVE5aDFSbGs2WFpZS0d0VG1vSExMTmRyWUpPSXFnazNYTjhBV2lYdG55U1Fmbzh3Umo2SXNTT1lfN2g0ck5YVExZZGF3ZWlZNFZ6b2VsQ2VGUmJzdVFoVHZ2dWNjZ3NmdWZtLW0wMGptcm5uSlc5dzNVWHlCaDY0V3JTVlBaQ2dCWm1pSVRfTDk3ZzFGZ29xdHpfalhMUEdycWpRV25PZEZidHlLbVM4VktENWs4WmxR?oc=5",
+     "outlet": "Capital Brief",
+     "title": "Fintech OFX flags cyber incident impacting client data",
+     "date": "2026-10-02",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTE9YOXUtVUEwYkRfbS1DTEhUdTB6bDA2aXppajN6S2Z2ckZ6cE5tSlhlajFGSUxLLXlSb19xckw4UDBqdHQ0aHppQ1ZnVExHaGdQQnJ2aGo3REdrOFhXVF82U0FDVFpSczNTX21LbHFpblFYOXc2T2xINUpmZWNrRzJqWkloSWZkZnQwcC1iejNJMjlXWklZVdIBWEFVX3lxTE1WcXhPZURVVlAzUE1UYmYzMUw5ZjFUamxVUzA4aUJOQ0wwV3ZkZlBqSTR5NkhfU2hDS3doUkhVcmhWV2w2Y19laklzY3lmall2Y09ORUk2d1I?oc=5",
+     "outlet": "Law360",
+     "title": "OFX Probes Client Data Breach, Says Funds Unaffected",
+     "date": "2026-10-06",
+     "primary": false
+    },
+    {
      "url": "https://www.ofx.com/en-au/security/incident/",
      "outlet": "ofx.com",
      "title": "OFX: original source",
@@ -6244,6 +6660,87 @@
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
      "date": "2026-10-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQV2FlbkhyQUFLY2Q4aW1PekQ2UDUxaVlTY1JVbndxcHVDNU9rVVNSc1AtSmptWU83bEllamdodEN6Q00zazNycmZUU29aSWxzOU5nR2oxS2UxOGFZQ2V1bVYta200SnJRSFNzX0FZbDE5YXIxUm1jdkJmWWlYLWVad2hmU2lteDhlVDEtZTRKSjV6QjBRUmowam1rNXAxOFA5UF9VbzNKTkxKTkZwQzdOTGRhanNLaDk5N3ZNNFlZVHhvcXctbDk5Tm5UODdyMWNVeVprNlJldUh1c196a3NpRnlyTkg3VXdHbU5xTzdxLWxHZHFjV0pOaHdkNWpqSDlnV1g2S1dQdXZVUGNWTXB6eDg3VUZQTy1qeXg2YU9lWE5tWlMxUWdSNG9iQl94V0JQa3FB?oc=5",
+     "outlet": "NZ Herald",
+     "title": "Kiwi’s name, birth date and secret answer exposed in OFX breach",
+     "date": "2026-10-15",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "medibank-2026-10-02",
+   "organisation": "Medibank",
+   "keys": [
+    "medibank"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Finance",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-02",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Medibank is facing two court actions over a data breach. The available details do not state the number of people affected or the data involved.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-02",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblNZbHFuRlUtRWxvR2xjcDNjTEV6Q0JwUl90azJmaWJsLWhGd0tuc04xQ205amtYc0tZbjRTbFNaZHVMcldiek53cmJWSnFzMF9IdWt2N3ZkY19fdlJFeTVRQTFUbVU3VkF2QkVVMTVyR3lGank1a0tYNUFXV1JVVzhDOGN2WWZaRkg3cGZMU1BxUy1VRFNHRTN3aDF6NWRWUlh5cGtLMzlnWWRMOEJWZFpLcw?oc=5",
+     "outlet": "Nine.com.au",
+     "title": "Medibank facing dual court actions over data hack",
+     "date": "2026-10-02",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "st-james-anglican-school-2026-10-01",
+   "organisation": "St James' Anglican School",
+   "keys": [
+    "st james anglican school"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Education",
+   "government_level": null,
+   "state": "WA",
+   "attack_types": [
+    "Ransomware"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-10-01",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Western Australian school St James' Anglican School is investigating a cyber incident after ransomware claims. Affected systems and data are not yet confirmed.",
+   "summary_from_primary": false,
+   "first_seen": "2026-10-01",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZFQ1cW5na3dSTkNVdWlra2JFNDlBRG1SRUh4UmJadVR3QnFpdFp6SzJ5V1Q4d21lT21EaVJCa0JkazVRMVpuVWU3bG5DcjUyUmlYVDg1YzVuVHU3QUJqRnYyYWlzQW43bnY0dndEdEEyX19tLTVrWDRfZ2czS0pia1VCTHFHTVFaaE9XdmM3b2NlQXFSeWxsdFJ6MlFqRkF3Y3hneW92MUlOMWtObTNFZ1phVlJMZ1VHc3pzMlFSbWEtbU9oOGdvdl85SGNFa3FuVEN4ZQ?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: WA’s St James’ Anglican School investigating cyber incident in wake of ransomware claims",
+     "date": "2026-10-01",
      "primary": false
     }
    ]
