@@ -1,7 +1,7 @@
 /* Service worker: makes the site installable and usable offline.
    App shell = cache first (bump VERSION when you change html/css/js).
    Data = network first, falling back to the last copy so the app still opens offline. */
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'data/sample.json'];
 

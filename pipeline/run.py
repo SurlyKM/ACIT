@@ -8,9 +8,12 @@ seed:  one-off backfill from settings.start_date using month-by-month
 import argparse
 from datetime import timedelta
 
+from collections import Counter
+
 from . import extract, fetch
 from .merge import find_match, merge_into, new_incident, add_source
-from .util import (DATA_PATH, STATE_PATH, canonical_url, domain_of, is_primary_domain,
+from .prefilter import PreFilter
+from .util import (DATA_PATH, FILTER_LOG_PATH, STATE_PATH, canonical_url, domain_of, is_primary_domain,
                    load_config, now_iso, parse_day, read_json, title_key, today, write_json)
 
 OUTLET_NAMES = {
@@ -68,6 +71,38 @@ def main():
         run_urls.add(url_k)
         run_titles.add(title_k)
         fresh.append(it)
+
+    # ---- Pre-filter: skip non-incidents, attach repeat coverage without a model call.
+    pf = PreFilter(cfg.get("prefilter") or {}, aliases, window)
+    filter_log = read_json(FILTER_LOG_PATH, [])
+    tally, kept = Counter(), []
+    for it in fresh:
+        decision, rule, target = pf.decide(it, incidents)
+        if decision == "model":
+            kept.append(it)
+            continue
+        tally[decision] += 1
+        filter_log.append({"date": it["published"], "decision": decision + (" (shadow)" if pf.shadow else ""),
+                           "rule": rule, "title": it["title"][:200], "url": it["url"]})
+        if pf.shadow:
+            kept.append(it)  # shadow mode: log only, behave as before
+            continue
+        if decision == "attach" and not args.dry_run:
+            url = it["url"]
+            if "news.google.com" in url:
+                url = fetch.decode_google(url) or url
+            add_source(target, {"url": url, "outlet": it["outlet"], "title": it["title"][:200], "date": it["published"],
+                                "primary": is_primary_domain(url, primary_domains)})
+            state["urls"][canonical_url(url)] = it["published"]
+        if not args.dry_run:
+            state["urls"][canonical_url(it["url"])] = it["published"]
+            state["titles"][title_key(it["title"])] = it["published"]
+    rules = Counter(e["rule"].split(" '")[0].split(" of ")[0] for e in filter_log[-(tally["skip"] + tally["attach"]):]) if tally else {}
+    log(f"Pre-filter{' (SHADOW, nothing skipped)' if pf.shadow else ''}: {tally['skip']} skipped, {tally['attach']} attached as sources, "
+        f"{sum(1 for i in kept if i['kind'] == 'article')} to the model" + (f"  [{', '.join(f'{k}: {v}' for k, v in rules.items())}]" if rules else ""))
+    stats["prefilter_skipped"] = stats.get("prefilter_skipped", 0) + (0 if pf.shadow else tally["skip"])
+    stats["prefilter_attached"] = stats.get("prefilter_attached", 0) + (0 if pf.shadow else tally["attach"])
+    fresh = kept
 
     trackers = [i for i in fresh if i["kind"] == "tracker"]
     # Primary sources (ASX) first so they're never the ones deferred, then newest first.
@@ -180,6 +215,7 @@ def main():
     }
     write_json(DATA_PATH, data)
     write_json(STATE_PATH, state)
+    write_json(FILTER_LOG_PATH, filter_log[-500:])  # audit trail: what the pre-filter skipped or attached
     log(f"Done: {len(incidents)} incidents, {data['meta']['source_count']} sources")
 
 

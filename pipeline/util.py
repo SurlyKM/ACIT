@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "sources.yaml"
 DATA_PATH = ROOT / "docs" / "data" / "incidents.json"
 STATE_PATH = ROOT / "state" / "seen.json"
+FILTER_LOG_PATH = ROOT / "state" / "filter-log.json"
 
 UA = "Mozilla/5.0 (compatible; au-cyber-incident-tracker/1.0; +https://github.com)"
 SESSION = requests.Session()

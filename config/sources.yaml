@@ -33,6 +33,27 @@ aliases:
   endeavour group: endeavour
   wesfarmers: bunnings
 
+# Headline pre-filter (pipeline/prefilter.py). Runs before any model call.
+#   shadow: true  = only LOG what it would skip/attach (state/filter-log.json), change nothing
+#   fast_path     = attach repeat coverage of an incident we already track as a source, no model call
+prefilter:
+  enabled: true
+  shadow: false
+  fast_path: true
+  # Kept deliberately tight: only content that is never a first report of an incident.
+  # (Not 'shares', 'warns customers' or 'comment': those often ARE first reports.)
+  skip_patterns: ["how to", "how do i", "what to do if", "tips", "explainer", "explained", "should you",
+    "here's how", "protect yourself", "scam warning", "scam alert", "opinion", "podcast", "webinar",
+    "sponsored", "best vpn", "market wrap", "asx 200 closes"]
+  incident_words: [breach, breached, hack, hacked, hacker, hackers, cyber, cyberattack, cybersecurity, ransomware,
+    attack, attacked, incident, leak, leaked, outage, ddos, unauthorised, unauthorized, stolen, exposed,
+    compromised, intrusion, extortion, malware, phishing, "dark web", "data theft"]
+  # Any of these (or any digit) in a headline sends it to the model even if it names a tracked
+  # organisation: new facts, or a comparison that may introduce a new victim ("After X, Y hit").
+  fresh_fact_words: [confirms, confirmed, update, updated, now, more, latest, revealed, reveals, expands,
+    second, another, charged, arrested, fined, class action, after, following, amid, joins, also, too,
+    wave, spree, string of]
+
 # Words used to keep only Australian stories from international feeds.
 au_keywords: [australia, australian, aussie, asx, nsw, victoria, queensland, tasmania,
   "new south wales", "western australia", "south australia", "northern territory",

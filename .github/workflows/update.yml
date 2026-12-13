@@ -2,6 +2,7 @@ name: Update incidents
 
 on:
   schedule:
+    # 6:47am and 6:47pm Sydney time during daylight saving (UTC+11).
     - cron: "47 19,7 * * *"
   workflow_dispatch:
     inputs:
