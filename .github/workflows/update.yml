@@ -1,0 +1,44 @@
+name: Update incidents
+
+on:
+  schedule:
+    # 6:47am and 6:47pm Sydney time during daylight saving (UTC+11).
+    - cron: "47 19,7 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily = last 2 days, seed = backfill from start_date (run once first)"
+        type: choice
+        options: [daily, seed]
+        default: daily
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-incidents
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run pipeline
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: python -m pipeline.run --mode "${{ inputs.mode || 'daily' }}"
+      - name: Commit data
+        run: |
+          git config user.name "incident-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/incidents.json state/seen.json
+          git diff --cached --quiet || git commit -m "data: update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

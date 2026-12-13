@@ -1,0 +1,104 @@
+# Everything the pipeline reads lives here, so you can add or switch off
+# sources without touching code. Set enabled: false to pause a source.
+
+settings:
+  start_date: "2026-10-01"        # nothing before this date is kept
+  default_view_start: "2026-12-01" # the page opens filtered from this date
+  max_items_per_run: 60           # cap on new articles sent to the model per run
+  merge_window_days: 21           # same organisation within this many days = same incident
+  seen_retention_days: 180        # how long processed URLs are remembered
+  population:
+    value: 27500000
+    label: "Australian population, about 27.5 million (2025 Population Statement)"
+    source: "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
+
+# Domains treated as primary sources (the organisation, a regulator or the ASX).
+primary_domains:
+  - announcements.asx.com.au
+  - asx.com.au
+  - gov.au            # matches any *.gov.au
+
+# Extra name aliases for dedupe. Left side is what articles say, right side the
+# canonical key. Most variants are handled automatically; add stubborn ones here.
+aliases:
+  woolies: woolworths
+  woolworths group: woolworths
+  woolworths supermarkets: woolworths
+  nab: national australia bank
+  auspost: australia post
+  commbank: commonwealth bank
+  cba: commonwealth bank
+  dan murphys: endeavour
+  endeavour group: endeavour
+  wesfarmers: bunnings
+
+# Words used to keep only Australian stories from international feeds.
+au_keywords: [australia, australian, aussie, asx, nsw, victoria, queensland, tasmania,
+  "new south wales", "western australia", "south australia", "northern territory",
+  canberra, sydney, melbourne, brisbane, perth, adelaide, hobart, darwin, oaic, acsc]
+
+sources:
+  # Google News search RSS: the widest net, covers ABC, iTnews, Cyber Daily and
+  # more in one place. {window} is replaced with when:2d (daily) or an
+  # after:/before: month range (seed).
+  - name: Google News
+    type: google_news
+    enabled: true
+    queries:
+      - 'cyber incident Australia {window}'
+      - '"data breach" Australia {window}'
+      - '"cyber attack" Australia {window}'
+      - '"cyber security incident" ASX {window}'
+      - 'council "cyber" incident NSW OR Victoria OR Queensland {window}'
+      - 'ransomware Australia {window}'
+      - 'DDoS Australia {window}'
+
+  # Plain RSS feeds. International feeds are filtered with au_keywords.
+  - name: The Record
+    type: rss
+    enabled: true
+    url: https://therecord.media/feed
+    au_filter: true
+  - name: BleepingComputer
+    type: rss
+    enabled: true
+    url: https://www.bleepingcomputer.com/feed/
+    au_filter: true
+  - name: Help Net Security
+    type: rss
+    enabled: true
+    url: https://www.helpnetsecurity.com/feed/
+    au_filter: true
+  - name: iTnews
+    type: rss
+    enabled: true
+    url: https://www.itnews.com.au/RSS/rss.ashx
+    au_filter: false
+
+  # Government notice pages: links on the page whose text matches `match`.
+  - name: ID Support NSW
+    type: html_links
+    enabled: true
+    url: https://www.nsw.gov.au/id-support-nsw/data-breach-announcements
+    match: 'breach|incident|cyber'
+  - name: OAIC
+    type: html_links
+    enabled: true
+    url: https://www.oaic.gov.au/news/media-centre
+    match: 'breach|incident|cyber'
+
+  # Existing breach trackers. Read as a discovery list: the model pulls out each
+  # incident and the ORIGINAL source links the tracker cites. Runs in seed mode,
+  # and in daily mode only when the page has changed.
+  - name: Assured breach tracker
+    type: tracker
+    enabled: true
+    url: https://assured.au/insights/australian-breach-tracker/
+  - name: Ironsights breach tracker
+    type: tracker
+    enabled: true
+    url: https://ironsights.com.au/australian-data-breach-tracker
+  - name: Bright Defense list
+    type: tracker
+    enabled: true
+    url: https://www.brightdefense.com/resources/data-breach-australia/

@@ -1,0 +1,124 @@
+"""Deduplication: many articles about one event collapse into ONE incident.
+
+Layer 1 (run.py): an article URL or headline already processed is skipped.
+Layer 2 (here):   each extracted incident is matched to an existing incident
+                  for the same organisation within merge_window_days. A match
+                  adds the article as another source instead of a new card.
+                  Unclear name matches go to the model as a tie-breaker.
+"""
+from difflib import SequenceMatcher
+
+from .util import org_key, parse_day, slugify
+
+GENERIC = {"bank", "council", "health", "government", "university", "group", "services", "department"}
+
+
+def _names_match(a, b):
+    """1.0 = certain match, 0.0 = no match, in between = unclear."""
+    if a == b:
+        return 1.0
+    ta, tb = set(a.split()), set(b.split())
+    short, long_ = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
+    if short and short <= long_ and not short <= GENERIC and len(" ".join(short)) >= 5:
+        return 1.0  # 'woolworths' inside 'woolworths supermarkets'
+    return SequenceMatcher(None, a, b).ratio()
+
+
+def _event_day(rec):
+    return parse_day(rec.get("disclosed_date")) or parse_day(rec.get("first_seen"))
+
+
+def find_match(new, incidents, window_days, aliases, tie_breaker=None):
+    key = org_key(new["organisation"], aliases)
+    day = parse_day(new.get("disclosed_date")) or parse_day(new.get("_published"))
+    unclear = []
+    for inc in incidents:
+        inc_day = _event_day(inc)
+        if day and inc_day and abs((day - inc_day).days) > window_days:
+            continue
+        best = max(_names_match(key, k) for k in inc["keys"])
+        if best >= 0.88:
+            return inc
+        if best >= 0.6:
+            unclear.append(inc)
+    if unclear and tie_breaker:
+        chosen = tie_breaker(new, [(i["id"], f"{i['organisation']}: {i['summary']}") for i in unclear[:5]])
+        return next((i for i in unclear if i["id"] == chosen), None)
+    return None
+
+
+def _min_date(a, b):
+    vals = [v for v in (a, b) if v]
+    return min(vals) if vals else None
+
+
+def new_incident(new, source, aliases):
+    day = new.get("disclosed_date") or new.get("_published")
+    rec = {
+        "id": f"{slugify(new['organisation'])}-{day}",
+        "organisation": new["organisation"],
+        "keys": [org_key(new["organisation"], aliases)],
+        "parent_organisation": new["parent_organisation"],
+        "related_organisations": list(new["related_organisations"]),
+        "third_parties": [new["third_party"]] if new["third_party"] else [],
+        "sector": new["sector"], "government_level": new["government_level"], "state": new["state"],
+        "attack_types": [new["attack_type"]],
+        "data_types": list(new["data_types"]),
+        "records_affected": new["records_affected"],
+        "detected_date": new["detected_date"],
+        "disclosed_date": new["disclosed_date"] or new.get("_published"),
+        "data_confirmed_taken": new["data_confirmed_taken"],
+        "threat_actors": [new["threat_actor"]] if new["threat_actor"] else [],
+        "ransom_demands": [new["ransom_demand"]] if new["ransom_demand"] else [],
+        "data_for_sale": new["data_for_sale"],
+        "asx_listed": new["asx_listed"],
+        "summary": new["summary"],
+        "summary_from_primary": bool(source and source["primary"]),
+        "first_seen": new.get("_published"),
+        "sources": [],
+    }
+    if source:
+        add_source(rec, source)
+    return rec
+
+
+def add_source(rec, source):
+    if all(s["url"] != source["url"] for s in rec["sources"]):
+        rec["sources"].append(source)
+        rec["sources"].sort(key=lambda s: (not s["primary"], s.get("date") or ""))
+
+
+def merge_into(rec, new, source, aliases):
+    key = org_key(new["organisation"], aliases)
+    if key not in rec["keys"]:
+        rec["keys"].append(key)
+    for field, many in (("related_organisations", new["related_organisations"]),
+                        ("third_parties", [new["third_party"]] if new["third_party"] else []),
+                        ("attack_types", [new["attack_type"]]),
+                        ("data_types", new["data_types"]),
+                        ("threat_actors", [new["threat_actor"]] if new["threat_actor"] else []),
+                        ("ransom_demands", [new["ransom_demand"]] if new["ransom_demand"] else [])):
+        for v in many:
+            if v and v not in rec[field]:
+                rec[field].append(v)
+    # The largest reported figure wins: early reports often understate.
+    if new["records_affected"] and (rec["records_affected"] or 0) < new["records_affected"]:
+        rec["records_affected"] = new["records_affected"]
+    rec["detected_date"] = _min_date(rec["detected_date"], new["detected_date"])
+    rec["disclosed_date"] = _min_date(rec["disclosed_date"], new["disclosed_date"])
+    if new["data_confirmed_taken"] is True or rec["data_confirmed_taken"] is None:
+        rec["data_confirmed_taken"] = new["data_confirmed_taken"] if new["data_confirmed_taken"] is not None else rec["data_confirmed_taken"]
+    rec["data_for_sale"] = rec["data_for_sale"] or new["data_for_sale"]
+    if rec["asx_listed"] is None:
+        rec["asx_listed"] = new["asx_listed"]
+    for field in ("parent_organisation", "government_level"):
+        rec[field] = rec[field] or new[field]
+    if rec["state"] == "Unknown":
+        rec["state"] = new["state"]
+    if rec["sector"] == "Other":
+        rec["sector"] = new["sector"]
+    # Prefer a summary written from a primary source over news coverage.
+    if source and source["primary"] and not rec["summary_from_primary"] and new["summary"]:
+        rec["summary"], rec["summary_from_primary"] = new["summary"], True
+    if source:
+        add_source(rec, source)

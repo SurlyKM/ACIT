@@ -1,0 +1,167 @@
+"""Entry point.  python -m pipeline.run --mode daily|seed [--dry-run]
+
+daily: last ~2 days of news, plus tracker pages if they changed.
+seed:  one-off backfill from settings.start_date using month-by-month
+       searches and the tracker pages.
+--dry-run: fetch and dedupe only, print what WOULD be sent to the model.
+"""
+import argparse
+from datetime import timedelta
+
+from . import extract, fetch
+from .merge import find_match, merge_into, new_incident, add_source
+from .util import (DATA_PATH, STATE_PATH, canonical_url, domain_of, is_primary_domain,
+                   load_config, now_iso, parse_day, read_json, title_key, today, write_json)
+
+OUTLET_NAMES = {
+    "abc.net.au": "ABC News", "itnews.com.au": "iTnews", "cyberdaily.au": "Cyber Daily",
+    "announcements.asx.com.au": "ASX announcement", "asx.com.au": "ASX", "sbs.com.au": "SBS",
+    "theguardian.com": "The Guardian", "smh.com.au": "SMH", "afr.com": "AFR",
+    "news.com.au": "news.com.au", "bleepingcomputer.com": "BleepingComputer",
+    "therecord.media": "The Record", "insurancejournal.com": "Insurance Journal",
+}
+
+
+def outlet_for(url):
+    host = domain_of(url)
+    return OUTLET_NAMES.get(host) or (host.split(".gov.au")[0].split(".")[-1].upper() + " (gov)" if host.endswith(".gov.au") else host)
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=["daily", "seed"], default="daily")
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+
+    cfg = load_config()
+    settings = cfg["settings"]
+    aliases = {k.lower(): v.lower() for k, v in (cfg.get("aliases") or {}).items()}
+    primary_domains = cfg.get("primary_domains", [])
+    start = parse_day(settings["start_date"])
+    window = int(settings["merge_window_days"])
+
+    state = read_json(STATE_PATH, {"urls": {}, "titles": {}, "tracker_hashes": {}})
+    data = read_json(DATA_PATH, {"meta": {}, "incidents": []})
+    incidents = data["incidents"]
+    stats = data["meta"].get("pipeline", {"articles_processed": 0, "duplicates_skipped": 0})
+
+    log(f"Fetching sources ({args.mode})")
+    items, health = fetch.collect(cfg, args.mode, state, log)
+
+    # ---- Layer 1 dedupe: same link or same headline = same article.
+    fresh, run_urls, run_titles, skipped = [], set(), set(), 0
+    for it in items:
+        if it["kind"] == "tracker":
+            fresh.append(it)
+            continue
+        pub = parse_day(it["published"])
+        if pub and pub < start:
+            continue
+        url_k, title_k = canonical_url(it["url"]), title_key(it["title"])
+        if url_k in state["urls"] or url_k in run_urls or (title_k and (title_k in state["titles"] or title_k in run_titles)):
+            skipped += 1
+            continue
+        run_urls.add(url_k)
+        run_titles.add(title_k)
+        fresh.append(it)
+
+    trackers = [i for i in fresh if i["kind"] == "tracker"]
+    articles = sorted((i for i in fresh if i["kind"] == "article"), key=lambda i: i["published"], reverse=True)
+    cap = int(settings["max_items_per_run"]) * (4 if args.mode == "seed" else 1)
+    deferred = max(0, len(articles) - cap)
+    articles = articles[:cap]  # the rest stay unseen and are picked up next run
+    log(f"{len(articles)} new articles, {skipped} duplicates skipped, {deferred} deferred, {len(trackers)} tracker pages")
+
+    if args.dry_run:
+        for it in articles:
+            log(f"  {it['published']}  {it['outlet'][:20]:20}  {it['title'][:90]}")
+        return
+
+    def absorb(found, source, published):
+        nonlocal incidents
+        for inc in found:
+            inc["_published"] = published
+            day = parse_day(inc["disclosed_date"]) or parse_day(published)
+            if day and day < start:
+                continue
+            match = find_match(inc, incidents, window, aliases, extract.same_incident)
+            src = source(inc)
+            if match:
+                merge_into(match, inc, src[0] if src else None, aliases)
+                for extra in src[1:]:
+                    add_source(match, extra)
+            else:
+                rec = new_incident(inc, src[0] if src else None, aliases)
+                for extra in src[1:]:
+                    add_source(rec, extra)
+                incidents.append(rec)
+
+    # ---- Trackers: every incident with the ORIGINAL links the tracker cites.
+    for tr in trackers:
+        log(f"Reading tracker {tr['title']}")
+        found = extract.extract_tracker(tr, settings["start_date"])
+
+        def tracker_sources(inc, tr=tr):
+            srcs = [{"url": u, "outlet": outlet_for(u), "title": f"{inc['organisation']}: original source",
+                     "date": inc["disclosed_date"], "primary": is_primary_domain(u, primary_domains)}
+                    for u in inc["source_urls"]]
+            srcs.append({"url": tr["url"], "outlet": tr["title"], "title": "Listed in breach tracker",
+                         "date": inc["disclosed_date"], "primary": False})
+            return srcs
+        absorb(found, tracker_sources, tr["published"])
+
+    # ---- Articles.
+    for n, it in enumerate(articles, 1):
+        body = fetch.article_text(it["url"]) if it.get("fetchable") else ""
+        try:
+            found = extract.extract_article(it, body)
+        except Exception as exc:
+            log(f"  extract failed for {it['url']}: {exc}")
+            continue  # not marked seen, so it is retried next run
+        primary = is_primary_domain(it["url"], primary_domains)
+
+        def article_source(inc, it=it, primary=primary):
+            return [{"url": it["url"], "outlet": it["outlet"], "title": it["title"][:200],
+                     "date": it["published"], "primary": primary or inc["official_statement"]}]
+        absorb(found, article_source, it["published"])
+        state["urls"][canonical_url(it["url"])] = it["published"]
+        state["titles"][title_key(it["title"])] = it["published"]
+        stats["articles_processed"] += 1
+        if n % 10 == 0:
+            log(f"  {n}/{len(articles)} processed, {len(incidents)} incidents")
+
+    stats["duplicates_skipped"] += skipped
+
+    # ---- Housekeeping and output.
+    cutoff = (today() - timedelta(days=int(settings["seen_retention_days"]))).isoformat()
+    for bucket in ("urls", "titles"):
+        state[bucket] = {k: v for k, v in state[bucket].items() if (v or "") >= cutoff}
+
+    incidents.sort(key=lambda i: i.get("disclosed_date") or "", reverse=True)
+    for inc in incidents:
+        inc.pop("_published", None)
+    data = {
+        "meta": {
+            "updated": now_iso(),
+            "start_date": settings["start_date"],
+            "default_view_start": settings["default_view_start"],
+            "population": settings["population"],
+            "incident_count": len(incidents),
+            "source_count": sum(len(i["sources"]) for i in incidents),
+            "pipeline": stats,
+            "source_health": health,
+            "note": "Facts extracted automatically from public reporting. Check the linked sources.",
+        },
+        "incidents": incidents,
+    }
+    write_json(DATA_PATH, data)
+    write_json(STATE_PATH, state)
+    log(f"Done: {len(incidents)} incidents, {data['meta']['source_count']} sources")
+
+
+if __name__ == "__main__":
+    main()

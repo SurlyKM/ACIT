@@ -1,0 +1,1234 @@
+{
+ "meta": {
+  "updated": "2026-12-13T08:00:00+00:00",
+  "start_date": "2026-10-01",
+  "default_view_start": "2026-12-01",
+  "population": {
+   "value": 27500000,
+   "label": "Australian population, about 27.5 million (2025 Population Statement)",
+   "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
+  },
+  "incident_count": 27,
+  "source_count": 42,
+  "pipeline": {
+   "articles_processed": 0,
+   "duplicates_skipped": 0
+  },
+  "sample": true,
+  "note": "Sample data hand-built from research on 13 Dec 2026. Replaced by live data after the first pipeline run."
+ },
+ "incidents": [
+  {
+   "id": "woolworths-group-2026-12-04",
+   "organisation": "Woolworths Group",
+   "keys": [
+    "woolworths group"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "BIG W",
+    "Milkrun",
+    "Endeavour Group"
+   ],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Data breach",
+    "Unauthorised access"
+   ],
+   "data_types": [
+    "name",
+    "dob",
+    "address",
+    "contact"
+   ],
+   "records_affected": 14000000,
+   "detected_date": "2026-12-03",
+   "disclosed_date": "2026-12-04",
+   "data_confirmed_taken": true,
+   "threat_actors": [
+    "KrimCo"
+   ],
+   "ransom_demands": [
+    "Data listed for US$100k to US$200k"
+   ],
+   "data_for_sale": true,
+   "asx_listed": true,
+   "summary": "Customer database holding about 14 million records accessed: names, dates of birth, addresses, emails, phones and Everyday Rewards numbers. A second incident on 8 Dec shut online shopping.",
+   "summary_from_primary": true,
+   "first_seen": "2026-12-04",
+   "sources": [
+    {
+     "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gx3xp5414tp.pdf",
+     "outlet": "ASX announcement",
+     "title": "Woolworths Group investigating cyber security incident",
+     "date": "2026-12-04",
+     "primary": true
+    },
+    {
+     "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
+     "outlet": "ASX announcement",
+     "title": "Woolworths Group investigating further cyber security incident",
+     "date": "2026-12-04",
+     "primary": true
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
+     "outlet": "ABC News",
+     "title": "Woolworths shuts down online shopping after further cybersecurity incident",
+     "date": "2026-12-04",
+     "primary": false
+    },
+    {
+     "url": "https://www.govinfosecurity.com/woolworths-hack-puts-14-million-customer-records-at-risk-a-33612",
+     "outlet": "GovInfoSecurity",
+     "title": "Woolworths Hack Puts 14 Million Customer Records at Risk",
+     "date": "2026-12-04",
+     "primary": false
+    },
+    {
+     "url": "https://itwire.com/business-it-news/security/woolworths-the-fresh-hacks-people-has-issued-a-new-statement-as-stolen-customer-data-surfaces-on-the-dark-web",
+     "outlet": "iTWire",
+     "title": "Woolworths statement as stolen data surfaces",
+     "date": "2026-12-04",
+     "primary": false
+    },
+    {
+     "url": "https://thenextweb.com/news/woolworths-cyberattack-online-shopping-offline-no-timeline",
+     "outlet": "The Next Web",
+     "title": "Woolworths has no timeline to restore online shopping",
+     "date": "2026-12-04",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "endeavour-group-2026-12-10",
+   "organisation": "Endeavour Group",
+   "keys": [
+    "endeavour group"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Woolworths Group"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Some systems, including Dan Murphy's and BWS online, were affected by the Woolworths incident through technology still shared with Woolworths.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
+     "outlet": "ABC News",
+     "title": "Woolworths shuts down online shopping",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "dan-murphy's-2026-12-02",
+   "organisation": "Dan Murphy's",
+   "keys": [
+    "dan murphy's"
+   ],
+   "parent_organisation": "Endeavour Group",
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [
+    "name"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Unauthorised access to a system holding data on under 0.5% of My Dan's loyalty members.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-02",
+   "sources": [
+    {
+     "url": "https://www.thenewdaily.com.au/themoneyedition/ai-and-technology/2026/12/07/wooloworths-dan-murphys-monash-ivf-can-aussie-businesses-protect-customer-data",
+     "outlet": "The New Daily",
+     "title": "Woolies, Dan's, Monash IVF: can businesses protect customer data?",
+     "date": "2026-12-02",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "australia-post-2026-12-08",
+   "organisation": "Australia Post",
+   "keys": [
+    "australia post"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Logistics",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [
+    "name",
+    "address",
+    "contact",
+    "dob",
+    "employment",
+    "financial"
+   ],
+   "records_affected": 5335000,
+   "detected_date": "2026-12-04",
+   "disclosed_date": "2026-12-08",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Names, addresses and emails of about 5 million customers, and personal and employment details of 335,000 current and former staff, accessed. Detected 4 Dec.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-08",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+     "outlet": "ABC News",
+     "title": "Australia Post hack exposes data of 5 million Australians",
+     "date": "2026-12-08",
+     "primary": false
+    },
+    {
+     "url": "https://www.itnews.com.au/news/australia-post-says-data-accessed-in-cyber-incident-630976",
+     "outlet": "iTnews",
+     "title": "Australia Post says data accessed in cyber incident",
+     "date": "2026-12-08",
+     "primary": false
+    },
+    {
+     "url": "https://www.insurancejournal.com/news/international/2026/12/09/895095.htm",
+     "outlet": "Insurance Journal",
+     "title": "Australia Post says hack exposes data of 5 million customers",
+     "date": "2026-12-08",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "national-australia-bank-2026-12-09",
+   "organisation": "National Australia Bank",
+   "keys": [
+    "national australia bank"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Finance",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "DDoS"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-09",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "DDoS attack knocked internet banking, the app and NAB Connect offline from 4.45pm. NAB says no customer data was taken. Two other big four banks fended off attacks.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+     "outlet": "ABC News",
+     "title": "Cyber attack behind NAB online banking outage",
+     "date": "2026-12-09",
+     "primary": false
+    },
+    {
+     "url": "https://www.sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2",
+     "outlet": "SBS",
+     "title": "NAB services restored after cyber attack",
+     "date": "2026-12-09",
+     "primary": false
+    },
+    {
+     "url": "https://ia.acs.org.au/article/2026/nab-defends-offshoring-it-roles-after-major-outage.html",
+     "outlet": "Information Age",
+     "title": "NAB defends offshoring IT roles after outage",
+     "date": "2026-12-09",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "coles-2026-11-16",
+   "organisation": "Coles",
+   "keys": [
+    "coles"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-11-16",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Investigated a cyber security incident; early findings showed no customer, team or supplier data taken and Flybuys unaffected.",
+   "summary_from_primary": false,
+   "first_seen": "2026-11-16",
+   "sources": [
+    {
+     "url": "https://srnnews.com/factbox-australian-cyber-breaches-mount-in-2026/",
+     "outlet": "Reuters (via SRN)",
+     "title": "Factbox: Australian cyber breaches mount in 2026",
+     "date": "2026-11-16",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "flight-centre-travel-group-2026-11-26",
+   "organisation": "Flight Centre Travel Group",
+   "keys": [
+    "flight centre travel group"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Accommodation booking platform"
+   ],
+   "sector": "Travel and hospitality",
+   "government_level": null,
+   "state": "QLD",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-11-26",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Unusual activity in a third-party accommodation booking system may have exposed a significant number of customer records, mostly names.",
+   "summary_from_primary": false,
+   "first_seen": "2026-11-26",
+   "sources": [
+    {
+     "url": "https://srnnews.com/factbox-australian-cyber-breaches-mount-in-2026/",
+     "outlet": "Reuters (via SRN)",
+     "title": "Factbox",
+     "date": "2026-11-26",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "monash-ivf-2026-12-04",
+   "organisation": "Monash IVF",
+   "keys": [
+    "monash ivf"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "VIC",
+   "attack_types": [
+    "Social engineering"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "dob",
+    "health",
+    "financial",
+    "id_documents"
+   ],
+   "records_affected": null,
+   "detected_date": "2026-12-02",
+   "disclosed_date": "2026-12-04",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [
+    "Threat to release data on 18,000+ patients"
+   ],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Health and treatment details exposed, plus Medicare and bank details for some patients, via social engineering and a website flaw. Attackers threaten to leak data on 18,000+ patients.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-04",
+   "sources": [
+    {
+     "url": "https://www.thenewdaily.com.au/themoneyedition/ai-and-technology/2026/12/07/wooloworths-dan-murphys-monash-ivf-can-aussie-businesses-protect-customer-data",
+     "outlet": "The New Daily",
+     "title": "Can businesses protect customer data?",
+     "date": "2026-12-04",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+     "outlet": "ABC News",
+     "title": "Australia cyber attacks live updates",
+     "date": "2026-12-04",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "regis-healthcare-2026-12-04",
+   "organisation": "Regis Healthcare",
+   "keys": [
+    "regis healthcare"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "QLD",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [
+    "name",
+    "contact"
+   ],
+   "records_affected": null,
+   "detected_date": "2026-12-01",
+   "disclosed_date": "2026-12-04",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Incident on 1 Dec affected limited employee, resident and visitor data; no clinical, ID or bank data found affected.",
+   "summary_from_primary": true,
+   "first_seen": "2026-12-04",
+   "sources": [
+    {
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03171181-3A708329",
+     "outlet": "ASX announcement",
+     "title": "Regis investigating cyber security incident",
+     "date": "2026-12-04",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "id": "megaport-2026-12-09",
+   "organisation": "Megaport",
+   "keys": [
+    "megaport"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Latitude.sh"
+   ],
+   "sector": "Technology",
+   "government_level": null,
+   "state": "QLD",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-09",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Intrusion in its Latitude.sh compute environment: 20 physical servers accessed, five compromised, and a back-office database with limited customer data accessed.",
+   "summary_from_primary": true,
+   "first_seen": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf",
+     "outlet": "ASX announcement",
+     "title": "Cyber Security Incident",
+     "date": "2026-12-09",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "id": "bunnings-2026-12-10",
+   "organisation": "Bunnings",
+   "keys": [
+    "bunnings"
+   ],
+   "parent_organisation": "Wesfarmers",
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "WA",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact"
+   ],
+   "records_affected": 70000,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "About 70,000 customer and supplier records (names, emails, some phone numbers) accessed by a third party. No card details or passwords.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+     "outlet": "ABC News",
+     "title": "What you need to know about the hacks",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "jb-hi-fi-2026-12-10",
+   "organisation": "JB Hi-Fi",
+   "keys": [
+    "jb hi-fi"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Portal hosting provider"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "VIC",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "address",
+    "financial"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Commercial and Education Portal hit via its third-party host: names, contact and delivery details and partial payment details exposed.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "david-jones-2026-12-11",
+   "organisation": "David Jones",
+   "keys": [
+    "david jones"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "address",
+    "dob"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-11",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Customer system breached: names, emails, addresses, phone numbers, dates of birth and purchase history. No card details; passwords reset.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+     "outlet": "ABC News",
+     "title": "David Jones customer data breached",
+     "date": "2026-12-11",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "boost-juice-2026-12-10",
+   "organisation": "Boost Juice",
+   "keys": [
+    "boost juice"
+   ],
+   "parent_organisation": "Retail Zoo",
+   "related_organisations": [],
+   "third_parties": [
+    "Loyalty program provider"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "VIC",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "dob",
+    "contact"
+   ],
+   "records_affected": 15000,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "About 15,000 Vibe Rewards members exposed through a third-party provider.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+     "outlet": "ABC News",
+     "title": "What you need to know about the hacks",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "the-abnormal-beauty-company-2026-12-10",
+   "organisation": "The Abnormal Beauty Company",
+   "keys": [
+    "the abnormal beauty company"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Bazaarvoice"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Customer names, emails, order details and IP addresses exposed via review platform Bazaarvoice, breached on 24 Nov.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "crown-resorts-2026-12-10",
+   "organisation": "Crown Resorts",
+   "keys": [
+    "crown resorts"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Third-party provider"
+   ],
+   "sector": "Travel and hospitality",
+   "government_level": null,
+   "state": "VIC",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "id_documents"
+   ],
+   "records_affected": 10000,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "About 10,000 customer records exposed through a third-party provider; Crown covering replacement ID documents.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+     "outlet": "ABC News",
+     "title": "What you need to know about the hacks",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "virgin-australia-2026-12-11",
+   "organisation": "Virgin Australia",
+   "keys": [
+    "virgin australia"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Employee inquiry system provider"
+   ],
+   "sector": "Travel and hospitality",
+   "government_level": null,
+   "state": "QLD",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "employment"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-11",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Staff and contractor names, work emails and job titles accessed via a third-party employee inquiry system.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-11",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "north-sydney-council-2026-12-11",
+   "organisation": "North Sydney Council",
+   "keys": [
+    "north sydney council"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Government",
+   "government_level": "Local",
+   "state": "NSW",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": "2026-12-09",
+   "disclosed_date": "2026-12-11",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "eServices incident detected 9 Dec took online payments and DA tracking offline; no personal information accessed.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-11",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "queensland-department-of-justice-2026-12-10",
+   "organisation": "Queensland Department of Justice",
+   "keys": [
+    "queensland department of justice"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Government",
+   "government_level": "State",
+   "state": "QLD",
+   "attack_types": [
+    "Social engineering"
+   ],
+   "data_types": [
+    "name",
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Staff member gave login details to a scammer posing as IT; about 11,300 documents accessed, including court judgments.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "attorney-general's-department-2026-12-10",
+   "organisation": "Attorney-General's Department",
+   "keys": [
+    "attorney-general's department"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Government",
+   "government_level": "Federal",
+   "state": "ACT",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "address",
+    "dob"
+   ],
+   "records_affected": 2500,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "About 2,500 Family Dispute Resolution practitioners exposed: names, contact details, addresses and dates of birth.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+     "outlet": "ABC News",
+     "title": "What you need to know about the hacks",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "regional-australia-bank-2026-12-10",
+   "organisation": "Regional Australia Bank",
+   "keys": [
+    "regional australia bank"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Finance",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [
+    "contact",
+    "financial"
+   ],
+   "records_affected": null,
+   "detected_date": "2026-12-09",
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Unauthorised access identified 9 Dec, possibly including member contact, account and transaction history. Core and internet banking not compromised.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "4wd-supacentre-2026-12-10",
+   "organisation": "4WD Supacentre",
+   "keys": [
+    "4wd supacentre"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "QLD",
+   "attack_types": [
+    "Card skimming"
+   ],
+   "data_types": [
+    "financial",
+    "name",
+    "address"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Website checkout compromised from 30 Nov to 9 Dec; some customer payment details may have been captured.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "university-of-sydney-2026-12-11",
+   "organisation": "University of Sydney",
+   "keys": [
+    "university of sydney"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Education",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-11",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Incident at the School of Mathematics and Statistics; some higher-risk networks and servers disconnected.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-11",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "estia-health-2026-12-10",
+   "organisation": "Estia Health",
+   "keys": [
+    "estia health"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [
+    "health",
+    "financial"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Breach involving highly sensitive patient records and financial information.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+     "outlet": "ABC News",
+     "title": "Australia cyber attacks live updates",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "mcpherson's-2026-12-10",
+   "organisation": "McPherson's",
+   "keys": [
+    "mcpherson's"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": "2026-12-09",
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Unauthorised access to IT systems detected 9 Dec stopped order fulfilment.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+     "outlet": "ABC News",
+     "title": "Banks, corporations called to briefing with ASD",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "black-dog-institute-2026-12-10",
+   "organisation": "Black Dog Institute",
+   "keys": [
+    "black dog institute"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Fundraising platform"
+   ],
+   "sector": "Not-for-profit",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "financial",
+    "contact"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Third-party fundraising platform incident may have exposed some donor card and contact details.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "tfe-hotels-2026-12-10",
+   "organisation": "TFE Hotels",
+   "keys": [
+    "tfe hotels"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Reservation platform"
+   ],
+   "sector": "Travel and hospitality",
+   "government_level": null,
+   "state": "NSW",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact"
+   ],
+   "records_affected": null,
+   "detected_date": "2026-12-07",
+   "disclosed_date": "2026-12-10",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Subset of guest reservation details accessed on a third-party platform on 7 Dec. No card or ID details.",
+   "summary_from_primary": false,
+   "first_seen": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-AU" data-theme="news">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AU Cyber Incident Tracker</title>
+<meta name="description" content="Publicly reported Australian cyber incidents, deduplicated, charted and linked to their sources. Updated twice daily.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AU Incidents">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // Pick the theme before first paint so there is no flash. Saved choice wins,
+  // otherwise Xmas in December and Newsroom the rest of the year.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (t !== 'news' && t !== 'xmas') t = new Date().getMonth() === 11 ? 'xmas' : 'news';
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#incidents">Skip to incidents</a>
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand">
+      <svg class="xmas-only tree" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L32 34 H8 Z"/><path d="M14 22 H26 M11 29 H29"/><circle cx="20" cy="4" r="2"/></svg>
+      <div>
+        <p class="kicker"><span class="news-only">Updated <span data-updated>…</span></span><span class="xmas-only">AU Cyber Incident Tracker</span></p>
+        <h1><span class="news-only">AU Cyber Incident Tracker</span><span class="xmas-only">Hacker Xmas <span data-year></span></span></h1>
+        <p class="dek news-only">Publicly reported Australian cyber incidents, deduplicated and linked to their sources.</p>
+        <p class="dek xmas-only">Updated <span data-updated>…</span></p>
+      </div>
+    </div>
+    <div class="actions">
+      <div class="seg" role="group" aria-label="Theme">
+        <button type="button" data-set-theme="news">Newsroom</button>
+        <button type="button" data-set-theme="xmas">Xmas</button>
+      </div>
+      <a class="btn" href="data/incidents.json" data-json-link>Raw JSON</a>
+      <button type="button" class="btn" id="install" hidden>Install app</button>
+    </div>
+  </header>
+
+  <p class="banner" id="banner" hidden></p>
+
+  <details class="filters" id="filters" open>
+    <summary>Filters</summary>
+    <form class="filter-row" onsubmit="return false">
+      <label>From<input type="date" id="f-from"></label>
+      <label>To<input type="date" id="f-to"></label>
+      <label>Sector<select id="f-sector"><option value="">All sectors</option></select></label>
+      <label>Attack type<select id="f-type"><option value="">All types</option></select></label>
+      <label class="grow">Search<input type="search" id="f-q" placeholder="Organisation, supplier, actor, data type"></label>
+      <label class="check"><input type="checkbox" id="f-primary"> Primary source only</label>
+      <button type="button" class="btn" id="f-reset">Reset</button>
+    </form>
+    <div class="chips" id="chips" aria-live="polite"></div>
+  </details>
+
+  <main>
+    <section class="hero xmas-only" aria-label="Headline figure">
+      <p class="hero-label">Records reported exposed in this view</p>
+      <p class="hero-num" data-hero>…</p>
+      <p class="hero-note" data-hero-note></p>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
+    <h2 class="section-title">The scale</h2>
+    <div class="grid">
+      <section class="panel span2" id="p-timeline"><h3><span class="news-only">Incidents disclosed per day</span><span class="xmas-only">The days of breaches</span></h3><div class="body"></div></section>
+      <section class="panel" id="p-map"><h3><span class="news-only">By state</span><span class="xmas-only">Where they landed</span></h3><div class="body"></div></section>
+      <section class="panel" id="p-biggest"><h3>Biggest five</h3><div class="body"></div></section>
+      <section class="panel" id="p-leaked"><h3>What leaked</h3><div class="body"></div></section>
+      <section class="panel" id="p-stolen"><h3>Stolen vs disrupted</h3><div class="body"></div></section>
+    </div>
+
+    <h2 class="section-title">Who and how</h2>
+    <div class="grid">
+      <section class="panel" id="p-sector"><h3><span class="news-only">By sector</span><span class="xmas-only">Naughty list by sector</span></h3><div class="body"></div></section>
+      <section class="panel" id="p-type"><h3><span class="news-only">By attack type</span><span class="xmas-only">How they got in</span></h3><div class="body"></div></section>
+      <section class="panel" id="p-graph"><h3><span class="news-only">Supply chain links</span><span class="xmas-only">Tangled lights: supply chain</span></h3><div class="body"></div></section>
+      <section class="panel" id="p-gov"><h3>Government by level</h3><div class="body"></div></section>
+      <section class="panel" id="p-actors"><h3>Threat actors named</h3><div class="body"></div></section>
+      <section class="panel" id="p-asx"><h3>ASX-listed victims</h3><div class="body"></div></section>
+    </div>
+
+    <h2 class="section-title">Timing and coverage</h2>
+    <div class="grid">
+      <section class="panel" id="p-lag"><h3>Detection to disclosure</h3><div class="body"></div></section>
+      <section class="panel" id="p-dow"><h3>Day of the week disclosed</h3><div class="body"></div></section>
+      <section class="panel" id="p-wow"><h3>Week on week</h3><div class="body"></div></section>
+      <section class="panel" id="p-covered"><h3>Most-covered incidents</h3><div class="body"></div></section>
+    </div>
+
+    <section id="incidents" aria-label="Incidents">
+      <div class="list-head">
+        <h2 class="section-title"><span class="news-only">Incidents</span><span class="xmas-only">Unwrapped: the incidents</span></h2>
+        <p class="muted" id="list-count"></p>
+      </div>
+      <div class="cards" id="cards"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Facts are extracted automatically from public reporting and may be incomplete or wrong. Always check the linked sources. A “primary” badge marks the organisation's own, a regulator's or an ASX statement.</p>
+    <p><a href="data/incidents.json">incidents.json</a> · <span data-pop-label></span> (<a data-pop-source href="#">source</a>)</p>
+  </footer>
+</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

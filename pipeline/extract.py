@@ -1,0 +1,149 @@
+"""Turns article text into structured incident facts with a small, cheap model.
+
+Only facts and a short summary written in the model's own words are kept.
+Article text is sent to the model and then thrown away, never stored.
+The API key and model come from generic env vars (LLM_API_KEY, LLM_MODEL).
+"""
+import json
+import os
+import re
+
+import anthropic
+
+MODEL = os.environ.get("LLM_MODEL", "claude-haiku-5-5")
+
+SECTORS = ["Retail", "Health", "Government", "Finance", "Education", "Technology",
+           "Telecommunications", "Logistics", "Travel and hospitality", "Energy and utilities",
+           "Legal and professional", "Not-for-profit", "Media", "Other"]
+ATTACK_TYPES = ["Data breach", "Ransomware", "DDoS", "Unauthorised access", "Third party",
+                "Social engineering", "Card skimming", "Insider", "Other"]
+DATA_TYPES = ["name", "contact", "dob", "address", "financial", "health", "id_documents",
+              "credentials", "employment", "other"]
+STATES = ["NSW", "VIC", "QLD", "WA", "SA", "TAS", "ACT", "NT", "National", "Unknown"]
+
+FIELDS = f"""Each incident is a JSON object with exactly these keys:
+- organisation: the victim organisation's usual name (e.g. "Woolworths Group")
+- parent_organisation: owner if it is a subsidiary or brand, else null
+- related_organisations: other victims affected by the SAME event (list, may be empty)
+- third_party: name of the supplier or platform the attacker came through, else null
+- sector: one of {SECTORS}
+- government_level: "Federal", "State" or "Local" for a government body, else null
+- state: one of {STATES} (where the organisation is based; National for nationwide brands)
+- attack_type: one of {ATTACK_TYPES} (Third party when it came via a supplier)
+- data_types: list from {DATA_TYPES}, only types the text says were exposed
+- records_affected: integer number of people or records exposed if stated, else null
+- detected_date: YYYY-MM-DD when the organisation detected it, if stated, else null
+- disclosed_date: YYYY-MM-DD when it was made public, if known, else null
+- data_confirmed_taken: true if data was confirmed accessed or stolen, false if the text says no data was taken, else null
+- threat_actor: group or seller named in the text, else null
+- ransom_demand: short description of any ransom demand stated (e.g. "US$100k-200k for the data"), else null
+- data_for_sale: true if stolen data is reported as listed for sale or leaked, else false
+- asx_listed: true if the victim is an ASX-listed company, false if clearly not, else null
+- official_statement: true if THIS text is the organisation's, a regulator's or the ASX's own statement
+- summary: at most 30 words in your OWN words (never copied sentences), plain facts only"""
+
+ARTICLE_PROMPT = f"""You extract cyber security incident facts for an Australian incident tracker.
+Read the article and return ONLY JSON: {{"incidents": [ ... ]}}.
+Include an incident only if an organisation in Australia (or its Australian customers or staff)
+was affected by a cyber attack, breach or cyber-caused outage. Scam warnings, opinion pieces,
+general statistics and incidents with no Australian victim return {{"incidents": []}}.
+A roundup article that lists several incidents returns one object per incident.
+Use only facts in the text. Do not guess numbers or dates.
+{FIELDS}"""
+
+TRACKER_PROMPT = f"""You extract cyber security incidents from a page that lists many Australian incidents.
+Return ONLY JSON: {{"incidents": [ ... ]}} with one object per incident on the page,
+dated on or after {{start}}. Links appear inline as "text [url]".
+Add one more key to each object:
+- source_urls: the original source links the page cites for THAT incident, copied exactly
+  from the [url] markers (company, ASX, government or news links). Never invent a URL.
+{FIELDS}"""
+
+SAME_PROMPT = """Two descriptions of Australian cyber incidents. Is the NEW one the same incident
+(same victim and same event, or a follow-up update of it) as any of the CANDIDATES?
+Return ONLY JSON: {"match": <candidate id or null>}"""
+
+_client = None
+
+
+def client():
+    global _client
+    if _client is None:
+        _client = anthropic.Anthropic(api_key=os.environ["LLM_API_KEY"])
+    return _client
+
+
+def _ask(system, user, max_tokens=4000):
+    msg = client().messages.create(
+        model=MODEL, max_tokens=max_tokens, system=system,
+        messages=[{"role": "user", "content": user}],
+    )
+    text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+    match = re.search(r"\{.*\}", text, re.S)
+    if not match:
+        return {}
+    try:
+        return json.loads(match.group(0))
+    except json.JSONDecodeError:
+        return {}
+
+
+def _clean(inc):
+    """Clamp every field to the allowed shape so bad model output can't break the page."""
+    if not isinstance(inc, dict) or not str(inc.get("organisation") or "").strip():
+        return None
+    pick = lambda v, allowed, default: v if v in allowed else default
+    try:
+        records = int(inc.get("records_affected")) if inc.get("records_affected") not in (None, "") else None
+    except (TypeError, ValueError):
+        records = None
+    return {
+        "organisation": str(inc["organisation"]).strip()[:120],
+        "parent_organisation": (str(inc.get("parent_organisation") or "").strip() or None),
+        "related_organisations": [str(x)[:120] for x in (inc.get("related_organisations") or []) if x][:10],
+        "third_party": (str(inc.get("third_party") or "").strip() or None),
+        "sector": pick(inc.get("sector"), SECTORS, "Other"),
+        "government_level": pick(inc.get("government_level"), ["Federal", "State", "Local"], None),
+        "state": pick(inc.get("state"), STATES, "Unknown"),
+        "attack_type": pick(inc.get("attack_type"), ATTACK_TYPES, "Other"),
+        "data_types": [d for d in (inc.get("data_types") or []) if d in DATA_TYPES],
+        "records_affected": records if records and records > 0 else None,
+        "detected_date": inc.get("detected_date") if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(inc.get("detected_date"))) else None,
+        "disclosed_date": inc.get("disclosed_date") if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(inc.get("disclosed_date"))) else None,
+        "data_confirmed_taken": inc.get("data_confirmed_taken") if isinstance(inc.get("data_confirmed_taken"), bool) else None,
+        "threat_actor": (str(inc.get("threat_actor") or "").strip()[:80] or None),
+        "ransom_demand": (str(inc.get("ransom_demand") or "").strip()[:120] or None),
+        "data_for_sale": inc.get("data_for_sale") is True,
+        "asx_listed": inc.get("asx_listed") if isinstance(inc.get("asx_listed"), bool) else None,
+        "official_statement": inc.get("official_statement") is True,
+        "summary": re.sub(r"\s+", " ", str(inc.get("summary") or "")).strip()[:260],
+        "source_urls": [u for u in (inc.get("source_urls") or []) if isinstance(u, str) and u.startswith("http")],
+    }
+
+
+def extract_article(item, body_text):
+    user = (f"Headline: {item['title']}\nOutlet: {item['outlet']}\nPublished: {item['published']}\n"
+            f"Snippet: {item.get('snippet', '')}\n\nArticle text:\n{body_text or '(not available)'}")
+    out = _ask(ARTICLE_PROMPT, user, max_tokens=2500)
+    return [c for c in (_clean(i) for i in out.get("incidents", [])) if c]
+
+
+def extract_tracker(item, start, chunk_chars=24000):
+    text, results = item["text"], []
+    for pos in range(0, len(text), chunk_chars - 1500):  # small overlap between chunks
+        chunk = text[pos: pos + chunk_chars]
+        out = _ask(TRACKER_PROMPT.replace("{start}", start), chunk, max_tokens=8000)
+        for raw in out.get("incidents", []):
+            inc = _clean(raw)
+            if inc:  # keep only URLs that really appear on the page
+                inc["source_urls"] = [u for u in inc["source_urls"] if u in text]
+                results.append(inc)
+    return results
+
+
+def same_incident(new, candidates):
+    """Tie-breaker for unclear name matches. candidates: list of (id, summary)."""
+    lines = "\n".join(f"- id={cid}: {summ}" for cid, summ in candidates)
+    out = _ask(SAME_PROMPT, f"NEW: {new['organisation']} ({new.get('disclosed_date')}): {new['summary']}\n\nCANDIDATES:\n{lines}", 200)
+    ids = {cid for cid, _ in candidates}
+    return out.get("match") if out.get("match") in ids else None
