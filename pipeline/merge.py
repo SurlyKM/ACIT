@@ -111,26 +111,56 @@ def _absorb_card(target, rec):
 
 
 def merge_aliased(incidents, aliases, window_days=90):
-    """Cards whose names map to the same alias in config (e.g. 'afg crm' and
-    'australian finance group' -> 'australian finance') within window_days are one
-    incident: the newer folds into the older. This is the manual lever for duplicates
-    that differ by name. Returns the organisations merged."""
-    canon = lambda rec: {aliases.get(k, k) for k in rec["keys"]} | {org_key(rec["organisation"], aliases)}
+    """Merge cards you've told it are the same organisation, via `aliases:` in config
+    (e.g. 'afg crm' -> 'australian finance'). Only alias links count: two cards that
+    simply share a name are left alone (the data check lists those for you to judge).
+    The surviving card is the one named after the alias target, so 'Retail Zoo' and
+    'Boost Juice' end up as 'Boost Juice'. Returns 'absorbed -> survivor' strings."""
+    targets = {v for k, v in aliases.items() if k != v}
+
+    def canon(rec):
+        names = set(rec["keys"]) | {org_key(rec["organisation"], {})}
+        return {aliases[n] for n in names if n in aliases and aliases[n] != n} | (names & targets)
+
+    def is_target(rec):
+        return org_key(rec["organisation"], {}) in targets
+
     merged = []
     for rec in sorted(incidents, key=lambda i: i.get("disclosed_date") or "", reverse=True):
         if rec not in incidents:
             continue
-        mine, day = canon(rec), parse_day(rec.get("disclosed_date"))
+        mine = canon(rec)
+        if not mine:
+            continue
         for other in incidents:
-            od = parse_day(other.get("disclosed_date"))
-            if other is rec or not (mine & canon(other)) or (other.get("disclosed_date") or "") > (rec.get("disclosed_date") or ""):
+            if other is rec or not (mine & canon(other)):
                 continue
-            if day and od and (day - od).days > window_days:
+            da, db = parse_day(rec.get("disclosed_date")), parse_day(other.get("disclosed_date"))
+            if da and db and abs((da - db).days) > window_days:
                 continue
-            _absorb_card(other, rec)
-            incidents.remove(rec)
-            merged.append(f"{rec['organisation']} -> {other['organisation']}")
+            # Survivor: the card named after the alias target; otherwise the older one.
+            keep, drop = (other, rec)
+            if is_target(rec) and not is_target(other):
+                keep, drop = rec, other
+            elif not is_target(other) and (rec.get("disclosed_date") or "") < (other.get("disclosed_date") or ""):
+                keep, drop = rec, other
+            _absorb_card(keep, drop)
+            keep.setdefault("aka", [])
+            for n in [drop["organisation"], *drop.get("aka", [])]:
+                if n not in keep["aka"] and n != keep["organisation"]:
+                    keep["aka"].append(n)
+            incidents.remove(drop)
+            merged.append(f"{drop['organisation']} -> {keep['organisation']}")
             break
+    # A card still named after an alias SOURCE (e.g. 'Retail Zoo') takes the target's name.
+    for rec in incidents:
+        key = org_key(rec["organisation"], {})
+        if key in aliases and aliases[key] != key and aliases[key] in rec["keys"]:
+            target = aliases[key]
+            better = next((n for n in rec.get("aka", []) if org_key(n, {}) == target), None) or target.title()
+            rec.setdefault("aka", []).append(rec["organisation"])
+            merged.append(f"renamed {rec['organisation']} -> {better}")
+            rec["organisation"] = better
     return merged
 
 

@@ -118,6 +118,27 @@ def test_merge_by_alias():
     assert len(survivor["sources"]) == 3 and survivor["records_affected"] == 500
 
 
+def test_alias_merge_rules():
+    from pipeline.merge import merge_aliased
+    al = {"retail zoo": "boost juice"}
+    # same name alone does NOT merge (Medicare case): left for the data check
+    m1 = new_incident(inc("Medicare", "2026-10-03"), src("https://m/1"), al)
+    m2 = new_incident(inc("Medicare", "2026-11-10"), src("https://m/2"), al)
+    # alias merge keeps the target's name even when the parent card is listed first
+    rz = new_incident(inc("Retail Zoo", "2026-12-10"), src("https://r/1"), al)
+    bj = new_incident(inc("Boost Juice", "2026-12-10"), src("https://b/1"), al)
+    store = [m1, m2, rz, bj]
+    merge_aliased(store, al)
+    names = sorted(i["organisation"] for i in store)
+    assert names == ["Boost Juice", "Medicare", "Medicare"], names
+    # an already-merged card still named after the alias source gets renamed
+    old = new_incident(inc("Retail Zoo", "2026-12-10"), src("https://r/2"), al)
+    old["keys"].append("boost juice")
+    store = [old]
+    merge_aliased(store, al)
+    assert store[0]["organisation"] == "Boost Juice"
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
