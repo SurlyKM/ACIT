@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T04:05:01+00:00",
+  "updated": "2026-12-15T04:29:15+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,18 +8,18 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 96,
-  "source_count": 656,
+  "incident_count": 84,
+  "source_count": 643,
   "pipeline": {
-   "articles_processed": 1072,
-   "duplicates_skipped": 5045,
+   "articles_processed": 1076,
+   "duplicates_skipped": 5424,
    "prefilter_skipped": 135,
    "prefilter_attached": 48
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 298
+    "items": 297
    },
    "ASX announcements": {
     "ok": true,
@@ -57,50 +57,6 @@
   "note": "Facts extracted automatically from public reporting. Check the linked sources."
  },
  "incidents": [
-  {
-   "id": "inghams-2026-12-15",
-   "organisation": "Ingham's",
-   "keys": [
-    "inghams"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Other",
-   "government_level": null,
-   "state": "Unknown",
-   "attack_types": [
-    "Other"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "Chicken producer Ingham's has warned that a cyber-attack is causing supply chain disruptions, with estimated costs of up to $20 million.",
-   "summary_from_primary": false,
-   "milestones": [
-    {
-     "date": "2026-12-15",
-     "label": "Disclosed"
-    }
-   ],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRW9VYjVCOVJXamRoMW1YZzhzdDNwaDg0Z29rVkVvVFBMRG5FWmxUUE0wRXNRZmU3UjRKaElwWTJwMldrbkFrdkxBOHcwUEpwVUtrbkhmYU5uUTdCa3l6anllUU5CQlVVVGIxSElqb2llbjl0Tkt0UnVTNkllb0czd0hMNXFlX0hRalZSUUdQN1JHY1U4VTgxY1JDVGVvZ2FBYURQVEFWOUdxUzdOX1lGcUY4ajFsVXc5?oc=5",
-     "outlet": "The Guardian",
-     "title": "Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m",
-     "date": "2026-12-15",
-     "primary": false,
-     "note": "Company warns a cyber-attack is disrupting its supply chain, with costs up to $20m."
-    }
-   ]
-  },
   {
    "id": "tasmania-legal-aid-2026-12-14",
    "organisation": "Tasmania Legal Aid",
@@ -142,53 +98,6 @@
      "date": "2026-12-14",
      "primary": false,
      "note": "Cyber attack on IT systems reported; only the headline was available."
-    }
-   ]
-  },
-  {
-   "id": "origin-energy-2026-12-14",
-   "organisation": "Origin Energy",
-   "keys": [
-    "origin energy"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Energy and utilities",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-14",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": true,
-   "summary": "Origin Energy took its 1Bill bill app offline after unauthorised access was detected. No further details on affected data are available.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDlna0poTERqODBlY1VUOVN2cl9DY0J5bE9oU3pWYUd2YzM5ekZnMWVFYkVzbTExQ0VuZkZ4WEdhSXE2Um5ncXo5a1FVdzF2ZlFEYkxOT1dnZlpWbmpPdGFqVVRsMFRncGs1Nlo2U0Q5WlhlSV9jQ1dmZ3U5NUE1QlV1a0NFTzZXYURmdW4yc1ZLS2lsVFJha195WEZLZERMN0FqXzJRWTZ2Zw?oc=5",
-     "outlet": "Nacionale",
-     "title": "Was 1Bill hacked? Origin Energy takes its bill app offline after unauthorised access",
-     "date": "2026-12-14",
-     "primary": false,
-     "note": "Its 1Bill bill app was taken offline after unauthorised access."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FU1RmcVJNc3VCdmtWTnprWTVXa2dCQm9nNFdxMU9NV0VGeUlfRmY2Mlh3Z3JDbHB4NGI5SjJBOWxMY2V4cExxSzNfVnAwd0hKd0NxYW14MzBDc2dwdDQzeGdQb2w3SkF5d0ZfRTAwNC0?oc=5",
-     "outlet": "cwibc.co.id",
-     "title": "Australia Faces Wider Cyberattacks as Origin Joins Victims",
-     "date": "2026-12-14",
-     "primary": false,
-     "note": "Origin Energy named as a cyberattack victim; attack type and impact unstated."
     }
    ]
   },
@@ -406,47 +315,6 @@
      "date": "2026-12-14",
      "primary": false,
      "note": "Investigation into a breach of customer systems underway; no further details given."
-    }
-   ]
-  },
-  {
-   "id": "managemyhealth-2026-12-13",
-   "organisation": "ManageMyHealth",
-   "keys": [
-    "managemyhealth"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Health",
-   "government_level": null,
-   "state": "Unknown",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-13",
-   "data_confirmed_taken": null,
-   "threat_actors": [
-    "KAZU"
-   ],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "A suspected operator of the KAZU group has been arrested in Morocco over a breach affecting ManageMyHealth.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-13",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWJfQm5pNWliN2x1MkVPN09HZGVpc3k1V0dFNmdlUklVSklRbmREZkE0VUl4MWRkMW4wbmxwVUJyT1J5WndOblVRX3VuSFlnWFJWSGNqMC1RS3dzX1RBaWVYZEpQR3VWMjBxSGVYS2d1WUk2WXItRF9BQnpJcW1rQkszWWtqeVk5MGN4SUZLalVqZXZBM2VNZm4zcTlXY21MeWpBU0xGaw?oc=5",
-     "outlet": "iTnews",
-     "title": "Morocco arrests suspected KAZU operator over ManageMyHealth breach",
-     "date": "2026-12-13",
-     "primary": false,
-     "note": "Morocco arrest of suspected KAZU operator over the breach; Australian impact not stated"
     }
    ]
   },
@@ -2208,82 +2076,8 @@
    ]
   },
   {
-   "id": "my-aged-care-2026-12-10",
-   "organisation": "My Aged Care",
-   "keys": [
-    "my aged care"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Government",
-   "government_level": "Federal",
-   "state": "National",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-10",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "My Aged Care, the Australian Government aged care service, was involved in a privacy incident. The type of data and the number of people affected are not stated.",
-   "summary_from_primary": false,
-   "first_seen": "2026-12-10",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU01WTHkyS1ZBVlcxNEdTMWZMa1doUV85WXo2XzB2ckdRZzdOUXJvWHEtaXpPdFZGUDc4MHR3NWdhNVFuQlQwcl9PZGo5MFk3WjFCcjl4eEw5bkVMemRfaHJ2UjdzeHFUMGVmQjh4UjN6R1YzWFVGYnpkdkd0bnIzZ253?oc=5",
-     "outlet": "My Aged Care",
-     "title": "My Aged Care Privacy Incident",
-     "date": "2026-12-10",
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "queensland-government-2026-12-10",
-   "organisation": "Queensland Government",
-   "keys": [
-    "queensland government"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Government",
-   "government_level": "State",
-   "state": "QLD",
-   "attack_types": [
-    "Other"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-10",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "The Queensland Government is reported as under cyber attack amid rising cyber threats to Australian organisations.",
-   "summary_from_primary": false,
-   "first_seen": "2026-12-10",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFlKWjcyQWV1cVFNT0tQcG0wa2NLeXZvT0hLc2RBOWM3NmpxTV82SEE0SV8zNXdSdS0weEZOaElpLWZLTjJuM3JYX3B0aXdvUThTUVN1YXJ5VG5oVUFvNjZubTFtbHd4aEM0dHNkVFgxZmNBWjVWOXd0UVhvdy1qWjhzTjNWQXYwU2Vub1hjYUdlNHEtZ3BGT1VyR0UzTTRKR1QtSnMyNWdobkRzeWpZLWpXUjBJX2g4?oc=5",
-     "outlet": "The Indian Sun",
-     "title": "Bunnings and Queensland Government under attack as cyber threats multiply",
-     "date": "2026-12-10",
-     "primary": false
-    }
-   ]
-  },
-  {
    "id": "retail-zoo-2026-12-10",
-   "organisation": "Retail Zoo",
+   "organisation": "Boost Juice",
    "keys": [
     "retail zoo",
     "boost juice"
@@ -2351,6 +2145,9 @@
      "date": "2026-12-10",
      "label": "Disclosed"
     }
+   ],
+   "aka": [
+    "Retail Zoo"
    ]
   },
   {
@@ -3461,6 +3258,14 @@
      "date": "2026-12-15",
      "primary": false,
      "note": "Data reportedly listed for sale at $15,000; ABC verified sample records."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMXR5a1Y2NzhTMklGeFRudXZmNlRuU1VSYzJjUm1VcDkwQzZhRTYxQmlGUkRwWHYzZTBCSmpfTzJ4b3YtbXBOZWx5bjZuVVhFOENyNDI1aHpVbFltRHJodlR3QXR0OHBlTGkzZVl0cEpVdWdxTlFGN013cGhwRjBRUFQ4Zm1QTGpC?oc=5",
+     "outlet": "Yahoo Finance Australia",
+     "title": "Australia Post data from five million customers put up for sale on dark web",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Customer data reportedly offered for sale on the dark web."
     }
    ],
    "milestones": [
@@ -3480,7 +3285,9 @@
      "date": "2026-12-13",
      "label": "Data reported for sale on dark web"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "claimed"
   },
   {
    "id": "estia-health-2026-12-08",
@@ -6088,92 +5895,6 @@
    ]
   },
   {
-   "id": "services-australia-2026-11-25",
-   "organisation": "Services Australia",
-   "keys": [
-    "services australia"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [
-    "OpenAI"
-   ],
-   "sector": "Government",
-   "government_level": "Federal",
-   "state": "National",
-   "attack_types": [
-    "Third party",
-    "Data breach"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-11-25",
-   "data_confirmed_taken": null,
-   "threat_actors": [
-    "OpenAI"
-   ],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "Services Australia staff reportedly scrambled to assess a breach at OpenAI.",
-   "summary_from_primary": false,
-   "first_seen": "2026-11-25",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRGJtLUJ5QlZzbzQ5N2N3TDRGc3JiNzhzNVJXbFZ5YWRTUHZDUVFTcUNFTUNYVC1XLTV2WVVhQkktUll6WkliUExLTXJTV2VUOUZQYkVzTzB5M1hlb3RiNUVCWFhnMVJaNDlhbEw3V2FNeWgtd3puY2p3YkNXZjdkaXI0X2Q2RWNkYm90bFFZWXMzVWFGdnJGZllmQl8yeERKaUd5ZnJ3?oc=5",
-     "outlet": "Region Canberra",
-     "title": "No charges against OpenAI for its data breach against Services Australia",
-     "date": "2026-11-10",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0NtcG50dGphV2tNOVJCa0N6SFNLTHNGVVdJTlg2VXI4cFFfdVNONjRpd1paSm5EZkg0MkpOZ1pSTllHYnNPeVJOUng1aXBrT3lyT2dyLUxSNld2SEdCZmhrY0htc0pvTTBwZ0xOc0FGV1hRcV9OT0x6S3ZkYzZ6SkpCUGFvaEUySkVzUmVHS0JQUzJEUDg1U0ZBS3d1TEtrbGRzWkV2OGVoQ2p4cTJWVHE3OA?oc=5",
-     "outlet": "Capital Brief",
-     "title": "Services Australia emails reveal chaotic scramble to assess OpenAI breach",
-     "date": "2026-11-25",
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "bendigo-bank-2026-11-25",
-   "organisation": "Bendigo Bank",
-   "keys": [
-    "bendigo bank"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Finance",
-   "government_level": null,
-   "state": "VIC",
-   "attack_types": [
-    "Other"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-11-25",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": true,
-   "summary": "Bendigo Bank faces an $8m penalty for breaching obligations linked to a 2023 cyber attack.",
-   "summary_from_primary": false,
-   "first_seen": "2026-11-25",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEJoNHBudVNBS2FsYlZZVW0zYU1KdFBaMTF4RVNrWWlmQmZJNjBKbThkNzZlUkNJcVpvTnU0VlVoR3o0VjhRYVE2aHFUdmRfV2g5by01UmM1Y3dVOXMtNUtVRHlacjhXNkFhT1dSNUVEandKcElEa0YzT3hmSnQzbEd6VmcxY19yOXFZT1RmcHhPMnNhTWFBZU03VUZiZ24tSTVhUF8xMVhYQWpwN2pxNVg2NlpIU1Bvb19NczY5TXZvcWM?oc=5",
-     "outlet": "Cyber Daily",
-     "title": "Bendigo Bank to pay $8m penalty for breaching obligations following 2023 cyber attack",
-     "date": "2026-11-25",
-     "primary": false
-    }
-   ]
-  },
-  {
    "id": "tca-accountants-and-bookkeepers-2026-11-25",
    "organisation": "TCA Accountants and Bookkeepers",
    "keys": [
@@ -6419,50 +6140,6 @@
      "title": "Former SA Health worker 'inappropriately accessed' 503 patient records",
      "date": "2026-11-19",
      "primary": false
-    }
-   ]
-  },
-  {
-   "id": "golf-australia-2026-11-19",
-   "organisation": "Golf Australia",
-   "keys": [
-    "golf australia"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Other",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-11-19",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Golf Australia has denied a data breach after claims appeared on a hacking forum. The denial means no breach has been confirmed.",
-   "summary_from_primary": false,
-   "milestones": [
-    {
-     "date": "2026-11-19",
-     "label": "Breach claims reported; organisation den"
-    }
-   ],
-   "first_seen": "2026-11-19",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEZBUGpsZzdQZnhfWG1jaEtmNDluS3hJMTdzZmZZeWJvb29OY3lFUEZMQm5yMW83dHd0LTJWQ29GZXJJMWNGNS1NZDNTaGZfWlFKZ3NhOWFuVDNtTzVuVW9EQU9pRmJMNGFlZHVQQTc3NzVJRFhhUXVVZTVOd3FJbHYwcUZWcjA5RF9xM1RvNFFKNnpkMFBGWno3bTJXSXM0ZGtLMlRfVk9CWm9kTmI0X3VoV2FTUQ?oc=5",
-     "outlet": "Cyber Daily",
-     "title": "Exclusive: Golf Australia denies data breach following hacking forum claims",
-     "date": "2026-11-19",
-     "primary": false,
-     "note": "Golf Australia denies breach after hacking forum claims; no confirmed exposure"
     }
    ]
   },
@@ -7331,43 +7008,6 @@
    ]
   },
   {
-   "id": "viq-solutions-2026-11-05",
-   "organisation": "VIQ Solutions",
-   "keys": [
-    "viq solutions"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Technology",
-   "government_level": null,
-   "state": "Unknown",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-11-05",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "A court found VIQ Solutions suffered a data breach. The Office of the Australian Information Commissioner then ended its inquiry into the matter.",
-   "summary_from_primary": false,
-   "first_seen": "2026-11-05",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU25LdFZxSlM5NnBzUU9QTEthZXJfTVlrUnBTdmgzemV1QWJIaDNPWTBJNHByMV9YWUxZWjdIcDc5V183UUt2ZDdiYUk2N25udjFwMlhWeU96NVExSThHZ1RPZGZ0UlFwX0FieUNENDBwNHliUlFZMGdJMk5RSTNMNXZUT18wNUkxRUk4Tk5hcFJjTXBQWUhuaFZYLWVDd9IBWEFVX3lxTE1YMGxrYldOYk1MY2s3Q3NqMVk2M1NnOHAtSUo5QW90WE9XeGVzNThLcFVJVWQzc25VdXNUWXV5ck1Ua0JDbU9KQWZRNy1OemdWUkM3RWdZYlU?oc=5",
-     "outlet": "Law360",
-     "title": "OAIC Ends VIQ Inquiry Despite Court Data Breach Finding",
-     "date": "2026-11-05",
-     "primary": false
-    }
-   ]
-  },
-  {
    "id": "ihg-hotels-and-resorts-2026-11-04",
    "organisation": "IHG Hotels & Resorts",
    "keys": [
@@ -7895,82 +7535,6 @@
      "outlet": "Cyber Daily",
      "title": "Exclusive: Sydney-based visualisation firm Virtual Ideas hit by Lamashtu ransomware attack",
      "date": "2026-10-22",
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "optus-2026-10-22",
-   "organisation": "Optus",
-   "keys": [
-    "optus"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Telecommunications",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-10-22",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Optus is seeking closure of a soft class action ahead of mediation over an Australian customer data breach.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-10-22",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNempiaFl2SzN6Q2JfQUJTRnFtVjQ4dVlrd0tNSWFZMnJicXdSeWJPZllsZFVFMWYwa21zUjNRd0U4TmNPNXdrTk1hZVNDY3FNZEN3RU5rbkJtUFl2SzI4dnR1SEZZcW1iZUk5dzNycUhNNmtyMFY4aW1zb0JrX1BmNWhpblQ4SnZkeEZwNWVWLW1XMGJMYlZRUm1IS29Nc0dXUE5oWkNCX1ZvaVNBYWVXYlVqbnBkQdIBWkFVX3lxTFBxRUNyUFpkeXplTlhaOVZJeW9yMGhhTlByWDZzTGUxbGdkbHBwRlZsZU1mTFJ3c2ZILWY5WVlfV3p3bWdzTks3SmVjTHRETlhZS3Z2Nld2MEJFUQ?oc=5",
-     "outlet": "MLex",
-     "title": "Optus seeks soft-class closure ahead of Australian data-breach mediation",
-     "date": "2026-10-22",
-     "primary": false,
-     "note": "Headline only: Optus seeking soft-class closure before data-breach mediation."
-    }
-   ]
-  },
-  {
-   "id": "nick-scali-2026-10-21",
-   "organisation": "Nick Scali",
-   "keys": [
-    "nick scali"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Retail",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Other"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-10-21",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "Furniture retailer Nick Scali was hit by a cyber attack and has incurred a near $1 million bill in responding to it.",
-   "summary_from_primary": false,
-   "first_seen": "2026-10-21",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaEc5T2I3eXM4ZHd4MndpZ2xJZlF2bnNYNUM2eE83dWpTcHlqdnRucnctTmt1cDlZMzBLOVVXQVNvNWl3X0JLdU5PX2k5bXFsRnBLUmtrQ2RpVGhScWlMYm5BcUhKX3p0V29xeHEyb1BUa2oyVjZFdTRxOVFfNVp4YTMzVWNXd1V4cElYX2lfN0lQbE9OY1FMeF9DRTcxV0htYzFCZ1hzdnNuRHJKd1FIVmwyYkl5RnVEUTdELWdydHVOZDBSb2dibmxB?oc=5",
-     "outlet": "Capital Brief",
-     "title": "Nick Scali racks up near $1m bill fighting cyber attack",
-     "date": "2026-10-21",
      "primary": false
     }
    ]
@@ -8728,43 +8292,6 @@
     {
      "date": "2026-12-11",
      "label": "Update: client platforms and accounts no"
-    }
-   ]
-  },
-  {
-   "id": "medibank-2026-10-02",
-   "organisation": "Medibank",
-   "keys": [
-    "medibank"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Finance",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-10-02",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": true,
-   "summary": "Medibank is facing two court actions over a data breach. The available details do not state the number of people affected or the data involved.",
-   "summary_from_primary": false,
-   "first_seen": "2026-10-02",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblNZbHFuRlUtRWxvR2xjcDNjTEV6Q0JwUl90azJmaWJsLWhGd0tuc04xQ205amtYc0tZbjRTbFNaZHVMcldiek53cmJWSnFzMF9IdWt2N3ZkY19fdlJFeTVRQTFUbVU3VkF2QkVVMTVyR3lGank1a0tYNUFXV1JVVzhDOGN2WWZaRkg3cGZMU1BxUy1VRFNHRTN3aDF6NWRWUlh5cGtLMzlnWWRMOEJWZFpLcw?oc=5",
-     "outlet": "Nine.com.au",
-     "title": "Medibank facing dual court actions over data hack",
-     "date": "2026-10-02",
-     "primary": false
     }
    ]
   },
