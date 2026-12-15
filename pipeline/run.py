@@ -48,12 +48,20 @@ def main():
     window = int(settings["merge_window_days"])
 
     state = read_json(STATE_PATH, {"urls": {}, "titles": {}, "tracker_hashes": {}})
+    state.setdefault("backlog", [])
     data = read_json(DATA_PATH, {"meta": {}, "incidents": []})
     incidents = data["incidents"]
     stats = data["meta"].get("pipeline", {"articles_processed": 0, "duplicates_skipped": 0})
 
     log(f"Fetching sources ({args.mode})")
     items, health = fetch.collect(cfg, args.mode, state, log)
+    # Articles deferred by earlier runs come back first, even if they've fallen out
+    # of the search window. Older than backlog_days and they're let go.
+    keep_after = (today() - timedelta(days=int(settings.get("backlog_days", 14)))).isoformat()
+    backlog = [b for b in state["backlog"] if (b.get("published") or "") >= keep_after]
+    if backlog:
+        log(f"  +    backlog from earlier runs: {len(backlog)} items")
+    items = backlog + items
 
     # ---- Layer 1 dedupe: same link or same headline = same article.
     fresh, run_urls, run_titles, skipped = [], set(), set(), 0
@@ -75,10 +83,12 @@ def main():
     # ---- Pre-filter: skip non-incidents, attach repeat coverage without a model call.
     pf = PreFilter(cfg.get("prefilter") or {}, aliases, window)
     filter_log = read_json(FILTER_LOG_PATH, [])
-    tally, kept = Counter(), []
+    tally, kept, model_why = Counter(), [], Counter()
     for it in fresh:
         decision, rule, target = pf.decide(it, incidents)
         if decision == "model":
+            if it["kind"] == "article":
+                model_why[rule] += 1
             kept.append(it)
             continue
         tally[decision] += 1
@@ -100,17 +110,24 @@ def main():
     rules = Counter(e["rule"].split(" '")[0].split(" of ")[0] for e in filter_log[-(tally["skip"] + tally["attach"]):]) if tally else {}
     log(f"Pre-filter{' (SHADOW, nothing skipped)' if pf.shadow else ''}: {tally['skip']} skipped, {tally['attach']} attached as sources, "
         f"{sum(1 for i in kept if i['kind'] == 'article')} to the model" + (f"  [{', '.join(f'{k}: {v}' for k, v in rules.items())}]" if rules else ""))
+    if model_why:
+        log(f"  sent to the model because: {', '.join(f'{k}: {v}' for k, v in model_why.most_common())}")
     stats["prefilter_skipped"] = stats.get("prefilter_skipped", 0) + (0 if pf.shadow else tally["skip"])
     stats["prefilter_attached"] = stats.get("prefilter_attached", 0) + (0 if pf.shadow else tally["attach"])
     fresh = kept
 
     trackers = [i for i in fresh if i["kind"] == "tracker"]
-    # Primary sources (ASX) first so they're never the ones deferred, then newest first.
-    articles = sorted((i for i in fresh if i["kind"] == "article"), key=lambda i: (bool(i.get("primary")), i["published"]), reverse=True)
-    cap = int(settings["max_items_per_run"]) * (4 if args.mode == "seed" else 1)
-    deferred = max(0, len(articles) - cap)
-    articles = articles[:cap]  # the rest stay unseen and are picked up next run
-    log(f"{len(articles)} new articles, {skipped} duplicates skipped, {deferred} deferred, {len(trackers)} tracker pages")
+    # Queue order: primary sources (ASX) first, then OLDEST first, so the backlog
+    # drains in order and nothing ages out while newer stories jump the queue.
+    articles = sorted((i for i in fresh if i["kind"] == "article"), key=lambda i: (not i.get("primary"), i["published"]))
+    cap = int(settings["max_items_per_run"]) * (3 if args.mode == "seed" else 1)
+    deferred_items = articles[cap:]
+    deferred = len(deferred_items)
+    articles = articles[:cap]
+    # Remember what didn't fit (without page text) so the next run starts with it.
+    if not args.dry_run:
+        state["backlog"] = [{k: v for k, v in i.items() if k != "text"} for i in deferred_items]
+    log(f"{len(articles)} new articles, {skipped} duplicates skipped, {deferred} deferred to the backlog, {len(trackers)} tracker pages")
 
     if args.dry_run:
         for it in articles:

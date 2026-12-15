@@ -4,7 +4,8 @@
 settings:
   start_date: "2026-10-01"        # nothing before this date is kept
   default_view_start: "2026-12-01" # the page opens filtered from this date
-  max_items_per_run: 60           # cap on new articles sent to the model per run
+  max_items_per_run: 100          # cap on articles sent to the model per run (seed = 3x)
+  backlog_days: 14                # deferred articles older than this are let go
   merge_window_days: 21           # same organisation within this many days = same incident
   seen_retention_days: 180        # how long processed URLs are remembered
   population:
@@ -44,17 +45,19 @@ prefilter:
   # (Not 'shares', 'warns customers' or 'comment': those often ARE first reports.)
   skip_patterns: ["how to", "how do i", "what to do if", "tips", "explainer", "explained", "should you",
     "here's how", "protect yourself", "scam warning", "scam alert", "opinion", "podcast", "webinar",
-    "sponsored", "best vpn", "market wrap", "asx 200 closes"]
-  incident_words: [breach, breached, breaches, hack, hacked, hacker, hackers, hacking, cyber, cyberattack,
-    cyberattacks, cybersecurity, ransomware, attack, attacked, incident, leak, leaked, outage, ddos,
-    unauthorised, unauthorized, stolen, exposed, compromised, intrusion, extortion, malware, phishing,
-    "dark web", "data theft", accessed, "personal information", "personal data", "customer data",
-    "customer details", "data security", "security incident", "it systems", offline, disruption, threat actor]
+    "sponsored content", "sponsored post", "best vpn", "market wrap", "asx 200 closes"]
+  # Matched as word stems: 'cyber' also catches cyberhack / cyberattack, 'hack' catches hacking.
+  incident_words: [breach, hack, cyber, ransomware, attack, incident, leak, outage, ddos, unauthori,
+    stolen, exposed, compromise, intrusion, extortion, malware, phishing, "dark web", "data theft",
+    accessed, "personal information", "personal data", "customer data", "customer details",
+    "data security", "it systems", offline, disruption, "threat actor"]
   # Any of these (or any digit) in a headline sends it to the model even if it names a tracked
   # organisation: new facts, or a comparison that may introduce a new victim ("After X, Y hit").
   fresh_fact_words: [confirms, confirmed, update, updated, now, more, latest, revealed, reveals, expands,
     second, another, charged, arrested, fined, class action, after, following, amid, joins, also, too,
-    wave, spree, string of]
+    wave, spree, string of, further, spread, spreads, spreading, deepens, widens, grows, published,
+    "for sale", "dark web", ransom, restored, restores, "back online", resumes, compensation, notified,
+    notifies, lawsuit, investigation, regulator, oaic]
 
 # Words used to keep only Australian stories from international feeds.
 au_keywords: [australia, australian, aussie, asx, nsw, victoria, queensland, tasmania,

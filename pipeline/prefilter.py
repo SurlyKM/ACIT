@@ -18,12 +18,13 @@ import re
 from .util import norm_text, org_key, parse_day
 
 
-def _compile(words):
-    """Whole-word / phrase regex over normalised text."""
+def _compile(words, stems=False):
+    """Whole-word / phrase regex over normalised text. With stems=True a word also
+    matches with any ending: 'cyber' catches 'cyberhack', 'hack' catches 'hacking'."""
     if not words:
         return None
     alts = "|".join(re.escape(norm_text(w).strip()) for w in words if norm_text(w).strip())
-    return re.compile(rf"\b(?:{alts})\b")
+    return re.compile(rf"\b(?:{alts})" + (r"\w*" if stems else r"\b"))
 
 
 class PreFilter:
@@ -32,7 +33,7 @@ class PreFilter:
         self.shadow = cfg.get("shadow", False)
         self.fast_path = cfg.get("fast_path", True)
         self.skip_re = _compile(cfg.get("skip_patterns", []))
-        self.incident_re = _compile(cfg.get("incident_words", []))
+        self.incident_re = _compile(cfg.get("incident_words", []), stems=True)
         self.fresh_re = _compile(cfg.get("fresh_fact_words", []))
         self.window = window_days
         self.aliases = aliases

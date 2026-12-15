@@ -95,7 +95,7 @@ def _ask(system, user, max_tokens=4000):
     )
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
     if msg.stop_reason == "max_tokens":
-        print(f"  model output cut off at {max_tokens} tokens: use smaller chunks", flush=True)
+        print(f"  model output cut off at max_tokens={max_tokens}; that answer may be incomplete", flush=True)
     match = re.search(r"\{.*\}", text, re.S)
     if not match:
         return {}
@@ -208,6 +208,6 @@ def extract_tracker(item, start, chunk_chars=8000):
 def same_incident(new, candidates):
     """Tie-breaker for unclear name matches. candidates: list of (id, summary)."""
     lines = "\n".join(f"- id={cid}: {summ}" for cid, summ in candidates)
-    out = _ask(SAME_PROMPT, f"NEW: {new['organisation']} ({new.get('disclosed_date')}): {new['summary']}\n\nCANDIDATES:\n{lines}", 200)
+    out = _ask(SAME_PROMPT, f"NEW: {new['organisation']} ({new.get('disclosed_date')}): {new['summary']}\n\nCANDIDATES:\n{lines}", 600)
     ids = {cid for cid, _ in candidates}
     return out.get("match") if out.get("match") in ids else None

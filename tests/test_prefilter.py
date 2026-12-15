@@ -15,6 +15,7 @@ INCIDENTS = [
     {"organisation": "National Australia Bank", "keys": ["national australia bank"], "disclosed_date": "2026-12-09"},
     {"organisation": "Coles", "keys": ["coles"], "disclosed_date": "2026-11-16"},
     {"organisation": "Bunnings", "keys": ["bunnings"], "disclosed_date": "2026-12-10"},
+    {"organisation": "Monash IVF", "keys": ["monash ivf"], "disclosed_date": "2026-12-04"},
 ]
 
 
@@ -27,7 +28,7 @@ CASES = [
     ("Scam alert: fake Australia Post texts doing the rounds", "skip"),
     ("Wesfarmers shares edge higher in quiet trade", "model"),          # alias of tracked Bunnings, no incident word
     ("Woolworths shares edge higher in quiet trade", "model"),          # tracked org, no incident word: model decides
-    ("Woolworths hackers list customer data on dark web forum", "attach"),
+    ("Woolworths hackers list customer data on dark web forum", "model"),  # dark web = timeline milestone
     ("NAB outage leaves customers stranded", "attach"),                 # alias nab -> national australia bank
     ("Woolworths confirms 14 million customers affected", "model"),     # number + 'confirms'
     ("After Woolworths, Coles hit by cyber attack", "model"),           # two tracked orgs: ambiguous
@@ -36,6 +37,12 @@ CASES = [
     ("Woolworths declines to comment on hack", "attach"),
     ("After Woolworths, Kmart hit by cyber attack", "model"),           # comparison word: maybe a new victim
     ("Coles and Woolworths both hit", "model"),                         # two tracked orgs (Coles outside window)
+    # real headlines from the first filter-log review:
+    ("Major Australian energy giant Origin hit by cyberhack", "model"),             # was wrongly skipped
+    ("Bunnings discovers further data breach affecting customer information", "model"),
+    ("Monash IVF says stolen patient data published online", "model"),
+    ("Woolworths cyberattack leaves supermarket shelves bare", "attach"),            # impact story, no new facts
+    ("Russian crypto operators fight extradition over North Korean-sponsored cybercrime", "model"),
 ]
 
 
