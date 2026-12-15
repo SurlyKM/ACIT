@@ -16,7 +16,7 @@ from .merge import (add_source, find_by_name, find_match, fix_dates, merge_alias
                     repair_undated)
 from .prefilter import PreFilter
 from .util import (DATA_PATH, FILTER_LOG_PATH, STATE_PATH, canonical_url, domain_of, is_primary_domain,
-                   load_config, now_iso, parse_day, read_json, title_key, today, write_json)
+                   load_config, now_iso, org_key, parse_day, read_json, title_key, today, write_json)
 
 OUTLET_NAMES = {
     "abc.net.au": "ABC News", "itnews.com.au": "iTnews", "cyberdaily.au": "Cyber Daily",
@@ -30,6 +30,11 @@ OUTLET_NAMES = {
 def outlet_for(url):
     host = domain_of(url)
     return OUTLET_NAMES.get(host) or (host.split(".gov.au")[0].split(".")[-1].upper() + " (gov)" if host.endswith(".gov.au") else host)
+
+
+def _names_match_key(a, b):
+    from .merge import _names_match
+    return _names_match(a, b) >= 0.88
 
 
 def log(msg):
@@ -51,6 +56,9 @@ def main():
 
     state = read_json(STATE_PATH, {"urls": {}, "titles": {}, "tracker_hashes": {}})
     state.setdefault("backlog", [])
+    state.setdefault("pending", {})   # headline-only incidents waiting for a second source
+    excluded = {str(e["id"]): e.get("reason", "") for e in (cfg.get("exclude") or []) if isinstance(e, dict) and e.get("id")}
+    not_cards = Counter()
     data = read_json(DATA_PATH, {"meta": {}, "incidents": []})
     incidents = data["incidents"]
     stats = data["meta"].get("pipeline", {"articles_processed": 0, "duplicates_skipped": 0})
@@ -136,8 +144,13 @@ def main():
             log(f"  {it['published']}  {it['outlet'][:20]:20}  {it['title'][:90]}")
         return
 
-    def absorb(found, source, published, undated=False):
+    def absorb(found, source, published, undated=False, headline_only=False):
         for inc in found:
+            # Only real incidents become cards. Knock-ons ride on the attacked org's card
+            # (the model returns that org as an "update" with a knock_on list).
+            if inc.get("event_type") not in ("new incident", "update"):
+                not_cards[inc.get("event_type", "?")] += 1
+                continue
             # An undated page's run date is not evidence of when the incident happened.
             inc["_published"] = None if undated else published
             if undated and not inc["disclosed_date"]:
@@ -158,11 +171,34 @@ def main():
                 merge_into(match, inc, src[0] if src else None, aliases)
                 for extra in src[1:]:
                     add_source(match, extra)
-            else:
-                rec = new_incident(inc, src[0] if src else None, aliases)
-                for extra in src[1:]:
-                    add_source(rec, extra)
-                incidents.append(rec)
+                claim_pending(match)
+                continue
+            key = org_key(inc["organisation"], aliases)
+            if headline_only:
+                # One headline is not enough evidence for a new card: wait for a second source.
+                p = state["pending"].get(key)
+                outlets = {s["outlet"] for s in (p or {}).get("sources", [])}
+                if not p or all(s["outlet"] in outlets for s in src):
+                    p = p or {"incident": inc, "sources": [], "first": published}
+                    p["sources"] += [s for s in src if s["url"] not in {x["url"] for x in p["sources"]}]
+                    state["pending"][key] = p
+                    continue
+                # a second, different outlet: corroborated, fall through and create the card
+            rec = new_incident(inc, src[0] if src else None, aliases)
+            if rec["id"] in excluded:
+                not_cards["excluded"] += 1
+                continue
+            for extra in src[1:]:
+                add_source(rec, extra)
+            incidents.append(rec)
+            claim_pending(rec)
+
+    def claim_pending(rec):
+        """A pending headline for this organisation becomes a source on the card."""
+        for k in list(state["pending"]):
+            if any(_names_match_key(k, rk) for rk in rec["keys"]):
+                for s in state["pending"].pop(k)["sources"]:
+                    add_source(rec, s)
 
     # ---- Trackers: every incident with the ORIGINAL links the tracker cites.
     for tr in trackers:
@@ -216,8 +252,9 @@ def main():
                     stats["duplicates_skipped"] += 1
                     continue
         body = fetch.article_text(it["url"], kind=it["fetchable"]) if it.get("fetchable") else ""
+        headline_only = not body and not it.get("primary") and len(it.get("snippet") or "") < 200
         try:
-            found = extract.extract_article(it, body)
+            found = extract.extract_article(it, body, settings["start_date"])
         except Exception as exc:
             log(f"  extract failed for {it['url']}: {exc}")
             state["backlog"].append({k: v for k, v in it.items() if k != "text"})  # retried next run
@@ -228,7 +265,7 @@ def main():
             return [{"url": it["url"], "outlet": it["outlet"], "title": it["title"][:200],
                      "date": it["published"], "primary": primary or inc["official_statement"],
                      "note": inc.get("report_note") or ""}]
-        absorb(found, article_source, it["published"], undated=it.get("undated", False))
+        absorb(found, article_source, it["published"], undated=it.get("undated", False), headline_only=headline_only)
         state["urls"][canonical_url(it["url"])] = it["published"]
         if google_url:
             state["urls"][canonical_url(google_url)] = it["published"]
@@ -244,6 +281,17 @@ def main():
     for bucket in ("urls", "titles"):
         state[bucket] = {k: v for k, v in state[bucket].items() if (v or "") >= cutoff}
 
+    if not_cards:
+        log(f"Not cards (classified by the model): {', '.join(f'{k}: {v}' for k, v in not_cards.most_common())}")
+    removed = [i for i in incidents if i["id"] in excluded]
+    for i in removed:
+        incidents.remove(i)
+    if removed:
+        log(f"Removed {len(removed)} excluded card(s): {', '.join(i['organisation'] for i in removed)}")
+    expire = (today() - timedelta(days=7)).isoformat()
+    state["pending"] = {k: v for k, v in state["pending"].items() if (v.get("first") or "") >= expire}
+    if state["pending"]:
+        log(f"Waiting for a second source: {', '.join(v['incident']['organisation'] for v in state['pending'].values())}")
     repaired = repair_undated(incidents, aliases)
     if repaired:
         log(f"Repaired {len(repaired)} undated duplicate(s): {', '.join(repaired)}")

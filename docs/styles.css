@@ -344,3 +344,9 @@ body.drawer-open { overflow: hidden; }
 .ev-note { margin-top: 4px; color: var(--muted); font-size: 13px; }
 :root[data-theme="xmas"] .ev.ms .dot { background: var(--l2); box-shadow: 0 0 0 3px var(--bg), 0 0 10px rgba(224, 100, 92, .7); }
 :root[data-theme="xmas"] .ev .dot { box-shadow: 0 0 0 3px var(--bg), 0 0 8px rgba(242, 199, 92, .35); }
+
+/* claim status + knock-on effects */
+.tags li.claim { background: transparent; border: 1px dashed var(--hot); color: var(--hot); font-weight: 600; }
+:root[data-theme="news"] .tags li.claim { border: 0; padding: 0; color: var(--hot); font-weight: 700; }
+.knock { margin-top: 14px; padding: 10px 12px; background: var(--chip); border-radius: calc(var(--radius) / 2 + 4px); font-size: 14px; }
+.knock ul { margin: 4px 0 0; padding-left: 18px; }

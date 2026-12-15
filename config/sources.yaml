@@ -66,6 +66,22 @@ prefilter:
     "for sale", "dark web", ransom, restored, restores, "back online", resumes, compensation, notified,
     notifies, lawsuit, investigation, regulator, oaic]
 
+# Cards that are NOT incidents, removed every run and never re-created (match by card id).
+# Add a line to remove a wrong card; the reason is just for you.
+exclude:
+  - {id: inghams-2026-12-15, reason: "knock-on of the Woolworths attack (supply disruption), not breached"}
+  - {id: origin-energy-2026-12-14, reason: "knock-on of the 1Bill incident (its app relies on 1Bill)"}
+  - {id: services-australia-2026-11-25, reason: "knock-on: assessing the OpenAI / Medicare breach"}
+  - {id: bendigo-bank-2026-11-25, reason: "penalty over a 2023 attack"}
+  - {id: optus-2026-10-22, reason: "class action over the 2022 breach"}
+  - {id: medibank-2026-10-02, reason: "court actions over the 2022 breach"}
+  - {id: viq-solutions-2026-11-05, reason: "court ruling on a past breach"}
+  - {id: nick-scali-2026-10-21, reason: "attack was in August 2026, before start_date; cost follow-up"}
+  - {id: managemyhealth-2026-12-13, reason: "arrest over an earlier NZ breach"}
+  - {id: my-aged-care-2026-12-10, reason: "provider misused portal access; officially not a cyber attack"}
+  - {id: queensland-government-2026-12-10, reason: "vague; covered by the specific QLD Justice / QRIDA / Parliament cards"}
+  - {id: golf-australia-2026-11-19, reason: "breach claim denied"}
+
 # Words used to keep only Australian stories from international feeds.
 au_keywords: [australia, australian, aussie, asx, nsw, victoria, queensland, tasmania,
   "new south wales", "western australia", "south australia", "northern territory",

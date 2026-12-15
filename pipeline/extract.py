@@ -22,9 +22,31 @@ DATA_TYPES = ["name", "contact", "dob", "address", "financial", "health", "id_do
               "credentials", "employment", "other"]
 STATES = ["NSW", "VIC", "QLD", "WA", "SA", "TAS", "ACT", "NT", "National", "Unknown"]
 
-FIELDS = f"""Each incident is a JSON object with exactly these keys:
-- organisation: the victim organisation's usual name (e.g. "Woolworths Group"). It MUST be named in the text.
+EVENT_TYPES = ["new incident", "update", "knock-on", "old incident follow-up", "denied claim", "not an incident"]
+
+FIELDS = f"""THE VICTIM is the organisation whose OWN systems or data were hacked, breached, attacked or
+accessed without authorisation (directly, or through a supplier holding its data). Being hurt by SOMEONE
+ELSE's incident (lost sales, supply disruption, an app that relies on a breached partner) does NOT make an
+organisation a victim: that is a knock-on, recorded on the victim's incident.
+
+Each incident is a JSON object with exactly these keys:
+- organisation: THE VICTIM's usual name (e.g. "Woolworths Group"). It MUST be named in the text.
   If the victim is not named (e.g. "a big four bank", "a Queensland department"), leave that incident out.
+- event_type: one of {EVENT_TYPES}:
+    "new incident"  = the victim's incident is being reported for the first time;
+    "update"        = new facts about the victim's incident (still the victim's card);
+    "knock-on"      = ONLY use if the attacked organisation is not named at all;
+    "old incident follow-up" = a fine, penalty, lawsuit, class action, court case, inquiry, anniversary or
+                      cost report about an incident that HAPPENED before {{start}};
+    "denied claim"  = the organisation denies being breached;
+    "not an incident" = scams aimed at the public, insider misuse that isn't hacking, policy, opinion, advice.
+  For a story about a supplier or customer hurt by another organisation's attack (e.g. "Ingham's says the
+  Woolworths cyber attack will cost it $20m"), return the ATTACKED organisation (Woolworths) as an "update"
+  and list the hurt organisation under knock_on.
+- status: "confirmed" if the organisation, a regulator or police confirmed it; "claimed" if only an
+  attacker, a leak site or unnamed sources claim it so far.
+- knock_on: list of {{"organisation": "...", "impact": "<=12 words"}} for organisations hurt by this
+  incident WITHOUT being breached themselves (may be empty).
 - parent_organisation: owner if it is a subsidiary or brand, else null
 - related_organisations: other organisations whose data was exposed in the SAME event (list, may be empty)
 - third_party: the NAMED company whose systems were breached and exposed this victim's data (e.g. "Salesforce",
@@ -54,7 +76,7 @@ FIELDS = f"""Each incident is a JSON object with exactly these keys:
   (no "a headline says", "the article text was unavailable", "details are unknown")."""
 
 ARTICLE_PROMPT = f"""You extract cyber security incident facts for an Australian incident tracker.
-Read the article and return ONLY JSON: {{"incidents": [ ... ]}}.
+Read the article and return ONLY JSON: {{"incidents": [ ... ]}}. Incidents dated before {{start}} are out of scope.
 Include an incident only if an organisation in Australia (or its Australian customers or staff)
 was affected by a cyber attack, breach or cyber-caused outage. Scam warnings, opinion pieces,
 general statistics and incidents with no Australian victim return {{"incidents": []}}.
@@ -164,6 +186,10 @@ def _clean(inc):
         "asx_listed": inc.get("asx_listed") if isinstance(inc.get("asx_listed"), bool) else None,
         "official_statement": inc.get("official_statement") is True,
         "summary": _tidy_summary(inc.get("summary")),
+        "event_type": inc.get("event_type") if inc.get("event_type") in EVENT_TYPES else "new incident",
+        "status": "claimed" if inc.get("status") == "claimed" else "confirmed",
+        "knock_on": [{"organisation": str(k.get("organisation", "")).strip()[:80], "impact": str(k.get("impact", "")).strip()[:100]}
+                     for k in (inc.get("knock_on") or []) if isinstance(k, dict) and k.get("organisation")][:10],
         "report_note": _tidy_summary(inc.get("report_note"))[:160],
         "milestones": [{"date": m["date"], "label": re.sub(r"\s+", " ", str(m.get("label", ""))).strip()[:40]}
                        for m in (inc.get("milestones") or [])
@@ -179,10 +205,10 @@ def _tidy_summary(text):
     return " ".join(kept)[:260] or text[:260]
 
 
-def extract_article(item, body_text):
+def extract_article(item, body_text, start="2026-10-01"):
     user = (f"Headline: {item['title']}\nOutlet: {item['outlet']}\nPublished: {item['published']}\n"
             f"Summary: {item.get('snippet', '')}\n\nArticle text:\n{body_text or '(not available)'}")
-    out = _ask(ARTICLE_PROMPT, user, max_tokens=2500)
+    out = _ask(ARTICLE_PROMPT.replace("{start}", start), user, max_tokens=2500)
     return [c for c in (_clean(i) for i in out.get("incidents", [])) if c]
 
 
@@ -193,7 +219,7 @@ def extract_tracker(item, start, chunk_chars=8000):
     for pos in range(0, len(text), chunk_chars - 800):  # small overlap between chunks
         chunk = text[pos: pos + chunk_chars]
         try:
-            out = _ask(TRACKER_PROMPT.replace("{start}", start), chunk, max_tokens=12000)
+            out = _ask(TRACKER_PROMPT.replace("{start}", start).replace("{{start}}", start), chunk, max_tokens=12000)
         except anthropic.APIError as exc:  # skip this chunk, keep the rest
             print(f"  tracker chunk failed: {exc}", flush=True)
             continue

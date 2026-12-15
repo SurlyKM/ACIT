@@ -318,9 +318,11 @@
   // ---------------------------------------------------------------- cards
   function card(i) {
     const tags = [i.sector, ...i.attack_types, i.state, i.government_level ? i.government_level + ' government' : null].filter(Boolean)
-      .map((t) => `<li>${esc(t)}</li>`).join('') + (i.records_affected ? `<li class="rec">${fmtNum(i.records_affected)} records</li>` : '');
+      .map((t) => `<li>${esc(t)}</li>`).join('') + (i.records_affected ? `<li class="rec">${fmtNum(i.records_affected)} records</li>` : '')
+      + (i.status === 'claimed' ? '<li class="claim">Unconfirmed claim</li>' : '');
     const extra = [i.parent_organisation && i.parent_organisation !== i.organisation && `Part of ${esc(i.parent_organisation)}`, suppliersOf(i).length && `Via ${esc(suppliersOf(i).join(', '))}`,
-      i.threat_actors.length && `Actor: ${esc(i.threat_actors.join(', '))}`, i.data_for_sale && 'Data reported for sale or leaked'].filter(Boolean).join(' · ');
+      i.threat_actors.length && `Actor: ${esc(i.threat_actors.join(', '))}`, i.data_for_sale && 'Data reported for sale or leaked',
+      i.knock_on.length && `Knock-on: ${i.knock_on.map((k) => esc(k.organisation) + (k.impact ? ` (${esc(k.impact)})` : '')).join('; ')}`].filter(Boolean).join(' · ');
     const src = (s) => `<li>${s.primary ? '<span class="badge">PRIMARY</span>' : ''}<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.outlet)}</a>: ${esc(s.title)}${s.date ? ` <span class="muted">(${esc(shortDate(s.date.slice(0, 10)))})</span>` : ''}</li>`;
     const first = i.sources.slice(0, 3).map(src).join('');
     const rest = i.sources.slice(3).map(src).join('');
@@ -444,7 +446,8 @@
     opener = from || document.activeElement;
     $('#dr-title').textContent = i.organisation;
     const tags = [i.sector, ...i.attack_types, i.state, i.records_affected ? fmtNum(i.records_affected) + ' records' : null].filter(Boolean);
-    let html = `<ul class="tags">${tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p class="summary">${esc(i.summary)}</p>`;
+    let html = `<ul class="tags">${tags.map((t) => `<li>${esc(t)}</li>`).join('')}${i.status === 'claimed' ? '<li class="claim">Unconfirmed claim</li>' : ''}</ul><p class="summary">${esc(i.summary)}</p>`;
+    if (i.knock_on.length) html += `<div class="knock"><p class="src-head">Knock-on effects (not breached themselves)</p><ul>${i.knock_on.map((k) => `<li><strong>${esc(k.organisation)}</strong>${k.impact ? `: ${esc(k.impact)}` : ''}</li>`).join('')}</ul></div>`;
     let day = '';
     html += '<ol class="tl">';
     for (const e of timelineEvents(i)) {
@@ -491,7 +494,7 @@
 
   // ---------------------------------------------------------------- boot
   const normalise = (raw) => {
-    const i = Object.assign({ related_organisations: [], third_parties: [], attack_types: [], data_types: [], threat_actors: [], ransom_demands: [], sources: [] }, raw);
+    const i = Object.assign({ related_organisations: [], third_parties: [], attack_types: [], data_types: [], threat_actors: [], ransom_demands: [], sources: [], knock_on: [], status: 'confirmed' }, raw);
     if (i.attack_types.length > 1) i.attack_types = i.attack_types.filter((t) => t !== 'Other');
     if (i.data_types.length > 1) i.data_types = i.data_types.filter((t) => t !== 'other');
     return i;

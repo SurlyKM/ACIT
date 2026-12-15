@@ -65,42 +65,72 @@
      "outlet": "ASX announcement",
      "title": "Woolworths Group investigating cyber security incident",
      "date": "2026-12-04",
-     "primary": true
+     "primary": true,
+     "note": "Customer database accessed; Everyday Rewards app restricted"
     },
     {
      "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
      "outlet": "ASX announcement",
      "title": "Woolworths Group investigating further cyber security incident",
-     "date": "2026-12-04",
-     "primary": true
+     "date": "2026-12-08",
+     "primary": true,
+     "note": "Further unauthorised activity; online shopping and rewards shut down"
     },
     {
      "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
      "outlet": "ABC News",
      "title": "Woolworths shuts down online shopping after further cybersecurity incident",
-     "date": "2026-12-04",
-     "primary": false
+     "date": "2026-12-08",
+     "primary": false,
+     "note": "Online shopping, Everyday Rewards, BIG W and Milkrun shut"
     },
     {
      "url": "https://www.govinfosecurity.com/woolworths-hack-puts-14-million-customer-records-at-risk-a-33612",
      "outlet": "GovInfoSecurity",
      "title": "Woolworths Hack Puts 14 Million Customer Records at Risk",
-     "date": "2026-12-04",
-     "primary": false
+     "date": "2026-12-05",
+     "primary": false,
+     "note": "14M-record database accessed; names, DOB, addresses, rewards numbers"
     },
     {
      "url": "https://itwire.com/business-it-news/security/woolworths-the-fresh-hacks-people-has-issued-a-new-statement-as-stolen-customer-data-surfaces-on-the-dark-web",
      "outlet": "iTWire",
      "title": "Woolworths statement as stolen data surfaces",
-     "date": "2026-12-04",
-     "primary": false
+     "date": "2026-12-07",
+     "primary": false,
+     "note": "Seller KrimCo lists 10.3M records for US$100k to US$200k"
     },
     {
      "url": "https://thenextweb.com/news/woolworths-cyberattack-online-shopping-offline-no-timeline",
      "outlet": "The Next Web",
      "title": "Woolworths has no timeline to restore online shopping",
+     "date": "2026-12-09",
+     "primary": false,
+     "note": "No timeline to restore online shopping; orders refunded"
+    }
+   ],
+   "milestones": [
+    {
+     "date": "2026-12-03",
+     "label": "Detected"
+    },
+    {
      "date": "2026-12-04",
-     "primary": false
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "Data listed for sale"
+    },
+    {
+     "date": "2026-12-08",
+     "label": "Second incident"
+    }
+   ],
+   "knock_on": [
+    {
+     "organisation": "Ingham's",
+     "impact": "supply disruption, up to $20m profit hit"
     }
    ]
   },
@@ -1030,7 +1060,8 @@
      "date": "2026-12-10",
      "primary": false
     }
-   ]
+   ],
+   "status": "claimed"
   },
   {
    "id": "university-of-sydney-2026-12-11",

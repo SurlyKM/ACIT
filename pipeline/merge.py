@@ -108,6 +108,9 @@ def _absorb_card(target, rec):
     target["disclosed_date"] = _min_date(target.get("disclosed_date"), rec.get("disclosed_date"))
     target["data_for_sale"] = target.get("data_for_sale") or rec.get("data_for_sale")
     _add_milestones(target, rec)
+    add_knock_on(target, rec.get("knock_on"))
+    if rec.get("status") == "confirmed":
+        target["status"] = "confirmed"
 
 
 def merge_aliased(incidents, aliases, window_days=90):
@@ -203,13 +206,25 @@ def new_incident(new, source, aliases):
         "summary": new["summary"],
         "summary_from_primary": bool(source and source["primary"]),
         "milestones": [],
+        "status": new.get("status", "confirmed"),
+        "knock_on": [],
         "first_seen": new.get("_published"),
         "sources": [],
     }
     _add_milestones(rec, new)
+    add_knock_on(rec, new.get("knock_on"))
     if source:
         add_source(rec, source)
     return rec
+
+
+def add_knock_on(rec, items):
+    """Organisations hurt by this incident without being breached themselves."""
+    have = {k["organisation"].lower() for k in rec.setdefault("knock_on", [])}
+    for k in items or []:
+        if k["organisation"].lower() not in have and k["organisation"].lower() != rec["organisation"].lower():
+            rec["knock_on"].append(k)
+            have.add(k["organisation"].lower())
 
 
 def _add_milestones(rec, new):
@@ -246,6 +261,10 @@ def merge_into(rec, new, source, aliases):
         rec["third_parties"].remove("Unnamed supplier")
     _drop_other(rec)
     _add_milestones(rec, new)
+    add_knock_on(rec, new.get("knock_on"))
+    # Once anyone confirms it, it stays confirmed.
+    if new.get("status") == "confirmed" or rec.get("status") is None:
+        rec["status"] = new.get("status", "confirmed")
     # The largest reported figure wins: early reports often understate.
     if new["records_affected"] and (rec["records_affected"] or 0) < new["records_affected"]:
         rec["records_affected"] = new["records_affected"]
