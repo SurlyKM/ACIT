@@ -31,6 +31,10 @@ def _event_day(rec):
 def find_match(new, incidents, window_days, aliases, tie_breaker=None):
     key = org_key(new["organisation"], aliases)
     day = parse_day(new.get("disclosed_date")) or parse_day(new.get("_published"))
+    # No incident date in the text: the publish date may be a late follow-up story,
+    # so look further back for the same organisation before starting a new card.
+    if not new.get("disclosed_date"):
+        window_days = max(window_days, 90)
     unclear = []
     for inc in incidents:
         inc_day = _event_day(inc)
@@ -63,20 +67,22 @@ def find_by_name(name, incidents, aliases):
 
 
 def repair_undated(incidents, aliases):
-    """Merge away cards whose sources are ALL undated when a dated twin with the
-    same name exists. These come from tracker entries that were once stamped with
-    the run date. Returns the organisations repaired."""
+    """Merge away cards created from undated tracker entries (once stamped with the
+    run date). A card is repaired when it has ANY undated source and an OLDER card
+    with the same name exists: its sources move to that card (undated ones take its
+    date, dated ones keep theirs) and it is removed. Returns the organisations repaired."""
     fixed = []
-    for rec in list(incidents):
-        if not rec["sources"] or any(s.get("date") for s in rec["sources"]):
+    for rec in sorted(incidents, key=lambda i: i.get("disclosed_date") or "", reverse=True):
+        if rec not in incidents or not any(not s.get("date") for s in rec["sources"]):
             continue
-        twins = [i for i in incidents if i is not rec and any(s.get("date") for s in i["sources"])
+        rec_day = rec.get("disclosed_date") or ""
+        twins = [i for i in incidents if i is not rec and (i.get("disclosed_date") or "") < rec_day
                  and any(_names_match(a, b) >= 0.88 for a in rec["keys"] for b in i["keys"])]
         if not twins:
             continue
         target = max(twins, key=lambda i: i.get("disclosed_date") or "")
         for s in rec["sources"]:
-            add_source(target, dict(s, date=target.get("disclosed_date")))
+            add_source(target, dict(s, date=s.get("date") or target.get("disclosed_date")))
         for field in ("data_types", "third_parties", "threat_actors", "related_organisations"):
             for v in rec.get(field, []):
                 if v not in target[field]:
@@ -84,6 +90,59 @@ def repair_undated(incidents, aliases):
         incidents.remove(rec)
         fixed.append(rec["organisation"])
     return fixed
+
+
+def _absorb_card(target, rec):
+    """Fold one whole card into another: sources (keeping their own dates; undated
+    ones take the target's), lists unioned, largest record count, earliest dates."""
+    for s in rec["sources"]:
+        add_source(target, dict(s, date=s.get("date") or target.get("disclosed_date")))
+    for field in ("keys", "data_types", "third_parties", "threat_actors", "related_organisations",
+                  "attack_types", "ransom_demands"):
+        for v in rec.get(field, []):
+            if v not in target.setdefault(field, []):
+                target[field].append(v)
+    if (rec.get("records_affected") or 0) > (target.get("records_affected") or 0):
+        target["records_affected"] = rec["records_affected"]
+    target["detected_date"] = _min_date(target.get("detected_date"), rec.get("detected_date"))
+    target["disclosed_date"] = _min_date(target.get("disclosed_date"), rec.get("disclosed_date"))
+    target["data_for_sale"] = target.get("data_for_sale") or rec.get("data_for_sale")
+    _add_milestones(target, rec)
+
+
+def merge_aliased(incidents, aliases, window_days=90):
+    """Cards whose names map to the same alias in config (e.g. 'afg crm' and
+    'australian finance group' -> 'australian finance') within window_days are one
+    incident: the newer folds into the older. This is the manual lever for duplicates
+    that differ by name. Returns the organisations merged."""
+    canon = lambda rec: {aliases.get(k, k) for k in rec["keys"]} | {org_key(rec["organisation"], aliases)}
+    merged = []
+    for rec in sorted(incidents, key=lambda i: i.get("disclosed_date") or "", reverse=True):
+        if rec not in incidents:
+            continue
+        mine, day = canon(rec), parse_day(rec.get("disclosed_date"))
+        for other in incidents:
+            od = parse_day(other.get("disclosed_date"))
+            if other is rec or not (mine & canon(other)) or (other.get("disclosed_date") or "") > (rec.get("disclosed_date") or ""):
+                continue
+            if day and od and (day - od).days > window_days:
+                continue
+            _absorb_card(other, rec)
+            incidents.remove(rec)
+            merged.append(f"{rec['organisation']} -> {other['organisation']}")
+            break
+    return merged
+
+
+def fix_dates(rec):
+    """Invariant: an incident can't be disclosed before it was detected. When reports
+    disagree by a day or so, the detection date wins as the disclosure date."""
+    if rec.get("detected_date") and rec.get("disclosed_date") and rec["detected_date"] > rec["disclosed_date"]:
+        rec["disclosed_date"] = rec["detected_date"]
+    # Any source still undated takes the incident's date, so timelines stay in order.
+    for s in rec.get("sources", []):
+        if not s.get("date"):
+            s["date"] = rec.get("disclosed_date")
 
 
 def _min_date(a, b):

@@ -80,6 +80,44 @@ def test_repair_undated_duplicates():
     assert any(s["url"] == "https://tracker/x" and s["date"] == "2026-11-04" for s in real["sources"])
 
 
+def test_repair_with_partly_dated_duplicate():
+    """Bell Financial case: the stray card picked up one dated source after it was created."""
+    from pipeline.merge import repair_undated
+    real = new_incident(inc("Bell Financial Group", "2026-11-18"), src("https://a.com/1"), ALIASES)
+    dupe = new_incident(inc("Bell Financial Group", "2026-12-15"), None, ALIASES)
+    dupe["sources"] = [{"url": "https://tracker/b", "outlet": "T", "title": "t", "date": None, "primary": False},
+                       {"url": "https://news/b", "outlet": "N", "title": "t", "date": "2026-12-15", "primary": False}]
+    store = [real, dupe]
+    assert repair_undated(store, ALIASES) == ["Bell Financial Group"] and store == [real]
+    dates = {s["url"]: s["date"] for s in real["sources"]}
+    assert dates["https://tracker/b"] == "2026-11-18" and dates["https://news/b"] == "2026-12-15"
+
+
+def test_dates_invariant_and_long_lookback():
+    from pipeline.merge import fix_dates
+    r = {"detected_date": "2026-12-09", "disclosed_date": "2026-12-08"}
+    fix_dates(r); assert r["disclosed_date"] == "2026-12-09"
+    store = [new_incident(inc("NSW Health", "2026-11-04"), src("https://a.com"), ALIASES)]
+    late = inc("NSW Health", None, _published="2026-12-15")     # follow-up story, no incident date
+    assert find_match(late, store, 21, ALIASES) is store[0]      # 41 days later still matches
+    dated_new = inc("NSW Health", "2026-12-15")                  # a genuinely new, dated incident
+    assert find_match(dated_new, store, 21, ALIASES) is None
+
+
+def test_merge_by_alias():
+    from pipeline.merge import merge_aliased
+    al = {"afg": "australian finance", "afg crm": "australian finance"}
+    a = new_incident(inc("Australian Finance Group", "2026-12-11"), src("https://a.com/1"), al)
+    b = new_incident(inc("AFG", "2026-12-11"), src("https://a.com/2"), al)
+    c = new_incident(inc("AFG CRM", "2026-12-14", records_affected=500), src("https://a.com/3"), al)
+    d = new_incident(inc("Coles", "2026-12-14"), src("https://a.com/4"), al)
+    store = [a, b, c, d]
+    merge_aliased(store, al)
+    assert len(store) == 2 and d in store
+    survivor = next(i for i in store if i is not d)
+    assert len(survivor["sources"]) == 3 and survivor["records_affected"] == 500
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

@@ -16,6 +16,7 @@ INCIDENTS = [
     {"organisation": "Coles", "keys": ["coles"], "disclosed_date": "2026-11-16"},
     {"organisation": "Bunnings", "keys": ["bunnings"], "disclosed_date": "2026-12-10"},
     {"organisation": "Monash IVF", "keys": ["monash ivf"], "disclosed_date": "2026-12-04"},
+    {"organisation": "Icon Oncology Group", "keys": ["icon oncology"], "disclosed_date": "2026-12-04"},
 ]
 
 
@@ -42,6 +43,8 @@ CASES = [
     ("Bunnings discovers further data breach affecting customer information", "model"),
     ("Monash IVF says stolen patient data published online", "model"),
     ("Woolworths cyberattack leaves supermarket shelves bare", "attach"),            # impact story, no new facts
+    ("Surfing icon hit by phishing scam", "model"),                                   # lowercase 'icon' is not Icon Oncology
+    ("ICON cyber attack: patients told to watch for scams", "attach"),               # capitals = the company
     ("Russian crypto operators fight extradition over North Korean-sponsored cybercrime", "model"),
 ]
 

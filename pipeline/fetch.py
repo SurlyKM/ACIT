@@ -114,10 +114,12 @@ def fetch_rss(src, mode, start, au_keywords):
             hay = f"{title} {snippet}".lower()
             if not any(k in hay for k in au_keywords):
                 continue
+        dated = bool(e.get("published_parsed") or e.get("updated_parsed"))
         items.append({
             "url": e.get("link", ""), "title": title, "outlet": src["name"],
             "published": _entry_date(e), "snippet": snippet,
             "source": src["name"], "kind": "article", "fetchable": use_body,
+            "undated": not dated,  # no feed date: the run date must never become the incident date
         })
     return items
 
@@ -132,9 +134,11 @@ def fetch_html_links(src, mode, start):
         if len(text) < 15 or not pattern.search(text) or url in seen:
             continue
         seen.add(url)
+        # The page gives no date. The run date is used only for queue order; the
+        # incident date must come from the article text (undated ones look back 90 days).
         items.append({
             "url": url, "title": text, "outlet": src["name"], "published": today().isoformat(),
-            "snippet": "", "source": src["name"], "kind": "article", "fetchable": True,
+            "snippet": "", "source": src["name"], "kind": "article", "fetchable": True, "undated": True,
         })
     return items
 

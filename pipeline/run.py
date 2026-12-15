@@ -11,7 +11,9 @@ from datetime import timedelta
 from collections import Counter
 
 from . import extract, fetch
-from .merge import add_source, find_by_name, find_match, merge_into, new_incident, repair_undated
+from .check import check_data
+from .merge import (add_source, find_by_name, find_match, fix_dates, merge_aliased, merge_into, new_incident,
+                    repair_undated)
 from .prefilter import PreFilter
 from .util import (DATA_PATH, FILTER_LOG_PATH, STATE_PATH, canonical_url, domain_of, is_primary_domain,
                    load_config, now_iso, parse_day, read_json, title_key, today, write_json)
@@ -134,10 +136,19 @@ def main():
             log(f"  {it['published']}  {it['outlet'][:20]:20}  {it['title'][:90]}")
         return
 
-    def absorb(found, source, published):
-        nonlocal incidents
+    def absorb(found, source, published, undated=False):
         for inc in found:
-            inc["_published"] = published
+            # An undated page's run date is not evidence of when the incident happened.
+            inc["_published"] = None if undated else published
+            if undated and not inc["disclosed_date"]:
+                # No date anywhere: never create a card. Add it to a same-named incident or skip.
+                twin = find_by_name(inc["organisation"], incidents, aliases)
+                if twin:
+                    for s in source(inc):
+                        add_source(twin, dict(s, date=s.get("date") if not undated else twin.get("disclosed_date")))
+                else:
+                    log(f"  skipped undated report with no match: {inc['organisation']}")
+                continue
             day = parse_day(inc["disclosed_date"]) or parse_day(published)
             if day and day < start:
                 continue
@@ -209,14 +220,15 @@ def main():
             found = extract.extract_article(it, body)
         except Exception as exc:
             log(f"  extract failed for {it['url']}: {exc}")
-            continue  # not marked seen, so it is retried next run
+            state["backlog"].append({k: v for k, v in it.items() if k != "text"})  # retried next run
+            continue
         primary = it.get("primary") or is_primary_domain(it["url"], primary_domains)
 
         def article_source(inc, it=it, primary=primary):
             return [{"url": it["url"], "outlet": it["outlet"], "title": it["title"][:200],
                      "date": it["published"], "primary": primary or inc["official_statement"],
                      "note": inc.get("report_note") or ""}]
-        absorb(found, article_source, it["published"])
+        absorb(found, article_source, it["published"], undated=it.get("undated", False))
         state["urls"][canonical_url(it["url"])] = it["published"]
         if google_url:
             state["urls"][canonical_url(google_url)] = it["published"]
@@ -235,9 +247,15 @@ def main():
     repaired = repair_undated(incidents, aliases)
     if repaired:
         log(f"Repaired {len(repaired)} undated duplicate(s): {', '.join(repaired)}")
+    aliased = merge_aliased(incidents, aliases)
+    if aliased:
+        log(f"Merged {len(aliased)} card(s) by alias: {'; '.join(aliased)}")
+    for inc in incidents:
+        fix_dates(inc)
     incidents.sort(key=lambda i: i.get("disclosed_date") or "", reverse=True)
     for inc in incidents:
         inc.pop("_published", None)
+    check_data(incidents, settings["start_date"], log)
     data = {
         "meta": {
             "updated": now_iso(),

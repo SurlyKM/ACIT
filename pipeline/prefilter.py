@@ -51,6 +51,14 @@ class PreFilter:
             names |= self.variants.get(k, set())
         return {re.sub(r"\s+", " ", n).strip() for n in names if len(n.strip()) >= 3}
 
+    @staticmethod
+    def _mentions(name, head_norm, title_raw):
+        """Long names match anywhere (case-insensitive). Short ones (under 5 letters)
+        must appear in CAPITALS, as acronyms do: 'NAB' yes, 'surfing icon' no."""
+        if len(name) >= 5:
+            return re.search(rf"\b{re.escape(name)}\b", head_norm) is not None
+        return re.search(rf"\b{re.escape(name.upper())}\b", title_raw) is not None
+
     def decide(self, item, incidents):
         if not self.on or item.get("primary") or item.get("kind") != "article":
             return "model", "not filtered", None
@@ -61,7 +69,7 @@ class PreFilter:
         day = parse_day(item.get("published"))
         hits, named_anywhere = [], set()
         for inc in incidents:
-            if not any(re.search(rf"\b{re.escape(n)}\b", head) for n in self._names(inc)):
+            if not any(self._mentions(n, head, item["title"]) for n in self._names(inc)):
                 continue
             named_anywhere.add(inc["keys"][0])          # tracked org named, any date
             inc_day = parse_day(inc.get("disclosed_date")) or parse_day(inc.get("first_seen"))

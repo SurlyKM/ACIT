@@ -33,6 +33,13 @@ aliases:
   dan murphys: endeavour
   endeavour group: endeavour
   wesfarmers: bunnings
+  # Cards whose names map to the same value here are merged automatically (within 90 days).
+  afg: australian finance
+  afg crm: australian finance
+  australian finance afg: australian finance
+  icon cancer centre: icon oncology
+  icon: icon oncology
+  retail zoo: boost juice
 
 # Headline pre-filter (pipeline/prefilter.py). Runs before any model call.
 #   shadow: true  = only LOG what it would skip/attach (state/filter-log.json), change nothing
