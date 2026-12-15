@@ -67,6 +67,19 @@ def test_primary_summary_wins():
     assert rec["sources"][0]["primary"] is True
 
 
+def test_repair_undated_duplicates():
+    from pipeline.merge import repair_undated
+    real = new_incident(inc("NSW Health", "2026-11-04"), src("https://abc.net.au/a"), ALIASES)
+    dupe = new_incident(inc("NSW Health", "2026-12-15"), None, ALIASES)
+    dupe["sources"] = [{"url": "https://tracker/x", "outlet": "T", "title": "t", "date": None, "primary": False}]
+    other = new_incident(inc("Canva", "2026-12-15"), None, ALIASES)
+    other["sources"] = [{"url": "https://tracker/y", "outlet": "T", "title": "t", "date": None, "primary": False}]
+    store = [real, dupe, other]
+    assert repair_undated(store, ALIASES) == ["NSW Health"]
+    assert len(store) == 2 and real in store and other in store       # no twin for Canva: left alone
+    assert any(s["url"] == "https://tracker/x" and s["date"] == "2026-11-04" for s in real["sources"])
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

@@ -54,6 +54,38 @@ def _drop_other(rec):
             rec[field].remove(other)
 
 
+def find_by_name(name, incidents, aliases):
+    """Most recent incident with the same organisation key, any date. Used for
+    undated tracker entries, which describe incidents we may have seen weeks ago."""
+    key = org_key(name, aliases)
+    same = [i for i in incidents if any(_names_match(key, k) >= 0.88 for k in i["keys"])]
+    return max(same, key=lambda i: i.get("disclosed_date") or "", default=None)
+
+
+def repair_undated(incidents, aliases):
+    """Merge away cards whose sources are ALL undated when a dated twin with the
+    same name exists. These come from tracker entries that were once stamped with
+    the run date. Returns the organisations repaired."""
+    fixed = []
+    for rec in list(incidents):
+        if not rec["sources"] or any(s.get("date") for s in rec["sources"]):
+            continue
+        twins = [i for i in incidents if i is not rec and any(s.get("date") for s in i["sources"])
+                 and any(_names_match(a, b) >= 0.88 for a in rec["keys"] for b in i["keys"])]
+        if not twins:
+            continue
+        target = max(twins, key=lambda i: i.get("disclosed_date") or "")
+        for s in rec["sources"]:
+            add_source(target, dict(s, date=target.get("disclosed_date")))
+        for field in ("data_types", "third_parties", "threat_actors", "related_organisations"):
+            for v in rec.get(field, []):
+                if v not in target[field]:
+                    target[field].append(v)
+        incidents.remove(rec)
+        fixed.append(rec["organisation"])
+    return fixed
+
+
 def _min_date(a, b):
     vals = [v for v in (a, b) if v]
     return min(vals) if vals else None

@@ -11,7 +11,7 @@ from datetime import timedelta
 from collections import Counter
 
 from . import extract, fetch
-from .merge import find_match, merge_into, new_incident, add_source
+from .merge import add_source, find_by_name, find_match, merge_into, new_incident, repair_undated
 from .prefilter import PreFilter
 from .util import (DATA_PATH, FILTER_LOG_PATH, STATE_PATH, canonical_url, domain_of, is_primary_domain,
                    load_config, now_iso, parse_day, read_json, title_key, today, write_json)
@@ -166,6 +166,24 @@ def main():
             continue
         log(f"  {len(found)} incidents found")
 
+        # Undated entries: never stamp them with today's date. Attach the tracker
+        # link to the same-named incident (any date), or skip if there is none.
+        dated = []
+        for inc in found:
+            if inc["disclosed_date"]:
+                dated.append(inc)
+                continue
+            twin = find_by_name(inc["organisation"], incidents, aliases)
+            if twin:
+                for u in inc["source_urls"]:
+                    add_source(twin, {"url": u, "outlet": outlet_for(u), "title": f"{twin['organisation']}: original source",
+                                      "date": twin.get("disclosed_date"), "primary": is_primary_domain(u, primary_domains)})
+                add_source(twin, {"url": tr["url"], "outlet": tr["title"], "title": "Listed in breach tracker",
+                                  "date": twin.get("disclosed_date"), "primary": False})
+            else:
+                log(f"  skipped undated tracker entry with no match: {inc['organisation']}")
+        found = dated
+
         def tracker_sources(inc, tr=tr):
             srcs = [{"url": u, "outlet": outlet_for(u), "title": f"{inc['organisation']}: original source",
                      "date": inc["disclosed_date"], "primary": is_primary_domain(u, primary_domains)}
@@ -214,6 +232,9 @@ def main():
     for bucket in ("urls", "titles"):
         state[bucket] = {k: v for k, v in state[bucket].items() if (v or "") >= cutoff}
 
+    repaired = repair_undated(incidents, aliases)
+    if repaired:
+        log(f"Repaired {len(repaired)} undated duplicate(s): {', '.join(repaired)}")
     incidents.sort(key=lambda i: i.get("disclosed_date") or "", reverse=True)
     for inc in incidents:
         inc.pop("_published", None)
