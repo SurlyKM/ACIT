@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T03:22:47+00:00",
+  "updated": "2026-12-15T03:32:05+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,18 +8,18 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 111,
-  "source_count": 642,
+  "incident_count": 112,
+  "source_count": 662,
   "pipeline": {
-   "articles_processed": 964,
-   "duplicates_skipped": 3180,
-   "prefilter_skipped": 94,
+   "articles_processed": 1008,
+   "duplicates_skipped": 3517,
+   "prefilter_skipped": 96,
    "prefilter_attached": 37
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 294
+    "items": 297
    },
    "ASX announcements": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -51,7 +51,7 @@
    },
    "Bright Defense list": {
     "ok": true,
-    "items": 1
+    "items": 0
    }
   },
   "note": "Facts extracted automatically from public reporting. Check the linked sources."
@@ -985,6 +985,30 @@
      "note": "Company announced it is investigating a cyber security incident; no further details given."
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdFQzeXVWcEhtTDBOOU9lcFJteUQ0VnFvclFPWU05OERpN25xcHVUWGc4OHA2VWpQcDdPbDFoOXhUaU1SV1ZxdGo1NlBCTVdqclNWVVFQakZrSlZNcElvNzZ0SHU3am9hellUNVdoV082US1tUDB0c0JVOFNOampXc2dPTVE1QlBZOU5OZV9Rcl9wbWktT2xRbFRicTZaeDlFUm9wTzlZMkFGZUpUNzhSOUFxanQ4MVo0NzFoVg?oc=5",
+     "outlet": "marketscreener.com",
+     "title": "Australia's Origin Energy investigates cyber incident at unit 1Bill",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Origin Energy investigating a cyber incident at its unit 1Bill"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDI2QWV3VEVfUkRadHhRX0FNQTlsLXNZcjJrZ3pPUHhPbHVxU1MwWTJEZ1BReWFFVVBlcENxTy01TUlwZjkxRVU0UTRPczlEcWdpYVZoRzdmNjNFckVZeFBvQlZ4UGQ2T1p1ODI0ZmlWdGRLUnk5cDFmWXNQcnlPTVd0ZnU3cHJBZXkyVkZBcVBLNFFr?oc=5",
+     "outlet": "grafa.com",
+     "title": "Origin Energy 1Bill cyber incident under investigation",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Cyber incident under investigation; no details of data or impact stated."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXNpN3hKNnExczcyYjRNR0RCWllDekJMamlKNFdtcDNwTllkMVJxWloxVmVRVFF6S3Q3aERoLVZHRkVNY2FwMXZGY3Z4c0kyemF1N0xrbkM0czhvOXdOYlBlWTByTndlbFFtOEQ4YUp1bjNHaXVqMXIwb1JCZXRabXlTU0RqakpWeG1aLW0zaF9lb00?oc=5",
+     "outlet": "MLQ.ai",
+     "title": "Origin Energy's 1Bill unit takes systems offline after a cyber breach",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Only headline available; 1Bill systems taken offline after cyber breach."
+    },
+    {
      "url": "https://stockwirex.com/asx-stock-news/utilities/org-origin-energy-1bill-cyber-incident-december-2026/",
      "outlet": "stockwirex.com",
      "title": "1Bill: original source",
@@ -1020,6 +1044,47 @@
      "date": "2026-12-14",
      "primary": false,
      "note": "Investigation into a breach of customer systems underway; no further details given."
+    }
+   ]
+  },
+  {
+   "id": "managemyhealth-2026-12-13",
+   "organisation": "ManageMyHealth",
+   "keys": [
+    "managemyhealth"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-13",
+   "data_confirmed_taken": null,
+   "threat_actors": [
+    "KAZU"
+   ],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "A suspected operator of the KAZU group has been arrested in Morocco over a breach affecting ManageMyHealth.",
+   "summary_from_primary": false,
+   "milestones": [],
+   "first_seen": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWJfQm5pNWliN2x1MkVPN09HZGVpc3k1V0dFNmdlUklVSklRbmREZkE0VUl4MWRkMW4wbmxwVUJyT1J5WndOblVRX3VuSFlnWFJWSGNqMC1RS3dzX1RBaWVYZEpQR3VWMjBxSGVYS2d1WUk2WXItRF9BQnpJcW1rQkszWWtqeVk5MGN4SUZLalVqZXZBM2VNZm4zcTlXY21MeWpBU0xGaw?oc=5",
+     "outlet": "iTnews",
+     "title": "Morocco arrests suspected KAZU operator over ManageMyHealth breach",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Morocco arrest of suspected KAZU operator over the breach; Australian impact not stated"
     }
    ]
   },
@@ -3892,6 +3957,38 @@
      "primary": false
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGNlcGpyUFRiclRwWHNyQS1IdU1MS1pMMXRoSV8zd0NDRWJqc3RmMnZNRUdUUzVXOTZnYVZXZlFlQTBDaDFiRWp4ZEpTSGwwbVNhNnRTU1RJVTJjV3RhNVQzdTEtallRNGU3Z0RzV055V3FyLVdLMDJJamNGYlljTzQ1SHRuTEVBNU5GaVpEeEY2c3NiQVpoRUpya0NzTTc5cDRscmRDOHdWSFF5ZE9fU3VTX1dhRTBYOXlHQWlTTERzZnU1Wk5jWTJCYWdBSlE?oc=5",
+     "outlet": "The Guardian",
+     "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Stolen customer data reported as offered for sale online"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR0NfMHNNN1J2U3QycWZfcC1mU2d6WE8zZHNXa1dxLUQ5WWxZZDRTajI3eC1iWVNuVXNSWGphN0loNUhJYWktbWpyWUxFeVFhYUhEdlpHWHZCcWpJTkYwYWZCWGRDU0dVbnZtc1JNeml4UVloQTI1LXZrNjZndnR5b3hoczFkbURqbm9DZkRmRFU2Tkk?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Australia Post data advertised for sale on dark web for $US15,000",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Australia Post data reportedly advertised for sale on dark web for US$15,000."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd0tIVkxWUTBhelZPVXYxQWdETUdmeXBhNkt0alRJZE4tZWUxVmt2bVdqN1lNZGZjQUJfeXlTM016c3NrOEFCXzl0eG1mSGxicFJELWh4b0RzMUlTWjBPMUpnZlFOUUdNa2VLNnRySUlRUU1haE9WTENGdGF4TWRXV1lITS0yem9RX3hVa0ZMRmRNLXVSNXNMSTlPVDhkYS1GZWtOWGVDQmQycG54cnlQaDRZUS1tZkNNbkl4MkJ3WFpFWWcwUEpTMFZLZzZCcG5PQl9mQUFXMXdtQQ?oc=5",
+     "outlet": "The Nightly",
+     "title": "Mysterious AusPost charges appear following cyber attack",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Unexplained charges reported following a cyber attack; details unconfirmed."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRll6Sm0tOXVLbDJpZzJVY3BEV0VmdlR4RC1fb0pZYmU2RUJsVDNraFdlUXVmdlZrUVdsN2FrSTlyQkhkRHpENTl3RDZlS2MxZFB0anR3VHBha0QwNGNYZm83cFJEVER1RDROT0pid2RpekM3ZVJraDljZ3Y5X3lXczlKendYUEU?oc=5",
+     "outlet": "Traders Union",
+     "title": "Stolen Australia Post data listed for 15,000 U.S. dollars",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Stolen data reportedly listed for sale at US$15,000."
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVHdKbVd0VEM0ck5nUTRZMDFDZGdwSHBZa3BLZ1NiYTJobHMzNlliVDJHZjYtR0VRZWFrVXpJaHhoWWlOSlBiS1hpeGtQaXZWMVhpSkw5R0psUUVSZ240SERMeFV2aWVXVXdjWUVxTmFFb0JJcEJGZGRRY3QyY1cyY1N4bmRiT2JOakV6NG9qblpHcmZzdFhBQXFDanA5Mlh5TGQ2ajhoeVhQMnJ3eDUxWFBVV2drQzZadG5LbGp2Z0Nkdw?oc=5",
      "outlet": "Australian Cyber Security Magazine",
      "title": "Australia Post acknowledges reports of stolen records advertised on dark web",
@@ -3989,6 +4086,10 @@
     {
      "date": "2026-12-08",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Data reported for sale on dark web"
     }
    ]
   },
@@ -5129,6 +5230,86 @@
      "primary": false
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGNlcGpyUFRiclRwWHNyQS1IdU1MS1pMMXRoSV8zd0NDRWJqc3RmMnZNRUdUUzVXOTZnYVZXZlFlQTBDaDFiRWp4ZEpTSGwwbVNhNnRTU1RJVTJjV3RhNVQzdTEtallRNGU3Z0RzV055V3FyLVdLMDJJamNGYlljTzQ1SHRuTEVBNU5GaVpEeEY2c3NiQVpoRUpya0NzTTc5cDRscmRDOHdWSFF5ZE9fU3VTX1dhRTBYOXlHQWlTTERzZnU1Wk5jWTJCYWdBSlE?oc=5",
+     "outlet": "The Guardian",
+     "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Reports a $180m financial hit from a cyber-attack"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlY1UURXVTlDb0l1RlRLQW9FOWdrY0NmM3NzeF9UcG1lU1M0NER6MUlUYjhEeE54a21Mek16ZnhxbjM1Q1B6MU0wMUpQQXlWWWhfaG9CTUxpbWQ4X2RwTDRTUEt6YldUMlc5eXlJSHJ5M2ZGMktwa2dwNVZmZUE2YkdFZ1N2cVY2UFBvU3V1U3pWUUxG?oc=5",
+     "outlet": "iTnews",
+     "title": "Woolworths takes initial $180m hit from cyber attacks",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Initial $180m financial hit from cyber attacks reported."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkJjQ1BTVEJKVVprVVB6MFlTcnhUc2FjeTFUem9rV2t1MjVuU1ZKMHVZR2JWRVBPYzFENmphLWZtVW5MTl9tYTFYN3U3ejRwajNaQ1FXSjhVRXkycTBwM3hrVnhnRHRGNkl6UzRGOEpmN3lwMWlzdVVEY2p2QWFUUGhTcjZISTZpZnc?oc=5",
+     "outlet": "Yahoo Finance Australia",
+     "title": "Woolies loses $180m in five days after hack",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Headline says Woolworths lost $180m in five days after a hack."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRmE0TU5qMEJfSGJqa2owWFp2a25PT2Nmdkttaks4YVBVTDhYcVJoRzJXRndGdWJhMjJQcFIyVi1tRzBxZDZlY0R6cDhwVmJKOEhOTjQ0a0hrRFlNUnVtQjdsd1lvOUVHWmdrVDFhTU1TODJ4R0FYSUVKZUtIbG1IbndwM1VFTzlFd0syMmZVX1pSZWc4MEM4OHhKVzlTNkVBQUNTMmdMRzBYWHBzZExQM0laNGZ4LTEwYlhCRm05M0w?oc=5",
+     "outlet": "The Post NZ",
+     "title": "Woolworths warns of A$180 million sales hit across Australia, NZ after cyber attack",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Cyber attack expected to cut sales by A$180m across Australia and NZ"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDlaNFdXN09wc0RMS3I0STd4dzQ3VkVWZE83OXE4Y3hnRHYzeHNsUTRFaUYwdHg4QjZpOEktTXVxSXRmd3BmOGVjMHpkS0JxeGN5bmtYLWRIaE1VOXlYQ21nLWRkNXRXa2J0M0JfckxRYWpTY2J0YWFGdGNNbDgyRnFhTEFPZWxNLVBLZHltWEYzdV9DUFdUVjJLWWFHdjBqOC1LcGlMSHZlN29YWXN1REduZzNWQWFTaUE?oc=5",
+     "outlet": "Nine.com.au",
+     "title": "Woolworths suffers $180 million hit from cyberattack",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Reports a $180 million financial hit from a cyberattack on Woolworths."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWkZqLUNGc0c3d0NyV01hWFJWUVlWS09mLUlUSm5UUFVrNDdoM0kwZjVTYkJrLW9wN01FOWtITFdDS05YZ1I5cHBlMlFnYmN2QnFwc3cyR2VOT1NYMHRCamhBcEtvdDgxSk1keEo2N2pHMmNIY3V6d3lkZG9taVRMTi1FUkdYMXB3VTBiR1J1aHJueDlfRk1RV3ItQUhWdUJKYTVOS0RIWEZzRnhXOThnd1pvZS1qWkx4eTc0MFJHSlhmalg1TzJhWUVkdXlHTEdsUzBlZ2V6N0tDQ19fY1FRZXZjZzhBMU3SAewBQVVfeXFMTy1BWXpBYjNlTnp0R05IQ3pFSFZjUUNuQmxWUWptX3Iwc29LMy1aVFp6RWs5YzEzSmtsMVU2QTFYU29EV29yVm45bm9oejJudmJhcHZINUtlekdOanc4U2lUbDAyaDRzZHVlSEFyOElSMkFZbXZhcXV5ZkNsQTA3OHRSQThyN2c4YjdLY3U1X0NwdS1aYkRsLXhIRVpWZkZQN1pmOFNEREE0RFRsYUFCTVNkOWZPX1pKUkQ3Y2h3Y3ZlVWxsODVfbkxXbzgzLXk0TGNMZ3NvaHZyNFFXWE54Nnk5bTlKOFFEVzdPVGI?oc=5",
+     "outlet": "The West Australian",
+     "title": "Woolworths cyber attack: Hack costs grocery giant $180m so far as online shopping and app remain offline",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Cyber attack has cost $180m so far; online shopping and app remain offline."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0w4dGRQd3ZpUWdoaWRVTG5mY0RJWXpKd1FHVGRUam5vWm40WXQtZmxIQ2R3QTBaeGprTl9GMTBpVTZiM2dkMzdUUTdPZ3dBMWpvYWJwUXVRSjNmLXdYZUhUUDZSQ19ONzNneWZ1M01DUnUtUE05RlltWkZ5d2FIanNvb2VlSVNmZnlBUXNhR0xtVzJKOU91X3UzNA?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Headline-only report; hack linked to WA strawberry stock and a 1,000km grocery run."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9yaVVqcFMwbjhGMThBTVBSY0hBY3o0TTdCU1UybTlwNTh1UWVVZEYyRXVLS0JyQWNPdWlHN2ZTQ19XUk9DcVd0bUtYSm9ncm9FWjd4cGprTXRhaVNXeUN6MFNQcWNhTHJlQ3A0eTBHYUM5OVpQLVNmZ3czWnk1ejhCUVZiOGtYX2dOQmhmc015VXlWUGstZlhOUTFaam5hVHB1aFpR?oc=5",
+     "outlet": "Ticker News",
+     "title": "States activate special supermarket delivery rules after Woolworths cyber attack",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "States reportedly activated special supermarket delivery rules after the attack."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOei1XM1hhSHBXS1hacm5wWWQxY01aSTl4c2t3dkNyN2E1MkdsX1ZhZURHUFBQS1NaMzhhSE53SVR4WFFDTjM4N2NyWFFfV0lVbTNLZWFYRmR5RXo3RlNUUktuaFF2VVpGNkh6QVg1MkJuaU5TZGdNcDA1NGxCX19FQjhQMVdhTDNIYzVEOExXZzFlVVJnRU9zV0xESXVKcWpfZ1I1SW5WbFZLclJteHZYRzVXOGt5RTNnR3R1MldXWm93MkNMVlpROFY4djZBeHF3NzJDM0pKX3FiR0hLN0hmLUhrdzB4UzJKTjQzT3VJSlpjbms1NGtNMkt6ekJnU2swT0ZoM0RRczRMOE56blJfUWdfaW9WbTJHaVBqd3d3?oc=5",
+     "outlet": "Herald Sun",
+     "title": "Woolies’ plan to fix food shortages after cyber attack",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Headline only; reports a cyber attack causing food shortages and a recovery plan."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0NHRVR5OHJTQUF4THRtT1EwTXZwNXdfOVdxbE10NWtFU2NMakRQN01lV0dmUWdyZ2xtdVlwRVhJSzl6LVFWblk3amNBMUx2WE5tUkNBcDNidTRDT0lWc1hUVmRsb1hNdWNXNlYtUHYzb21sbFBRVFY0MWs1Nmg4WmFSUW81Zk43bXNqWTdULVVJRGNHVUstd3NZelVyM0ROUWoxSGVSb2VQc1VGR2F4dlZ2T0t2WkxFZndGSWRn?oc=5",
+     "outlet": "Daily Mail",
+     "title": "Emergency measures activated after Woolworths cyber-attack",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Reports emergency measures activated following the cyber-attack."
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQk8tTl9LRzRBRTdzbVAwcXlwdGhycEdwWW9ESWI4TXNNalFmZXdPLV9uOXk2bm1CUDdwbXZxanJfczBGQnVjQXpXbXFRVnhtN3ZlaUhTZm5Za2x5NkI5ZG9jVXFjU1lyODREanl1cG1rc2JHMkMzeTM1VXllcDZTT0JiSm9UTUtGQnJOd1VjazJCUUh2d1VaWUJHQQ?oc=5",
      "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
      "title": "Woolworths shares tumble as financial fallout of cyber attack mounts",
@@ -5395,6 +5576,14 @@
     {
      "date": "2026-12-13",
      "label": "Further update announced to ASX"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Reported in media"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Reported"
     }
    ]
   },
@@ -6001,6 +6190,22 @@
      "primary": false
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUXFHYzdEcG4wbms5Y3hmYi1PZUJITFFuSXRRaXVPdW5jbFRzaFF1QWJrZmdEWFRLVERsSXVqaXlNVE81ZUsxdzU2NDVWLUpyZi1VbVVMWU52RFlCcFowaVkwblF2WjB0Qi12aElCa0YtRWVlNnMxOFRPYkFRSDRhYTVmY3JrQll4NzkxWGJJSGRVS1ZDX0dUQ2VoSTdzZ0VYcDZIZUdJTG56QTNfZ192dmktUXBpM3l6aGFxLXo0bGNQVE5ac1ZyOFVzVDVIMDNsVWpN?oc=5",
+     "outlet": "SMH.com.au",
+     "title": "‘Abhorrent act of cruelty’: Monash IVF confirms sensitive patient data leaked",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Company confirmed sensitive patient data was leaked."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOTI5V3B0Uk5tRGN1ZEx6eXRGeXRBN2ZtYWFKMHFWYmZCNTNvbXBhUUpfR2wyTTNPN1k4NW5hSG8yb0IzRi16VFRHeWtQbURVN05KcVNyd3ozU2RoNlFfc21rYzFPUDdzdEhRQXF4ejRjTXFjajNkejhEWEM3OWk2YUtINVhXQk5Nc0w2VmJ5Yw?oc=5",
+     "outlet": "grafa.com",
+     "title": "Monash IVF posts stolen data following cyberattack",
+     "date": "2026-12-13",
+     "primary": false,
+     "note": "Stolen data reportedly posted publicly after cyberattack; no details available"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1ZGUFZtUWU4WW5CVTZ0aklUdkN2ek9FTThJdFdMdGdzZVVTRmtPRFVHWXJGSTV5aE1pbnBYOXZya1VsZ1V2ZFkweHRic0R2Tnl0aDdaY01HVDZmYVMySmZzTk1qSWhZNC1Sa3EzNElLMFFBWlZ6NENRZ0gzZGRZdDl6c3p3aklWOTlNR3dxR1oteHIxV0tmZ2tKQng4QmdDRGJlN0hKcXR1d205ckJ0OVQxaHNWLW9sNFZaVEhn?oc=5",
      "outlet": "AFR",
      "title": "Monash IVF says stolen patient data published online",
@@ -6052,6 +6257,10 @@
     {
      "date": "2026-12-11",
      "label": "Court injunction obtained"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Data leak confirmed"
     },
     {
      "date": "2026-12-14",

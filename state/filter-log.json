@@ -439,5 +439,19 @@
   "rule": "no incident word",
   "title": "Russian Crypto-Mixer Operators Fight U.S. Extradition in Australia",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ld2g1ZlhzOV8zNVFKUnJjRnIwSmV6SHZTUnZqVjhCZ0Q2al9jRkpIcHRxUkU2cmRJX21SYWJ2cmVmem9iS1BVaXVBSE1fblZkMENmQWluVGRFVGs?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "skip",
+  "rule": "skip pattern 'should you'",
+  "title": "Cyberattacks Are Rising. Should You Keep Cash at Home?",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDRVVEh1amJQMEVqemVZSXEzYmJpMDJFWWE0R19JdzlVeXVFTlRSeWROODluZTA1NmVrSG1Qdzc0T09QbnpGTkJmZ1JabjRnQUxjem1odlBIQXNydjQwOERXaGU3RG81RjBHS3J4U3NTaTlQVDlrN3lZWjVLSTUybE1kQXF6UG1tY3RN?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Operators Fight Extradition in Australian Crypto Case",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXpyTGJISFZLVVZYTTlRNV9BSnA4MW5Kd3ZMLU9lbjlGRmo5dVhRTVFldzV6cjJJalB3bXNBdHpSc3JoNnVlRFMtT1N1SXlsU1dlYjhoNWVoZTl0dzlLcmtoNS1XUmZ5SWl4TDBQTTlkUjBhdXRkSkNUXzRMYmstb3l3?oc=5"
  }
 ]
