@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T03:55:56+00:00",
+  "updated": "2026-12-15T04:05:01+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,22 +8,22 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 114,
-  "source_count": 684,
+  "incident_count": 96,
+  "source_count": 656,
   "pipeline": {
-   "articles_processed": 1069,
-   "duplicates_skipped": 4665,
+   "articles_processed": 1072,
+   "duplicates_skipped": 5045,
    "prefilter_skipped": 135,
-   "prefilter_attached": 47
+   "prefilter_attached": 48
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 1170
+    "items": 298
    },
    "ASX announcements": {
     "ok": true,
-    "items": 18
+    "items": 6
    },
    "The Record": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -51,510 +51,12 @@
    },
    "Bright Defense list": {
     "ok": true,
-    "items": 1
+    "items": 0
    }
   },
   "note": "Facts extracted automatically from public reporting. Check the linked sources."
  },
  "incidents": [
-  {
-   "id": "bell-financial-group-2026-12-15",
-   "organisation": "Bell Financial Group",
-   "keys": [
-    "bell financial"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Finance",
-   "government_level": null,
-   "state": "NSW",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Bell Financial Group reported unauthorised access to a limited number of IT systems. Some client data was likely accessed.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.itnews.com.au/news/australias-bell-financial-says-some-client-data-likely-accessed-630479",
-     "outlet": "iTnews",
-     "title": "Bell Financial Group: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3pjZE5JZFBoZlZnUUEzV0tyajNULVE2LU5IUUt4UXBld051dG5SWU9GVTVTNTZFd05VT1JoLUE1eFhiM1h4WXpzeTQybm16dmtPbDdhbnBCZ2loTGtEUURIVTNyLUN6OG5QVnhNSkgzMEdWMmhMbkpjUXFNSUlraHVZa2JySFNIempReVhSajUwd3ZoRkNnZkZ2VHZSMklvcHJLTlVsTlQ?oc=5",
-     "outlet": "AFR",
-     "title": "Bell Financial clients have their tax file numbers hacked",
-     "date": "2026-12-01",
-     "primary": false,
-     "note": "Clients' tax file numbers reportedly hacked; no further details in report"
-    }
-   ]
-  },
-  {
-   "id": "cabcharge-2026-12-15",
-   "organisation": "Cabcharge",
-   "keys": [
-    "cabcharge"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [
-    "Unnamed supplier"
-   ],
-   "sector": "Travel and hospitality",
-   "government_level": null,
-   "state": "NSW",
-   "attack_types": [
-    "Third party"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "Cabcharge reported a data breach through a content management system run by a third-party web supplier.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.cabcharge.com.au/cabcharge-data-breach",
-     "outlet": "cabcharge.com.au",
-     "title": "Cabcharge: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "bookeasy-2026-12-15",
-   "organisation": "Bookeasy",
-   "keys": [
-    "bookeasy"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Travel and hospitality",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [
-    "name",
-    "contact",
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Bookeasy, which runs national park bookings in Victoria, the ACT and other states, detected unauthorised activity. Customer names, contact details and booking information may have been accessed.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.parks.vic.gov.au/news/2026/11/11/00/56/suspicious-whatsapp-messages-linked-to-booking-system-issue",
-     "outlet": "VIC (gov)",
-     "title": "Bookeasy: original source",
-     "date": null,
-     "primary": true
-    },
-    {
-     "url": "https://www.bookeasy.com/bookeasy-status-update/",
-     "outlet": "bookeasy.com",
-     "title": "Bookeasy: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://www.abc.net.au/news/2026-11-14/campers-personal-data-compromised-via-bookeasy-platform-hack/107386186",
-     "outlet": "ABC News",
-     "title": "Bookeasy: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "calvary-christian-college-2026-12-15",
-   "organisation": "Calvary Christian College",
-   "keys": [
-    "calvary christian college"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Education",
-   "government_level": null,
-   "state": "QLD",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Townsville college Calvary Christian College said an unauthorised party accessed part of its IT environment. Access was limited to a single system used for permission forms.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.cyberdaily.au/security/14423-exclusive-townsville-s-calvary-christian-college-investigating-cyber-incident",
-     "outlet": "Cyber Daily",
-     "title": "Calvary Christian College: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "epichealth-medical-clinics-2026-12-15",
-   "organisation": "Epichealth Medical Clinics",
-   "keys": [
-    "epichealth medical clinics"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Health",
-   "government_level": null,
-   "state": "VIC",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Victorian GP clinic group Epichealth Medical Clinics said an unauthorised third party accessed part of its IT systems. Some personal information may have been accessed.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.cyberdaily.au/security/14406-exclusive-epichealth-medical-clinics-confirms-ransomware-related-data-breach",
-     "outlet": "Cyber Daily",
-     "title": "Epichealth Medical Clinics: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "nsw-health-2026-12-15",
-   "organisation": "NSW Health",
-   "keys": [
-    "nsw health"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Government",
-   "government_level": "State",
-   "state": "NSW",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "A breach hit the server for NSW Health's Oral Health Fee For Service Scheme website. Mainly dentists' details were involved, with no patient data reported. Police are investigating.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.medicalrepublic.com.au/police-investigating-nsw-health-cyber-breach/130686",
-     "outlet": "medicalrepublic.com.au",
-     "title": "NSW Health: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174",
-     "outlet": "ABC News",
-     "title": "NSW Health: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "bathurst-rsl-club-2026-12-15",
-   "organisation": "Bathurst RSL Club",
-   "keys": [
-    "bathurst rsl club"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Travel and hospitality",
-   "government_level": null,
-   "state": "NSW",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Bathurst RSL Club said a cyber incident was contained. It is contacting individuals whose personal information was involved. Gaming and membership systems were not affected.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.cyberdaily.au/security/14349-exclusive-bathurst-rsl-says-cyber-incident-contained-after-qilin-ransomware-attack",
-     "outlet": "Cyber Daily",
-     "title": "Bathurst RSL Club: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "campbelltown-anglican-schools-council-st-peters-anglican-2026-12-15",
-   "organisation": "Campbelltown Anglican Schools Council (St Peter's Anglican)",
-   "keys": [
-    "campbelltown anglican schools council st peters anglican"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Education",
-   "government_level": null,
-   "state": "NSW",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "An unauthorised third party accessed part of the Campbelltown Anglican Schools Council's systems. The systems were secured, forensic experts were engaged and the affected information is still being verified.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.cyberdaily.au/security/14340-exclusive-campbelltown-anglican-schools-council-investigating-cyber-incident-following-ransomware-claims",
-     "outlet": "Cyber Daily",
-     "title": "Campbelltown Anglican Schools Council (St Peter's Anglican): original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "canva-2026-12-15",
-   "organisation": "Canva",
-   "keys": [
-    "canva"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [
-    "Unnamed supplier"
-   ],
-   "sector": "Technology",
-   "government_level": null,
-   "state": "NSW",
-   "attack_types": [
-    "Third party"
-   ],
-   "data_types": [
-    "contact",
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": true,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Unauthorised access to a third-party feedback tool exposed some enterprise customer records, including business contact details, held through a Salesforce connection. Canva said its own platform was not compromised.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident",
-     "outlet": "Cyber Daily",
-     "title": "Canva: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "ofx-2026-12-15",
-   "organisation": "OFX",
-   "keys": [
-    "ofx"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Finance",
-   "government_level": null,
-   "state": "NSW",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": true,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": true,
-   "summary": "An unauthorised party accessed data on some OFX clients and non-clients, including job applicants. OFX later said client databases, accounts and funds were not compromised and no identity documents were held in the affected files.",
-   "summary_from_primary": false,
-   "milestones": [
-    {
-     "date": "2026-12-11",
-     "label": "Update: client platforms not accessed, n"
-    }
-   ],
-   "first_seen": "2026-12-15",
-   "sources": [
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
   {
    "id": "inghams-2026-12-15",
    "organisation": "Ingham's",
@@ -596,97 +98,6 @@
      "date": "2026-12-15",
      "primary": false,
      "note": "Company warns a cyber-attack is disrupting its supply chain, with costs up to $20m."
-    }
-   ]
-  },
-  {
-   "id": "coles-2026-12-14",
-   "organisation": "Coles",
-   "keys": [
-    "coles"
-   ],
-   "parent_organisation": "Coles Group",
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Retail",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Unauthorised access"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-14",
-   "data_confirmed_taken": false,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": true,
-   "summary": "Coles detected a cyber incident and launched an investigation. It has seen no evidence that customer, staff or supplier data was accessed.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "url": "https://ia.acs.org.au/article/2026/coles-launches-investigation-into-cyber-incident.html",
-     "outlet": "ia.acs.org.au",
-     "title": "Coles: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://www.abc.net.au/news/2026-11-16/coles-investigates-cybersecurity-breach-but-little-detail/107390824",
-     "outlet": "ABC News",
-     "title": "Coles: original source",
-     "date": null,
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "afg-crm-2026-12-14",
-   "organisation": "AFG CRM",
-   "keys": [
-    "afg crm"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Finance",
-   "government_level": null,
-   "state": "Unknown",
-   "attack_types": [
-    "Other"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-14",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "AFG CRM, a financial services customer relationship system, was taken offline after a major cyber incident and was expected to stay down for the week.",
-   "summary_from_primary": false,
-   "milestones": [],
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1lRRVNkMDNteVdIWUEwczNIZ0hLaVFiV25RVlBkTGMwTThSSjh3X1JzS1pQTFplOXRXLVBRMElxWWVRSFJGOFE1RzJsLXdDOXVRQ0w5MnhlSVY4b3cxanJubnUwb2JxU3IxRkRMaVQ4elZaZEU5WE9SSlBLWXhrQ0ZIYjNqREZiS1I4X0FFYWRCUmpHQWlsMDJsZFZ2UHBLZ0VJc2NPMUxNZFA2Wnc?oc=5",
-     "outlet": "The Adviser",
-     "title": "AFG CRM to remain offline this week after major cyber incident",
-     "date": "2026-12-14",
-     "primary": false,
-     "note": "CRM system offline for the week after a major cyber incident; details not available."
     }
    ]
   },
@@ -881,67 +292,6 @@
      "date": "2026-12-14",
      "primary": false,
      "note": "Injury law firm reportedly hit by alleged cyber attack; unconfirmed"
-    }
-   ]
-  },
-  {
-   "id": "who-gives-a-crap-2026-12-13",
-   "organisation": "Who Gives A Crap",
-   "keys": [
-    "who gives a crap"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [
-    "Unnamed software provider"
-   ],
-   "sector": "Retail",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Third party"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-13",
-   "data_confirmed_taken": true,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Third-party software system was breached, exposing customer data. The company disabled the integration. Reporting says customer data was exposed in the software breach.",
-   "summary_from_primary": false,
-   "first_seen": "2026-12-13",
-   "sources": [
-    {
-     "url": "https://www.smartcompany.com.au/information-technology/who-gives-a-crap-data-breach-raises-questions-over-third-party-security-risks/",
-     "outlet": "smartcompany.com.au",
-     "title": "Who Gives A Crap: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://www.abc.net.au/news/2026-11-08/who-gives-a-crap-hack/107359858",
-     "outlet": "ABC News",
-     "title": "Who Gives A Crap: original source",
-     "date": null,
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": null,
-     "primary": false
-    }
-   ],
-   "milestones": [
-    {
-     "date": "2026-11-08",
-     "label": "ABC News confirmed customer data exposed"
     }
    ]
   },
@@ -1548,79 +898,13 @@
    ]
   },
   {
-   "id": "afg-2026-12-11",
-   "organisation": "AFG",
-   "keys": [
-    "afg"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Finance",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-11",
-   "data_confirmed_taken": true,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": true,
-   "summary": "ASX-listed AFG disclosed a cyber security incident affecting its BrokerEngine platform in an ASX announcement.",
-   "summary_from_primary": true,
-   "first_seen": "2026-12-11",
-   "sources": [
-    {
-     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03174067-6A1360306",
-     "outlet": "ASX announcement",
-     "title": "Afg (AFG): Cyber Security Incident - BrokerEngine Platform",
-     "date": "2026-12-13",
-     "primary": true,
-     "note": "Cyber incident involving BrokerEngine platform disclosed via ASX announcement; no further details."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2cyQ004WHJTdG1lNG1va0FFXzFteDJtcUNyaFFOZXFaQXdaMDRWUU9UdGNwT0dSUnNqemc4Tl9lQVpFUkxyeEtLVTBKVXI4Vi1fbXpiT2NVaEpSdTdzdlJWUU5fdFp5NXgxQkt3bG5YZ1V5eHhudEtQeGJpZi1BeTdMMXYtQkRqUjRMZkRmNGNWQ1k?oc=5",
-     "outlet": "Broker Daily",
-     "title": "AFG confirms broker data accessed in cyber breach",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXJvY3l4dko3QXA1Y2JFQU1PaGpCRGlHR1FJNlZvajljN1JmLWFlVjNHUjFHRDU3TUNvWWJNNG1TdVg4MlctYlNBVXJpc083RFV3MzM3ejFmaTBxRExEQzBVQUw3OUZLVUVTUldLcDVsSjgtWDA2NmtSWGwxQ0NFQ2JucHZKU3hFMmZ6MXVBZENvN21KNmwybEtOUWtodENqZWROMQ?oc=5",
-     "outlet": "The Adviser",
-     "title": "AFG takes two websites offline after broker data breach",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb2RPZmp4VFZReU9zNHc4TmswYmFvakJVWHRGby1KYkwxbXVTQ3V2bjhlWlJ6Y3pEall1LW9STGlJX3pneVJ3bmgydnBoa0EtQmUzcmg1TEFwR1hua2w0Sy1aMHN0S2dDcGhqckQxYXlFSGo4YmlMV2xmVzNEMUlHOEZOMDVBWUdtcUpDVDQ5RkViYktTMFh5X0pQTVRodmdKakJHODA2UEpPQzhySUNtRklHZVdCRnQ2WU5jcEgyNjM3b0pXRkJzRWNObHF3enRFbkhQOFJ3?oc=5",
-     "outlet": "Australian Broker",
-     "title": "AFG cyber breach hits mortgage broker data as industry warned to lift defences",
-     "date": "2026-12-14",
-     "primary": false,
-     "note": "Cyber breach reported to have hit mortgage broker data; no further details"
-    }
-   ],
-   "milestones": [
-    {
-     "date": "2026-12-13",
-     "label": "Disclosed"
-    }
-   ]
-  },
-  {
    "id": "australian-finance-group-2026-12-11",
    "organisation": "Australian Finance Group",
    "keys": [
     "australian finance",
-    "australian finance afg"
+    "australian finance afg",
+    "afg",
+    "afg crm"
    ],
    "parent_organisation": null,
    "related_organisations": [],
@@ -1629,7 +913,8 @@
    "government_level": null,
    "state": "National",
    "attack_types": [
-    "Data breach"
+    "Data breach",
+    "Other"
    ],
    "data_types": [
     "other"
@@ -1650,6 +935,10 @@
      "label": "Disclosed"
     },
     {
+     "date": "2026-12-13",
+     "label": "Disclosed"
+    },
+    {
      "date": "2026-12-14",
      "label": "BrokerEngine taken offline (ASX notice)"
     },
@@ -1664,6 +953,14 @@
    ],
    "first_seen": "2026-12-14",
    "sources": [
+    {
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03174067-6A1360306",
+     "outlet": "ASX announcement",
+     "title": "Afg (AFG): Cyber Security Incident - BrokerEngine Platform",
+     "date": "2026-12-13",
+     "primary": true,
+     "note": "Cyber incident involving BrokerEngine platform disclosed via ASX announcement; no further details."
+    },
     {
      "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach",
      "outlet": "theadviser.com.au",
@@ -1693,6 +990,20 @@
      "primary": false
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2cyQ004WHJTdG1lNG1va0FFXzFteDJtcUNyaFFOZXFaQXdaMDRWUU9UdGNwT0dSUnNqemc4Tl9lQVpFUkxyeEtLVTBKVXI4Vi1fbXpiT2NVaEpSdTdzdlJWUU5fdFp5NXgxQkt3bG5YZ1V5eHhudEtQeGJpZi1BeTdMMXYtQkRqUjRMZkRmNGNWQ1k?oc=5",
+     "outlet": "Broker Daily",
+     "title": "AFG confirms broker data accessed in cyber breach",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXJvY3l4dko3QXA1Y2JFQU1PaGpCRGlHR1FJNlZvajljN1JmLWFlVjNHUjFHRDU3TUNvWWJNNG1TdVg4MlctYlNBVXJpc083RFV3MzM3ejFmaTBxRExEQzBVQUw3OUZLVUVTUldLcDVsSjgtWDA2NmtSWGwxQ0NFQ2JucHZKU3hFMmZ6MXVBZENvN21KNmwybEtOUWtodENqZWROMQ?oc=5",
+     "outlet": "The Adviser",
+     "title": "AFG takes two websites offline after broker data breach",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTlHaTVYMHlmS1YzSzl3Q1ZWWnE5OGFoSW5XOEN5R3lRZFVFaDJvRVh5YW4zN0RLNUp2dDNPMTA5b3kzTUtySkxSUUpsQXRTM01FbGtrU1Q1UDVXQllNSWJMbkNhZldHNU8tbDVmUWZvZzJiRk1SRFhrR3hqdzVMazFxal9iM1AtN2ozX0k2XzMzTFhXOVFoLVdRMUZXdw?oc=5",
      "outlet": "grafa.com",
      "title": "Australian Finance Group contains BrokerEngine cyber incident",
@@ -1705,6 +1016,22 @@
      "title": "Australian Finance Group Discloses Cyber Security Incident Affecting BrokerEngine Platform",
      "date": "2026-12-13",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb2RPZmp4VFZReU9zNHc4TmswYmFvakJVWHRGby1KYkwxbXVTQ3V2bjhlWlJ6Y3pEall1LW9STGlJX3pneVJ3bmgydnBoa0EtQmUzcmg1TEFwR1hua2w0Sy1aMHN0S2dDcGhqckQxYXlFSGo4YmlMV2xmVzNEMUlHOEZOMDVBWUdtcUpDVDQ5RkViYktTMFh5X0pQTVRodmdKakJHODA2UEpPQzhySUNtRklHZVdCRnQ2WU5jcEgyNjM3b0pXRkJzRWNObHF3enRFbkhQOFJ3?oc=5",
+     "outlet": "Australian Broker",
+     "title": "AFG cyber breach hits mortgage broker data as industry warned to lift defences",
+     "date": "2026-12-14",
+     "primary": false,
+     "note": "Cyber breach reported to have hit mortgage broker data; no further details"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1lRRVNkMDNteVdIWUEwczNIZ0hLaVFiV25RVlBkTGMwTThSSjh3X1JzS1pQTFplOXRXLVBRMElxWWVRSFJGOFE1RzJsLXdDOXVRQ0w5MnhlSVY4b3cxanJubnUwb2JxU3IxRkRMaVQ4elZaZEU5WE9SSlBLWXhrQ0ZIYjNqREZiS1I4X0FFYWRCUmpHQWlsMDJsZFZ2UHBLZ0VJc2NPMUxNZFA2Wnc?oc=5",
+     "outlet": "The Adviser",
+     "title": "AFG CRM to remain offline this week after major cyber incident",
+     "date": "2026-12-14",
+     "primary": false,
+     "note": "CRM system offline for the week after a major cyber incident; details not available."
     }
    ]
   },
@@ -2160,6 +1487,13 @@
      "title": "Listed in breach tracker",
      "date": "2026-12-10",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGt5bm5UcG8zN1dBSHdMeTB2VG9CeDNRa2pTeDFQQ0hYR0cxWnhQRjVvbWtPSTJ3MEc4YmY0NHlBVlFJUnYxRkdDeHFkUThhUkxRTUtEcUFFamJ0OXI5bHhIM2tVNEZjNDNRLU14TzRkYzd1Y1ZsVjVaYmEzeUw5N0E0NGhhOHYz?oc=5",
+     "outlet": "The Aussie Corporate",
+     "title": "Black Dog Institute data breach reaches other major charities through",
+     "date": "2026-12-15",
+     "primary": false
     }
    ],
    "milestones": [
@@ -2560,70 +1894,6 @@
    ]
   },
   {
-   "id": "boost-juice-2026-12-10",
-   "organisation": "Boost Juice",
-   "keys": [
-    "boost juice"
-   ],
-   "parent_organisation": "Retail Zoo",
-   "related_organisations": [],
-   "third_parties": [
-    "Unnamed supplier"
-   ],
-   "sector": "Retail",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Third party"
-   ],
-   "data_types": [
-    "name",
-    "dob",
-    "contact",
-    "address"
-   ],
-   "records_affected": 15000,
-   "detected_date": null,
-   "disclosed_date": "2026-12-10",
-   "data_confirmed_taken": true,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "A third-party provider of the Vibe Rewards loyalty program was hit, exposing details of about 15,000 members. No financial data or passwords were accessed, per Retail Zoo.",
-   "summary_from_primary": false,
-   "first_seen": "2026-12-13",
-   "sources": [
-    {
-     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
-     "outlet": "ABC News",
-     "title": "Boost Juice: original source",
-     "date": "2026-12-10",
-     "primary": false
-    },
-    {
-     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
-     "outlet": "ABC News",
-     "title": "Boost Juice: original source",
-     "date": "2026-12-10",
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": "2026-12-10",
-     "primary": false
-    }
-   ],
-   "milestones": [
-    {
-     "date": "2026-12-10",
-     "label": "Disclosed"
-    }
-   ]
-  },
-  {
    "id": "bunnings-2026-12-10",
    "organisation": "Bunnings",
    "keys": [
@@ -3015,19 +2285,27 @@
    "id": "retail-zoo-2026-12-10",
    "organisation": "Retail Zoo",
    "keys": [
-    "retail zoo"
+    "retail zoo",
+    "boost juice"
    ],
    "parent_organisation": null,
    "related_organisations": [],
-   "third_parties": [],
+   "third_parties": [
+    "Unnamed supplier"
+   ],
    "sector": "Retail",
    "government_level": null,
    "state": "National",
    "attack_types": [
     "Third party"
    ],
-   "data_types": [],
-   "records_affected": null,
+   "data_types": [
+    "name",
+    "dob",
+    "contact",
+    "address"
+   ],
+   "records_affected": 15000,
    "detected_date": null,
    "disclosed_date": "2026-12-10",
    "data_confirmed_taken": null,
@@ -3045,6 +2323,33 @@
      "title": "Retail Zoo (Boost Juice loyalty program third-party provider) — Confirmed",
      "date": "2026-12-10",
      "primary": true
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+     "outlet": "ABC News",
+     "title": "Boost Juice: original source",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+     "outlet": "ABC News",
+     "title": "Boost Juice: original source",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-10",
+     "primary": false
+    }
+   ],
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "label": "Disclosed"
     }
    ]
   },
@@ -3088,7 +2393,7 @@
      "url": "https://assured.au/insights/australian-breach-tracker/",
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
-     "date": null,
+     "date": "2026-12-09",
      "primary": false
     },
     {
@@ -3444,7 +2749,7 @@
    "data_types": [],
    "records_affected": null,
    "detected_date": "2026-12-09",
-   "disclosed_date": "2026-12-08",
+   "disclosed_date": "2026-12-09",
    "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
@@ -6167,7 +5472,7 @@
    ],
    "records_affected": 18000,
    "detected_date": "2026-12-01",
-   "disclosed_date": "2026-11-30",
+   "disclosed_date": "2026-12-01",
    "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [
@@ -6440,7 +5745,7 @@
      "url": "https://assured.au/insights/australian-breach-tracker/",
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
-     "date": null,
+     "date": "2026-11-27",
      "primary": false
     },
     {
@@ -7180,7 +6485,8 @@
     "Unauthorised access"
    ],
    "data_types": [
-    "id_documents"
+    "id_documents",
+    "other"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -7270,6 +6576,14 @@
      "title": "Australia's Bell Financial says some client data likely accessed in cyber incident",
      "date": "2026-11-20",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3pjZE5JZFBoZlZnUUEzV0tyajNULVE2LU5IUUt4UXBld051dG5SWU9GVTVTNTZFd05VT1JoLUE1eFhiM1h4WXpzeTQybm16dmtPbDdhbnBCZ2loTGtEUURIVTNyLUN6OG5QVnhNSkgzMEdWMmhMbkpjUXFNSUlraHVZa2JySFNIempReVhSajUwd3ZoRkNnZkZ2VHZSMklvcHJLTlVsTlQ?oc=5",
+     "outlet": "AFR",
+     "title": "Bell Financial clients have their tax file numbers hacked",
+     "date": "2026-12-01",
+     "primary": false,
+     "note": "Clients' tax file numbers reportedly hacked; no further details in report"
     }
    ],
    "milestones": [
@@ -7292,7 +6606,8 @@
    "parent_organisation": "Bell Financial Group",
    "related_organisations": [],
    "third_parties": [
-    "Third-party web supplier"
+    "Third-party web supplier",
+    "Unnamed supplier"
    ],
    "sector": "Logistics",
    "government_level": null,
@@ -7716,7 +7031,8 @@
    "data_types": [
     "name",
     "contact",
-    "address"
+    "address",
+    "other"
    ],
    "records_affected": null,
    "detected_date": "2026-11-01",
@@ -7843,52 +7159,6 @@
    ]
   },
   {
-   "id": "medicare-2026-11-10",
-   "organisation": "Medicare",
-   "keys": [
-    "medicare"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [
-    "OpenAI"
-   ],
-   "sector": "Government",
-   "government_level": "Federal",
-   "state": "National",
-   "attack_types": [
-    "Third party"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-11-10",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "A reported breach linked to OpenAI affected Medicare.",
-   "summary_from_primary": false,
-   "first_seen": "2026-11-10",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTNzSWNoQWRURW1zYUZYUWE5TFhEUUo2SGowWUVWUGl2N0dkT096eUkxdUNwSnpRUjJZYkUyYjVzTXNMZ3VOMTFBWFNYNC1sUXVIUTJWWTdaUmxzSzBMblZkV0RMdjRwdlhhMnZrb29OeTFIVkg1YzZpeFVVQ090UGNIX3pKS0NyYnRrbQ?oc=5",
-     "outlet": "Greek City Times",
-     "title": "Australia Establishes AI Regulator After OpenAI Medicare Breach",
-     "date": "2026-11-10",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOalpudTNnSVRKekRzbU9qcUJhdTZxVFBEakQyX1lKeF9CZHlfVXNZT0VOeXNjeEU4ZXZrd3l6cGthaE9vMGM5dzcyN0h1ZGVvR0llbDlKSVVvX0lGM0xVMFd5ZHprQjVYQXNWcURpcmVxYy1ZMFJmOWtnSkJGZkhmcjFwSXhZanM1cWlkYUlZZ09MLWRNZXQxYg?oc=5",
-     "outlet": "The Mandarin",
-     "title": "Medicare breach review prompts AI collaboration demand",
-     "date": "2026-11-20",
-     "primary": false
-    }
-   ]
-  },
-  {
    "id": "who-gives-a-crap-2026-11-10",
    "organisation": "Who Gives a Crap",
    "keys": [
@@ -7897,7 +7167,8 @@
    "parent_organisation": null,
    "related_organisations": [],
    "third_parties": [
-    "Unnamed supplier"
+    "Unnamed supplier",
+    "Unnamed software provider"
    ],
    "sector": "Retail",
    "government_level": null,
@@ -8151,7 +7422,8 @@
    ],
    "data_types": [
     "name",
-    "contact"
+    "contact",
+    "other"
    ],
    "records_affected": 100000,
    "detected_date": "2026-10-29",
@@ -8712,7 +7984,8 @@
    "parent_organisation": null,
    "related_organisations": [],
    "third_parties": [
-    "Salesforce"
+    "Salesforce",
+    "Unnamed supplier"
    ],
    "sector": "Technology",
    "government_level": null,
@@ -8721,7 +7994,8 @@
     "Third party"
    ],
    "data_types": [
-    "contact"
+    "contact",
+    "other"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -9024,94 +8298,12 @@
    ]
   },
   {
-   "id": "icon-2026-10-13",
-   "organisation": "Icon",
-   "keys": [
-    "icon"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Health",
-   "government_level": null,
-   "state": "Unknown",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-10-13",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "Icon fell victim to a data breach. The organisation is a health business operating in Australia.",
-   "summary_from_primary": false,
-   "first_seen": "2026-10-13",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZU2YtMGFtMWE2VGxNYlpFYmt1VEk0Zm55Zl9xaVdGQ1l2Ym45c3BQYWMzWExVQ1Z4S0d3Y2pUcTNBbkxITllOSnFoUjZQaEJBLThPNEgtb3R4NWxVYnpvZWlpS0ltMGVk?oc=5",
-     "outlet": "Australian Journal of Pharmacy",
-     "title": "Icon falls victim to data breach",
-     "date": "2026-10-13",
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "icon-cancer-centre-2026-10-12",
-   "organisation": "Icon Cancer Centre",
-   "keys": [
-    "icon cancer centre"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [],
-   "sector": "Health",
-   "government_level": null,
-   "state": "Unknown",
-   "attack_types": [
-    "Data breach"
-   ],
-   "data_types": [
-    "health",
-    "other"
-   ],
-   "records_affected": 31000,
-   "detected_date": null,
-   "disclosed_date": "2026-10-12",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "A breach allegedly exposed about 31,000 patient documents from Icon Cancer Centre.",
-   "summary_from_primary": false,
-   "first_seen": "2026-12-13",
-   "sources": [
-    {
-     "url": "https://www.brightdefense.com/resources/data-breach-australia/",
-     "outlet": "Bright Defense list",
-     "title": "Listed in breach tracker",
-     "date": "2026-10-12",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOS19BaFJRMEdMZVdxUmxRMWRrUGlKbDNaelI0ZHZ4V0NVQlBzVEpFYVpSeTFrMkZCdGJnUjhlRV9sbDFWRGd3UzJ6TG40eVRKWm5OajBzOElHOVF5Z1AtaElKM0RBWm9WbG9uY2NjVlVWbFhwWHd0RlZBOXlyRTRzeTg5YXhWTTl4cGJldXJFSVJGeTZWZjB3QXpONlZ4SENBbnJYZ3kwTmFoU29hS2xJdmN0WEtBRVFPc1pvdmZSa2JURnFqVnJGbFdYSmdKS24wUDJoVHZVRHllVHdMWXE5Q3lZMlB0V3NXTWdrRkVZaW9fZmNYQ2Y3c3pkNUZzZG1EVXBJODlUMndpV2MyU2F4MDFoRDlycjFjN2ZrNXhvcVVfVmxNVTlUcXd3YUNZX2hFcXd6dTJ4eGpsMnNubE1fYTRYWHB6Z09aaEItNWZ6b08?oc=5",
-     "outlet": "Cyber Daily",
-     "title": "Exclusive: Australian patient data compromised in Icon Cancer Centre hack",
-     "date": "2026-10-12",
-     "primary": false
-    }
-   ]
-  },
-  {
    "id": "icon-oncology-group-2026-10-12",
    "organisation": "Icon Oncology Group",
    "keys": [
-    "icon oncology"
+    "icon oncology",
+    "icon cancer centre",
+    "icon"
    ],
    "parent_organisation": null,
    "related_organisations": [
@@ -9124,15 +8316,17 @@
    "government_level": null,
    "state": "QLD",
    "attack_types": [
-    "Third party"
+    "Third party",
+    "Data breach"
    ],
    "data_types": [
     "name",
     "address",
     "health",
-    "id_documents"
+    "id_documents",
+    "other"
    ],
-   "records_affected": null,
+   "records_affected": 31000,
    "detected_date": null,
    "disclosed_date": "2026-10-12",
    "data_confirmed_taken": true,
@@ -9172,6 +8366,20 @@
      "outlet": "Bright Defense list",
      "title": "Listed in breach tracker",
      "date": "2026-10-12",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOS19BaFJRMEdMZVdxUmxRMWRrUGlKbDNaelI0ZHZ4V0NVQlBzVEpFYVpSeTFrMkZCdGJnUjhlRV9sbDFWRGd3UzJ6TG40eVRKWm5OajBzOElHOVF5Z1AtaElKM0RBWm9WbG9uY2NjVlVWbFhwWHd0RlZBOXlyRTRzeTg5YXhWTTl4cGJldXJFSVJGeTZWZjB3QXpONlZ4SENBbnJYZ3kwTmFoU29hS2xJdmN0WEtBRVFPc1pvdmZSa2JURnFqVnJGbFdYSmdKS24wUDJoVHZVRHllVHdMWXE5Q3lZMlB0V3NXTWdrRkVZaW9fZmNYQ2Y3c3pkNUZzZG1EVXBJODlUMndpV2MyU2F4MDFoRDlycjFjN2ZrNXhvcVVfVmxNVTlUcXd3YUNZX2hFcXd6dTJ4eGpsMnNubE1fYTRYWHB6Z09aaEItNWZ6b08?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Exclusive: Australian patient data compromised in Icon Cancer Centre hack",
+     "date": "2026-10-12",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZU2YtMGFtMWE2VGxNYlpFYmt1VEk0Zm55Zl9xaVdGQ1l2Ym45c3BQYWMzWExVQ1Z4S0d3Y2pUcTNBbkxITllOSnFoUjZQaEJBLThPNEgtb3R4NWxVYnpvZWlpS0ltMGVk?oc=5",
+     "outlet": "Australian Journal of Pharmacy",
+     "title": "Icon falls victim to data breach",
+     "date": "2026-10-13",
      "primary": false
     }
    ],
@@ -9302,13 +8510,16 @@
    ],
    "parent_organisation": null,
    "related_organisations": [],
-   "third_parties": [],
+   "third_parties": [
+    "OpenAI"
+   ],
    "sector": "Government",
    "government_level": "Federal",
    "state": "National",
    "attack_types": [
     "Data breach",
-    "Unauthorised access"
+    "Unauthorised access",
+    "Third party"
    ],
    "data_types": [],
    "records_affected": null,
@@ -9350,8 +8561,23 @@
      "title": "OpenAI addresses medicare data breach in Australia, promises faster incident reporting",
      "date": "2026-10-06",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTNzSWNoQWRURW1zYUZYUWE5TFhEUUo2SGowWUVWUGl2N0dkT096eUkxdUNwSnpRUjJZYkUyYjVzTXNMZ3VOMTFBWFNYNC1sUXVIUTJWWTdaUmxzSzBMblZkV0RMdjRwdlhhMnZrb29OeTFIVkg1YzZpeFVVQ090UGNIX3pKS0NyYnRrbQ?oc=5",
+     "outlet": "Greek City Times",
+     "title": "Australia Establishes AI Regulator After OpenAI Medicare Breach",
+     "date": "2026-11-10",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOalpudTNnSVRKekRzbU9qcUJhdTZxVFBEakQyX1lKeF9CZHlfVXNZT0VOeXNjeEU4ZXZrd3l6cGthaE9vMGM5dzcyN0h1ZGVvR0llbDlKSVVvX0lGM0xVMFd5ZHprQjVYQXNWcURpcmVxYy1ZMFJmOWtnSkJGZkhmcjFwSXhZanM1cWlkYUlZZ09MLWRNZXQxYg?oc=5",
+     "outlet": "The Mandarin",
+     "title": "Medicare breach review prompts AI collaboration demand",
+     "date": "2026-11-20",
+     "primary": false
     }
-   ]
+   ],
+   "milestones": []
   },
   {
    "id": "ofx-2026-10-15",
@@ -9374,7 +8600,8 @@
     "address",
     "dob",
     "employment",
-    "credentials"
+    "credentials",
+    "other"
    ],
    "records_affected": null,
    "detected_date": null,
