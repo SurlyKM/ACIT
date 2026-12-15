@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T04:29:15+00:00",
+  "updated": "2026-12-15T14:56:42+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,18 +8,18 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 84,
-  "source_count": 643,
+  "incident_count": 88,
+  "source_count": 681,
   "pipeline": {
-   "articles_processed": 1076,
-   "duplicates_skipped": 5424,
-   "prefilter_skipped": 135,
-   "prefilter_attached": 48
+   "articles_processed": 1122,
+   "duplicates_skipped": 5777,
+   "prefilter_skipped": 142,
+   "prefilter_attached": 55
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 297
+    "items": 326
    },
    "ASX announcements": {
     "ok": true,
@@ -31,7 +31,7 @@
    },
    "BleepingComputer": {
     "ok": true,
-    "items": 0
+    "items": 1
    },
    "Help Net Security": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 0
+    "items": 1
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -57,6 +57,254 @@
   "note": "Facts extracted automatically from public reporting. Check the linked sources."
  },
  "incidents": [
+  {
+   "id": "tafe-nsw-2026-12-15",
+   "organisation": "TAFE NSW",
+   "keys": [
+    "tafe nsw"
+   ],
+   "parent_organisation": "NSW Government",
+   "related_organisations": [
+    "NSW Police Force",
+    "Legal Aid NSW"
+   ],
+   "third_parties": [],
+   "sector": "Education",
+   "government_level": "State",
+   "state": "NSW",
+   "attack_types": [
+    "Unauthorised access",
+    "Data breach"
+   ],
+   "data_types": [
+    "contact",
+    "credentials"
+   ],
+   "records_affected": 1600,
+   "detected_date": null,
+   "disclosed_date": "2026-12-15",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "TAFE NSW confirmed unauthorised access to limited student and staff information, about 1,600 email addresses and user IDs. The NSW Government found no evidence data was taken.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-15",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Regulator notified"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+     "outlet": "ABC News",
+     "title": "TAFE NSW: original source",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://www.nationaltribune.com.au/tafe-nsw-cyber-security-update",
+     "outlet": "nationaltribune.com.au",
+     "title": "TAFE NSW: original source",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3JtOEdtZk56Zk1Qak51ZlN0MHdoOW40bTl2QTdiT1lZTE44T0NoQWVWbTNUUVZ5d2RwSUNuRmFoZ3NoNjFwOUIxVlN4TFJhcUtiS3oySnBkbkdhQUc2NVVwMUNiMmtEd2xDUm9kczAtSGhEUWd3bTVZOWFSeGlrbWtyVVp1dkRvYzdPeVNLZU9tekN6NlRvVE43NnRtNktjbzE3cmsxTkowLUNVTFFDZ2Uwb0lUaXk4?oc=5",
+     "outlet": "Insurance Business",
+     "title": "Australia hack wave widens as TAFE NSW confirms breach",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "TAFE NSW confirmed a breach; scope and data affected not stated."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmtGMzFZVlE3dmpreGxvX1o1bEJSUXBFVEhOdXNrcXZ1VXFPLVM1ZFpyNlJsc3piT3pCWFVLb0lienZxTlZrSkVORnZIZHVWckx2LWktMEJWZjhvZ2FQb1BpdDlOOG4yVXNUNWE3Tl9hR3NCMF9KWGkxR1FxOUtMMTloM0NyUWVMcGwwU1hPMU5wd0Q5UHlfeE5MLWl1Y1pF?oc=5",
+     "outlet": "Around Prague",
+     "title": "What the TAFE NSW Cyber Incident Means for Students and Staff",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Cyber incident reported as affecting students and staff; no details given"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDRjenVYS1ZKVEdsQ3hHZ0FpUk90Zy1ld3BqUlctazFISHp2VzZxLWVGY3JkeUlSbUM4LXNGR2cwcFEwcndCZklNNUVpMGVyU1hLM2JlYmM2T25Bd0RrM2RxT1hhYUQxazhURlRCRzgtSnQxbjFwYWlneWxVaW5HcVd1ZlgzY1FZUzdpdHNKZUlBdG9Vdzd3c3ZrSWE3UXFRbzF0ZW5SV0pOdURWSHIxczBCTXh4QTFFYV9neHFDdFlxQkXSAcgBQVVfeXFMTUdiRzhvaXpsWS1SZWlNT1JmUVJ3d0FLTC1VT3gtNUM0SkpvMzdZbkxMSDBkZ0FhMTFEc1FSTnZVZWJwSkNKOTJKbFlNRDU0amRPdVpRMmJUWmxGZmVGWndpcEc4UkhsemhnZ3FHSnpFcGdGdEE5OGNhQkUzQzlPQjVyOGg1TnZqWUhJZm42MVZrc1MyR0hDMFBxR2g5dUhfUElkdjdzRVZ6OEN5cDdYdEFlcDVqTFNfR21teGNNUlRlTmU2UkJ6czk?oc=5",
+     "outlet": "7NEWS",
+     "title": "NSW Police, Legal Aid NSW, TAFE NSW caught up in cyberattack crisis",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Headline only; attacked system, supplier and data exposure not specified."
+    }
+   ]
+  },
+  {
+   "id": "nsw-police-force-2026-12-15",
+   "organisation": "NSW Police Force",
+   "keys": [
+    "nsw police force"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Legal Aid NSW",
+    "TAFE NSW"
+   ],
+   "third_parties": [],
+   "sector": "Government",
+   "government_level": "State",
+   "state": "NSW",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-15",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "NSW Police Force confirmed a data breach affecting its website. Other specifics were not provided in the available report.",
+   "summary_from_primary": true,
+   "milestones": [],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaFFuRWJlRnBTVUhyQUdyUV9IZGFjbzEyZEZpb3Z5VUY3b3BKcUhHUzFjN2k1ZHJmdnhpV21lNmN4SEpoMERSUTJyTHp3OFNHUlp3QUVyUFBTbE1xV0hyc256c29LTUVYRkxwX3JGZ3lYWWt0dDdENVJUaTVvb1ZtVVk3RS16WXJmMlp0cTdRdHBtcy1WSUFHaWR6VmNYRk9IMXVpeW5oN0FSYjQ5T3NsWFcxSTVSSnBZN193aUhrLTJJM3hpYjdlZk1Eb0dZd2EtaTcxRVBsVnhWeWRiZ2hDc2x2c0RkZm9sOEdpZW5jYm9IWWF6VWdj0gH8AUFVX3lxTE1XSkJtNE8xQVZpWFVhT01aVzFaV2hUV2EwWmx5VzN6MVItVFZfTDV2X3ktb3F6XzcwZV9QN21kRTRKOHhKRW1SbDg4YldmejRweGhfT0Q4Y3J5SnNhYjRzYkFZMmV3OEZDbjVKYmlCN0NxMk04UVlYb3hILTNvdHpjXzA2TFh0UnVjUlNGT2ctSEJLRkFWRU5CYWZFU2VOX0d5YXdrbGdPUndrZGR3M3p3MjB6dnhXOFF1T3FZbjRMYmJacEp4LXZNS0lvWC1aVm9kRUtBLWpHZ0RITlJfX2xHUjViaktjYm1GTWZjSnNQWEdPSzQtazZYY0JGSg?oc=5",
+     "outlet": "News24",
+     "title": "‘Major incident’: NSW Police and Legal Aid confirm data breaches on websites",
+     "date": "2026-12-15",
+     "primary": true,
+     "note": "Data breach on police website confirmed; reported alongside Legal Aid NSW."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3N1Zy1zNTlQaUdQX2tOLTloME55X0ZoOV9BLUFBaklMYVNtdE9QWDZrZVVvY1hrWXlqaGFjanB4TjNUR1FxNm9kcVNhZ3ppSWcyMUtJVk9WaUVSaF9qaGtLc2J4YzVzTGdLaUhrWFd5ZFRwMk44ZEtfR0loMWxDTnVucGRqYVFtU1Q3SWVMWFhrS3RNM0c4OXB6NVZNMklla1hkMFVXTzdOcmJBNU9SZg?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Legal Aid NSW, NSW Police website latest victims of cyber attacks",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "NSW Police website named as a recent cyber attack victim; no further details."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFotN09zRHdIUkZIVlA3ZkY5Ty1xdGl5bzBEYTczSHBTS3NIWVY0WmF2dGRTbDZLWlFRUTZjZHgtUjQtSVhrc2hJTUliaXBjQkgzSHZsU2VZTHJpWU1HNmo1Y3NFOEpPaDU2dkFyWC0xT0RuYVJEa3lKNUktYk1OakRFOFVVM1MwZEh0WXBIQmY2VnFzdFVrNkhWeDhuRTNrMmdxRm4xSzhuV0VjQl9JMVY5NkxueFNJRHRqMUoyaGNHN21uOWpBa3lkeHRFdWxGR256UU1ham5scElqNXV2X215aXo1bUJHREM4Z1VWdl9naHJ4WjF0eNIB_gFBVV95cUxNQzlxckttSmVsdEJiSTVnamw4NTlKUVlRSFE0aGxVMnFWWlk4d1dMVFg3VnJEVFc3VFJWQjBTMEtIWm1EemJMZU1RX2RjNWljU3FaT0hxV3ZhdHFtZ2U5T211TjlpRnljLVBxbWRXdFZ5SGFPaV9LS0NTbVdHTFE5cWxkc3RLTFgzRVEwSnV3M3V2RVdDSkpBVmJXYkxKdWRXbk44TmVRQlFCTW1sT3ZOUmk5Q05wenBpdGsyQmYybUhOajAxcTRCemJRZmJ3WmtNRVhkTF9vWnBlaXFIenBVMnlEbzkxZWhJSGhoaC1IdnBDaV9sNFJCVFc1QW1CUQ?oc=5",
+     "outlet": "News.com.au",
+     "title": "‘Major’: NSW Legal Aid, Police hacked",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Reported as hacked alongside NSW Legal Aid; no details stated."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkwwa1c5d01rWDdDOTdaeUZrS1R1QXRreS1NU2lyU2hRMjdPX19mSklIc0VNYmtuTV9OblVFbjJQYmQwMjItOEpINnRTN2hZNlM3WWpreHVEZDR4OHhhMGhMR0hDQm5neUx1MzBTaThGXzIwZ05IQ0dzSkk5SEFxRDNwZGVTc08yamxzRFYzVXNvSVpHU1hxU3RuWUhxUDlHdkFuUU81ckhvajRmMjh0Nm5pbS1VR1FGel93SHZyVmJPZ9IBxwFBVV95cUxQbHlsb21OWUhSQVNhcDNUMUpWQzdaODVtOEdQa1JnRUdfOUp2U2tfM2gyVU5KQ0JIOWowcnVzTHFoNkFKaVFxbnFXUTdGSHZCUU85NEtRRVdVeDEzS3Yza0gyNzFpRFFTc1pDb0FCLXRBSFlXV0JndWZ0OVlLMFA5RU53aUNXdWVYWWJqdFBpcl9uNDBUem5HY0Y5M3U1OG5yTC1hbC1ael9pell1Sm9wNXFzU3Jnbjk1YXFwb2NnQWRMTDRsVUM0?oc=5",
+     "outlet": "News24",
+     "title": "NSW Police confirms data breach on force’s website",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Confirms a data breach affecting the force's website."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDRjenVYS1ZKVEdsQ3hHZ0FpUk90Zy1ld3BqUlctazFISHp2VzZxLWVGY3JkeUlSbUM4LXNGR2cwcFEwcndCZklNNUVpMGVyU1hLM2JlYmM2T25Bd0RrM2RxT1hhYUQxazhURlRCRzgtSnQxbjFwYWlneWxVaW5HcVd1ZlgzY1FZUzdpdHNKZUlBdG9Vdzd3c3ZrSWE3UXFRbzF0ZW5SV0pOdURWSHIxczBCTXh4QTFFYV9neHFDdFlxQkXSAcgBQVVfeXFMTUdiRzhvaXpsWS1SZWlNT1JmUVJ3d0FLTC1VT3gtNUM0SkpvMzdZbkxMSDBkZ0FhMTFEc1FSTnZVZWJwSkNKOTJKbFlNRDU0amRPdVpRMmJUWmxGZmVGWndpcEc4UkhsemhnZ3FHSnpFcGdGdEE5OGNhQkUzQzlPQjVyOGg1TnZqWUhJZm42MVZrc1MyR0hDMFBxR2g5dUhfUElkdjdzRVZ6OEN5cDdYdEFlcDVqTFNfR21teGNNUlRlTmU2UkJ6czk?oc=5",
+     "outlet": "7NEWS",
+     "title": "NSW Police, Legal Aid NSW, TAFE NSW caught up in cyberattack crisis",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Headline only; attacked system, supplier and data exposure not specified."
+    }
+   ]
+  },
+  {
+   "id": "legal-aid-nsw-2026-12-15",
+   "organisation": "Legal Aid NSW",
+   "keys": [
+    "legal aid nsw",
+    "nsw legal aid"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "NSW Police Force",
+    "TAFE NSW",
+    "TAFE"
+   ],
+   "third_parties": [],
+   "sector": "Government",
+   "government_level": "State",
+   "state": "NSW",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-15",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Legal Aid NSW confirmed a data breach affecting its website. Other specifics were not provided in the available report.",
+   "summary_from_primary": true,
+   "milestones": [],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaFFuRWJlRnBTVUhyQUdyUV9IZGFjbzEyZEZpb3Z5VUY3b3BKcUhHUzFjN2k1ZHJmdnhpV21lNmN4SEpoMERSUTJyTHp3OFNHUlp3QUVyUFBTbE1xV0hyc256c29LTUVYRkxwX3JGZ3lYWWt0dDdENVJUaTVvb1ZtVVk3RS16WXJmMlp0cTdRdHBtcy1WSUFHaWR6VmNYRk9IMXVpeW5oN0FSYjQ5T3NsWFcxSTVSSnBZN193aUhrLTJJM3hpYjdlZk1Eb0dZd2EtaTcxRVBsVnhWeWRiZ2hDc2x2c0RkZm9sOEdpZW5jYm9IWWF6VWdj0gH8AUFVX3lxTE1XSkJtNE8xQVZpWFVhT01aVzFaV2hUV2EwWmx5VzN6MVItVFZfTDV2X3ktb3F6XzcwZV9QN21kRTRKOHhKRW1SbDg4YldmejRweGhfT0Q4Y3J5SnNhYjRzYkFZMmV3OEZDbjVKYmlCN0NxMk04UVlYb3hILTNvdHpjXzA2TFh0UnVjUlNGT2ctSEJLRkFWRU5CYWZFU2VOX0d5YXdrbGdPUndrZGR3M3p3MjB6dnhXOFF1T3FZbjRMYmJacEp4LXZNS0lvWC1aVm9kRUtBLWpHZ0RITlJfX2xHUjViaktjYm1GTWZjSnNQWEdPSzQtazZYY0JGSg?oc=5",
+     "outlet": "News24",
+     "title": "‘Major incident’: NSW Police and Legal Aid confirm data breaches on websites",
+     "date": "2026-12-15",
+     "primary": true,
+     "note": "Data breach on website confirmed; reported alongside NSW Police Force."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3N1Zy1zNTlQaUdQX2tOLTloME55X0ZoOV9BLUFBaklMYVNtdE9QWDZrZVVvY1hrWXlqaGFjanB4TjNUR1FxNm9kcVNhZ3ppSWcyMUtJVk9WaUVSaF9qaGtLc2J4YzVzTGdLaUhrWFd5ZFRwMk44ZEtfR0loMWxDTnVucGRqYVFtU1Q3SWVMWFhrS3RNM0c4OXB6NVZNMklla1hkMFVXTzdOcmJBNU9SZg?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Legal Aid NSW, NSW Police website latest victims of cyber attacks",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Named as a recent cyber attack victim; no further details reported."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFotN09zRHdIUkZIVlA3ZkY5Ty1xdGl5bzBEYTczSHBTS3NIWVY0WmF2dGRTbDZLWlFRUTZjZHgtUjQtSVhrc2hJTUliaXBjQkgzSHZsU2VZTHJpWU1HNmo1Y3NFOEpPaDU2dkFyWC0xT0RuYVJEa3lKNUktYk1OakRFOFVVM1MwZEh0WXBIQmY2VnFzdFVrNkhWeDhuRTNrMmdxRm4xSzhuV0VjQl9JMVY5NkxueFNJRHRqMUoyaGNHN21uOWpBa3lkeHRFdWxGR256UU1ham5scElqNXV2X215aXo1bUJHREM4Z1VWdl9naHJ4WjF0eNIB_gFBVV95cUxNQzlxckttSmVsdEJiSTVnamw4NTlKUVlRSFE0aGxVMnFWWlk4d1dMVFg3VnJEVFc3VFJWQjBTMEtIWm1EemJMZU1RX2RjNWljU3FaT0hxV3ZhdHFtZ2U5T211TjlpRnljLVBxbWRXdFZ5SGFPaV9LS0NTbVdHTFE5cWxkc3RLTFgzRVEwSnV3M3V2RVdDSkpBVmJXYkxKdWRXbk44TmVRQlFCTW1sT3ZOUmk5Q05wenBpdGsyQmYybUhOajAxcTRCemJRZmJ3WmtNRVhkTF9vWnBlaXFIenBVMnlEbzkxZWhJSGhoaC1IdnBDaV9sNFJCVFc1QW1CUQ?oc=5",
+     "outlet": "News.com.au",
+     "title": "‘Major’: NSW Legal Aid, Police hacked",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Reported as hacked alongside NSW Police; no details stated."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWDRjenVYS1ZKVEdsQ3hHZ0FpUk90Zy1ld3BqUlctazFISHp2VzZxLWVGY3JkeUlSbUM4LXNGR2cwcFEwcndCZklNNUVpMGVyU1hLM2JlYmM2T25Bd0RrM2RxT1hhYUQxazhURlRCRzgtSnQxbjFwYWlneWxVaW5HcVd1ZlgzY1FZUzdpdHNKZUlBdG9Vdzd3c3ZrSWE3UXFRbzF0ZW5SV0pOdURWSHIxczBCTXh4QTFFYV9neHFDdFlxQkXSAcgBQVVfeXFMTUdiRzhvaXpsWS1SZWlNT1JmUVJ3d0FLTC1VT3gtNUM0SkpvMzdZbkxMSDBkZ0FhMTFEc1FSTnZVZWJwSkNKOTJKbFlNRDU0amRPdVpRMmJUWmxGZmVGWndpcEc4UkhsemhnZ3FHSnpFcGdGdEE5OGNhQkUzQzlPQjVyOGg1TnZqWUhJZm42MVZrc1MyR0hDMFBxR2g5dUhfUElkdjdzRVZ6OEN5cDdYdEFlcDVqTFNfR21teGNNUlRlTmU2UkJ6czk?oc=5",
+     "outlet": "7NEWS",
+     "title": "NSW Police, Legal Aid NSW, TAFE NSW caught up in cyberattack crisis",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Headline only; attacked system, supplier and data exposure not specified."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeDVscTVYcGltbjB6MG02QzJzcHBJdVpibVVsOUtOWG56U0tqdW00cXI0NHFaV29yZ2dqMlItTVQ2dWxiYzdvUV91eDQ4Z18zNVlyYjA0MlA4T3doVEFLQmVKVUhIVF96V1hOXzhhano3VzBuNS1odk5Hc19zNFpxeFoxSm5WQ2VsT2dwT3ZwNEVaUTEtODQ5eFZ6d053YlpRZ01BNVdURm9QVEh0dzBESXptQlJINkdtVmVGYnRR?oc=5",
+     "outlet": "SMH.com.au",
+     "title": "‘Major incident’: NSW Legal Aid, police, TAFE targeted in hack attacks",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Described as a major incident; reported as targeted in hack attacks"
+    }
+   ]
+  },
   {
    "id": "tasmania-legal-aid-2026-12-14",
    "organisation": "Tasmania Legal Aid",
@@ -107,7 +355,7 @@
    "keys": [
     "australian charities and not for profits commission acnc"
    ],
-   "parent_organisation": null,
+   "parent_organisation": "Australian Government",
    "related_organisations": [],
    "third_parties": [
     "Unnamed supplier"
@@ -133,6 +381,10 @@
    "summary": "Names and email addresses linked to 352 Charity Portal records were accessed without authorisation through a third-party provider, covering logins from 2 to 5 December. No other information was accessed.",
    "summary_from_primary": true,
    "milestones": [
+    {
+     "date": "2026-12-02",
+     "label": "Unauthorised logins began"
+    },
     {
      "date": "2026-12-14",
      "label": "Disclosed"
@@ -161,7 +413,9 @@
      "date": "2026-12-14",
      "primary": false
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "arnold-thomas-and-becker-2026-12-14",
@@ -205,10 +459,68 @@
    ]
   },
   {
+   "id": "workforce-health-assessors-2026-12-14",
+   "organisation": "Workforce Health Assessors",
+   "keys": [
+    "workforce health assessors"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Metabase"
+   ],
+   "sector": "Health",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "health",
+    "id_documents"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-14",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Workforce Health Assessors said an unknown person exploited a flaw in the Metabase analytics platform and copied health assessment results. Some people's Medicare, licence or passport details were also taken. Numbers not disclosed.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-14",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-15",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290",
+     "outlet": "ABC News",
+     "title": "Workforce Health Assessors: original source",
+     "date": "2026-12-14",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-14",
+     "primary": false
+    }
+   ]
+  },
+  {
    "id": "1bill-2026-12-14",
    "organisation": "1Bill",
    "keys": [
-    "1bill"
+    "1bill",
+    "origin energy 1bill"
    ],
    "parent_organisation": "Origin Energy",
    "related_organisations": [],
@@ -316,13 +628,16 @@
      "primary": false,
      "note": "Investigation into a breach of customer systems underway; no further details given."
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "yurika-2026-12-12",
    "organisation": "Yurika",
    "keys": [
-    "yurika"
+    "yurika",
+    "energy queensland yurika"
    ],
    "parent_organisation": "Energy Queensland",
    "related_organisations": [],
@@ -330,7 +645,7 @@
     "Unnamed supplier"
    ],
    "sector": "Energy and utilities",
-   "government_level": null,
+   "government_level": "State",
    "state": "QLD",
    "attack_types": [
     "Third party"
@@ -379,7 +694,9 @@
      "date": "2026-12-12",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "queensland-rural-and-industry-development-authority-2026-12-12",
@@ -387,7 +704,7 @@
    "keys": [
     "queensland rural and industry development authority"
    ],
-   "parent_organisation": null,
+   "parent_organisation": "Queensland Government",
    "related_organisations": [],
    "third_parties": [],
    "sector": "Government",
@@ -435,8 +752,14 @@
     {
      "date": "2026-12-12",
      "label": "Affected people contacted"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Customers notified"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "tasmanian-government-2026-12-12",
@@ -498,7 +821,9 @@
      "date": "2026-12-12",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "vetchat-2026-12-12",
@@ -663,7 +988,9 @@
      "date": "2026-12-11",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "queensland-parliamentary-service-2026-12-11",
@@ -713,7 +1040,9 @@
      "date": "2026-12-11",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "university-of-sydney-2026-12-11",
@@ -763,7 +1092,9 @@
      "date": "2026-12-11",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "australian-finance-group-2026-12-11",
@@ -776,13 +1107,15 @@
    ],
    "parent_organisation": null,
    "related_organisations": [],
-   "third_parties": [],
+   "third_parties": [
+    "BrokerEngine Platform"
+   ],
    "sector": "Finance",
    "government_level": null,
    "state": "National",
    "attack_types": [
     "Data breach",
-    "Other"
+    "Unauthorised access"
    ],
    "data_types": [
     "other"
@@ -817,6 +1150,10 @@
     {
      "date": "2026-12-14",
      "label": "BrokerEngine platform taken offline"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "ASX announcement issued"
     }
    ],
    "first_seen": "2026-12-14",
@@ -900,8 +1237,17 @@
      "date": "2026-12-14",
      "primary": false,
      "note": "CRM system offline for the week after a major cyber incident; details not available."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObEg3TjE5REM1R0l3NjJkYXhpMEF1dEdURW8ySU5SNjBnTEM3T1BxT2dsMlp0V3VJbUlRUk8taEpXblZRcUdzOElGYXM3VGZkOFptSmFJWld4elNYQTBmckxOQWNQUGJJZDB4NUhjV0hvXzJwQlJ2azNZdzNnbWZscjlHMHBSTG9HN29kM2NyQ1I5aC1wUXFWSWF6NEEtcURTWm5WRFMwMTZsckozVVZPRjZqdTVqOWFWU2RIekoxc293ZlBnVlVxNUl3TE5CUFFCMDhv?oc=5",
+     "outlet": "Kalkine",
+     "title": "Australian Finance Group (ASX:AFG) Investigates BrokerEngine Incident as Loan Platform Remains Offline",
+     "date": "2026-12-15",
+     "primary": false
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "north-sydney-council-2026-12-11",
@@ -959,7 +1305,9 @@
      "date": "2026-12-11",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "david-jones-2026-12-11",
@@ -1075,7 +1423,9 @@
      "date": "2026-12-11",
      "label": "Customers notified"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "attorney-generals-department-2026-12-10",
@@ -1189,7 +1539,9 @@
      "date": "2026-12-10",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "latrobe-community-health-service-2026-12-10",
@@ -1210,7 +1562,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-10",
-   "data_confirmed_taken": false,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -1246,7 +1598,9 @@
      "date": "2026-12-10",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "jb-hi-fi-2026-12-10",
@@ -1307,7 +1661,9 @@
      "date": "2026-12-10",
      "label": "Customers notified"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "black-dog-institute-2026-12-10",
@@ -1377,7 +1733,9 @@
      "date": "2026-12-10",
      "label": "Customers notified"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "forhealth-group-2026-12-10",
@@ -1433,8 +1791,14 @@
     {
      "date": "2026-12-10",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "Statement quoted publicly"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "regional-australia-bank-2026-12-10",
@@ -1510,10 +1874,16 @@
      "label": "Detected"
     },
     {
+     "date": "2026-12-09",
+     "label": "Unauthorised access identified"
+    },
+    {
      "date": "2026-12-10",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "tfe-hotels-2026-12-10",
@@ -1575,7 +1945,9 @@
      "date": "2026-12-10",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "james-cook-university-2026-12-10",
@@ -1646,7 +2018,9 @@
      "date": "2026-12-10",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "queensland-department-of-justice-2026-12-10",
@@ -1758,8 +2132,14 @@
     {
      "date": "2026-12-12",
      "label": "Victims and witnesses identified"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Victims and witnesses' details confirmed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "bunnings-2026-12-10",
@@ -1903,6 +2283,27 @@
      "url": "https://ironsights.com.au/resources/insights/scams-older-australians-after-breaches",
      "outlet": "Ironsights breach feed",
      "title": "Bunnings — Confirmed",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://wesfarmers.gcs-web.com/static-files/c9f84f8c-ba31-4334-8019-f6d3497fe55e/?auth_token=f77014b8-a01a-4d5c-a2cb-28689c3d3c5d",
+     "outlet": "wesfarmers.gcs-web.com",
+     "title": "Bunnings: original source",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+     "outlet": "ABC News",
+     "title": "Bunnings: original source",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099",
+     "outlet": "iTnews",
+     "title": "Bunnings: original source",
      "date": "2026-12-10",
      "primary": false
     },
@@ -2070,10 +2471,20 @@
      "label": "Disclosed"
     },
     {
+     "date": "2026-12-10",
+     "label": "Customer and supplier database access di"
+    },
+    {
      "date": "2026-12-14",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Order systems access disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "retail-zoo-2026-12-10",
@@ -2082,7 +2493,7 @@
     "retail zoo",
     "boost juice"
    ],
-   "parent_organisation": null,
+   "parent_organisation": "Retail Zoo",
    "related_organisations": [],
    "third_parties": [
     "Unnamed supplier"
@@ -2102,7 +2513,7 @@
    "records_affected": 15000,
    "detected_date": null,
    "disclosed_date": "2026-12-10",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -2148,7 +2559,9 @@
    ],
    "aka": [
     "Retail Zoo"
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "4wd-supacentre-adventure-kings-2026-12-13",
@@ -2236,7 +2649,9 @@
      "date": "2026-12-10",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "mcphersons-2026-12-10",
@@ -2308,6 +2723,13 @@
      "date": "2026-12-14",
      "primary": false,
      "note": "Order fulfilment disrupted; company working to restore it after December cyber incident"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbklxdXpvUy1mdDd1cmg0VW9HZE02dHVLSHRMWkp1MHFUVXRybW5ucmwyU053YTlJX0M4X2NqdlVqa3E4MzFITzlJTVV0TDFvVzZ6bWZSNElPakwtdzFGWEZpMlc1aWNyY2dDZ1hMcVJwMjVfRmxEN1hnblRTVFJGQTJwRDFtSVhHY01jYnRnaVB4YkYwdVpHeHNOVHhwaU5qdUM3Z01qQi1acFpYMG1JNTFkS0Z6Q0VER3JZWA?oc=5",
+     "outlet": "Kalkine Media",
+     "title": "McPherson's (ASX:MCP) Contains a Cyber Incident That Halted Its Order Fulfilment",
+     "date": "2026-12-15",
+     "primary": false
     }
    ],
    "milestones": [
@@ -2316,14 +2738,24 @@
      "label": "Detected"
     },
     {
+     "date": "2026-12-09",
+     "label": "Unauthorised IT access detected"
+    },
+    {
      "date": "2026-12-10",
      "label": "Disclosed to ASX"
     },
     {
      "date": "2026-12-10",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "ASX statement issued"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "st-vincents-hospital-melbourne-2026-12-09",
@@ -2376,7 +2808,9 @@
      "date": "2026-12-09",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "mind-australia-2026-12-09",
@@ -2458,7 +2892,9 @@
      "date": "2026-12-14",
      "label": "Unauthorised access confirmed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "4cyte-pathology-2026-12-09",
@@ -2525,7 +2961,9 @@
      "date": "2026-12-09",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "national-australia-bank-2026-12-08",
@@ -2801,8 +3239,14 @@
     {
      "date": "2026-12-09",
      "label": "Internet and app banking outage"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "Outage began"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "australia-post-2026-12-08",
@@ -3252,6 +3696,13 @@
      "note": "Customer data reportedly listed for US$15,000 after breach."
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yRUZ1Uk9KWUh3TGo5cHFDLU5yQVJUS0czSzlnQmowaG4zdW9aU1I0T3BwQkdJWVpUTWRBMHpFaHdoZ041dVhCTmp0NklwMkVzQ1NsRHZjQW1udlU4Q1dMYUxDOFZHZw?oc=5",
+     "outlet": "Man of Many",
+     "title": "Australia Post Data Breach: How Much Is Our Personal Data Really Worth?",
+     "date": "2026-12-14",
+     "primary": false
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4taVdmOTNSU3hpemZ2WDhDd2F4cXBvR1N1M2dKQ2pqMmFSSmFncHgwWHNwYi16VTFDNDMw?oc=5",
      "outlet": "Howl.Link",
      "title": "Australia Post Data Listed for $15,000; ABC Verifies Sample Records · cyber.hendryadrian.com",
@@ -3266,6 +3717,14 @@
      "date": "2026-12-15",
      "primary": false,
      "note": "Customer data reportedly offered for sale on the dark web."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkx2VFFsV1k0YnA3Qnp0OUVRemZpRXZtZWhOdmdtaGR3d0E1V2RMeUhuZDREY3RCNHpNdGFYazd0RHBYVmtLTnVDSFFJYUJFZERkeXkyUkpiY3JCSFlUdUMwZW1rUzFGcnBpWXNoa08zNENtNEE4S1ZES1d5R1cyUTRBbmtMdlNOZS1QX2g3LTNMc3BHZ1ZScmNsNXYzUQ?oc=5",
+     "outlet": "tandoorikitchen.com.au",
+     "title": "Australia Post Data Breach: Stolen Customer Details Worth $23,000 Listed on Dark Web",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Customer details reportedly stolen and listed on the dark web, valued at $23,000"
     }
    ],
    "milestones": [
@@ -3287,7 +3746,7 @@
     }
    ],
    "knock_on": [],
-   "status": "claimed"
+   "status": "confirmed"
   },
   {
    "id": "estia-health-2026-12-08",
@@ -3357,7 +3816,9 @@
      "date": "2026-12-08",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "megaport-2026-12-09",
@@ -3450,7 +3911,9 @@
      "date": "2026-12-09",
      "label": "Disclosed to ASX"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "scanlan-theodore-2026-12-05",
@@ -3517,7 +3980,9 @@
      "date": "2026-12-05",
      "label": "Customers notified"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "petsure-2026-12-05",
@@ -3586,7 +4051,9 @@
      "date": "2026-12-05",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "village-roadshow-theme-parks-2026-12-04",
@@ -3641,7 +4108,9 @@
      "date": "2026-12-04",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "maytronics-australia-2026-12-04",
@@ -3695,7 +4164,9 @@
      "date": "2026-12-04",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "regis-healthcare-2026-12-04",
@@ -4764,12 +5235,105 @@
      "note": "Reports cyber attack disrupted supplies and cut pork deliveries by 50%."
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2FfQnJwMDZyWU10bm5SdldTcGIwSFJWNnVBVks0OEQ5VEU4NlVYRmRtMkJWM1VJNkZIQVNQZG5zcUNGYkN1dXZRWHktZ2pnbVI2eHc3a2ZuTTNRZlRUaUR2bl9xci1ocTZYYU5iaHBiZFZkSmZkQTVQZWVPVGEtOERpUm5iTEpjRzZJ?oc=5",
+     "outlet": "Forbes Australia",
+     "title": "Woolworths cyberattack wipes $180 million from sales in six days",
+     "date": "2026-12-14",
+     "primary": false,
+     "note": "Cyberattack reportedly cut about $180 million from sales over six days"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcF9FbHNUejItbEd5SWhzX1FiN3hhcHNDMm4yMENHZDVITFlzOWZzZll1TTRhRkRPR3N1OHdKV3lQdHdrUHVkdkRlV3FqODFiaG5QNkNMNXcxa3NOYkFMd0k0d1lUSWw0cDhEWEFCTUIxZXVUZmpXdHMxOXZfcExOc1A3Y0l4WWZ3RnpRRGNZcDhXU2xSQ0p5UVE2eE93QW9wRER4Zk8zZTQ?oc=5",
      "outlet": "1News",
      "title": "Woolworths told by Australian MP to keep less data after cyber attack",
      "date": "2026-12-15",
      "primary": false,
      "note": "An Australian MP urged Woolworths to hold less data after a cyber attack."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVNGRFNBVGgwMTduTHVaVDBHdmtGLTNCcnAzZWlUVnF1T2lUanNZQThhY0plVzUtUWlVcnVVek9raDFpTk1nUDVuZFZuOC02eXVxSGhHRkEwR3ZSaEFlNmFNd1pYVjBNMUlYMzZpRjc1UUVYTGcwQk9zUy1sU2MwVDhWOXl4T2ll?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Stock chaos and shift cuts at Woolworths one week on from hack",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnF6dWhUcFhYSU1nM0FzdFg4b3VMYm1YeXNIT1FadVBmcmdsaDZpOG5KN3lXVngyN0llTTd3a1g4Um5naWRnZU1xMW1yb19PU0ppQnZGN0xiSzRKZmQycWtsdFBWSUNJUkZRLWVZN3AyZWxnQjROME9PZ0JYUzZUaDRvV1N6bFM2Q0tSR1lPVG9xZUZWdVBEWXlRblRDWlBMdUlKb1c1NDlXNFRGVWhrZy1iRlV5NXRXd25v0gHAAUFVX3lxTE0wblhZRVlFYzNxVUtMeFN1YWRsbUVPTVFHX1pxNmRvWndpVHJCYXQxclZSTWRtS3BDV2tseG9HR25VWkFJOE1NTWVLYldxci1WbzQyMlg0dG5xZUdiZEZtQUhHVzc1bG5rM2RsUngxSExhQ29McmN4ODIxdnNxM2FOWXR6c1dWQlVwYmdSUjdaTmxyeGVpRnk2M0pHYTF5dGtTaWhEcjFnSUF2cDhrOTBsWkZpcU5qNVhTXzBHb285eg?oc=5",
+     "outlet": "ABC News - Breaking News, Latest News and Videos",
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjQzaElPMlp1OU56aGZJTXdSR0VTTW9ETzJBVzZIRm5ZblNDWnFkazVkMWw1M1VmYmtSdlpIcDNKUVdvQXNQd1IxcWswUGswdjNCc2NBMHhGcF9TeUlWdFRXX0ktNnFuMlBRWm9reFJuNG9keUdueUxTaVV0VFkyZktLWVp3SGRENDdCZ0VXcWJPaWtyYUtSWg?oc=5",
+     "outlet": "Farmers Weekly",
+     "title": "Woolworths cyber attack highlights need for a food plan",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRnFaSGRzRzdXcU5leEI4a3hwREtLLXhkcnJqeDhsaEI2c0FwX0xWUXI2Q1hQdExQWWE1SUlRZUNXSkdlMGR5X0FMME9KWVZteG1OWE90SUZsVjZuWDh6bl9GRWh3VVFuZ25heWxoYnV6cXZOZnpOWGVXYmxlVW9PdUVlUnRYN1ZtRGZKSUx1OF92UTI0anQ1VE1iRVNJN2ZPZC1FNzU3Z2JzenZXMjZlQzBnbEJZN2V5a1BwR3luekxwVXowTzRMT0NqdVZtTlZ4WjYtVGFMcjhVM0ZPS2U3NFRrWWk0N3BYM1A1R2JpNnI?oc=5",
+     "outlet": "The Australian",
+     "title": "Labor demands Woolies look after farmers hurt by cyber attacks",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Labor calls on Woolworths to support farmers hurt by cyber attacks"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHhibkhzaWxxaDQ0eVRzay01NUtkNnJoUGdWRzl4ZktTVG1CeFlVTkVwRW1BOXphc3BFNzdTTW4xMC1STGxZZ3R1VkQ5Y2ZVeEExZmE1VC00SV9oU2FtYzdoOGMtSjBDMGJ0SlZhVk1mSmFQazIyc2sxdWM2VWNKenNOeDFiRWcwZVJESVpRQ1VGcWhMQzJaZUhtZlh2TUNVanF0dlhYTFB2NUIxQURHWVlhX2ZFZGExYW10cHVtTkZIUjhmRkgzRXBnSVJVcVF2N285MzJfVGNmYUI0UEEycTkwUVcwOUwyMGNUVkNLR1hvc2xmVkpLYQ?oc=5",
+     "outlet": "The Australian",
+     "title": "‘Reminds you of Covid days’: Woolworths cyberattack leaves suppliers counting $20m losses",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Suppliers reportedly counting about $20m in losses from the cyberattack."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZY2t0Mmo2VF9Ydm9rZkE2Yy00WkJTVlo0bTBKVEJZYmNLZGU3ZVVZZGMxYTFyWDVKUC13?oc=5",
+     "outlet": "Howl.Link",
+     "title": "Woolworths reports $180 million sales loss as cyberattacks keep online shopping offline",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Reports $180m sales loss from cyberattacks that kept online shopping offline"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHo2WkFRNllYUFBQeVFUZ0dTNWpxT05NSmhJSnRRa25Fd3JkUGxYV1FUaDVSLUY2dVFiUHFWOUUtNXVYQlFQeXVHTURDRnVJaHE2MUhyS3NnaEExZERuOTlzT3d2TGllRXM2Um02Um1LYTl6ZTE4ZHcybzFFUHRUV2pBdDBSTXVVZ19mTDUzdFN3aDV5OUxIdEkzX0VDZk5CaVlzNG95YXRGc1dsWFhsMFI1WnFkNTA?oc=5",
+     "outlet": "Nacionale",
+     "title": "How is the Woolworths cyber attack hitting suppliers? Inghams flags a hit of up to $20m",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Cyber attack is hurting suppliers; Inghams flags up to $20m hit"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0ZXSjFORjhRV0JtWkhwUHdmWmJFWkdJNm9IZm01WXZLYVRnTS1TY2VCbXZ5RmxPamxMOV9OWEJNUnZzTDhRQlpseWQ4d0xKVndXMWo2Y3RYWnU2OTdISnBqazk2NVAxcGFVOUJVSmp6NmowcTVoUUtBdDJVbjR2VXJzdFo1LUJCUFFORDNkalY1RExMcWxwUHBKUHUzTnBwMUlFMXV6ZWtpZUhPZFFCalNYRHo1NTR0OWVPN3lHblQ?oc=5",
+     "outlet": "Yahoo News Australia",
+     "title": "The email Aussies shouldn't ignore after Woolworths breach as 'jigsaw' threat emerges",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Follow-on 'jigsaw' threat email linked to the Woolworths breach emerges"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcUh2cHhjb3lyX1JGaW9mVWlWdTBYY0pPVkdmWVBPTl90MHlpU3V5UGQzYVNWYnZKNmFWRVhtS1BLbVJ6THh0RHFfRTFUZXA1TUZ1R0QwMUktTXJIQ1JxMmxpYjQtN09BVlctc1FfaHJCdUJsTXZGVFhQaWExMjFyT1N3UzRFcWM3MG4xc1VyT2ZLak5WYUtUbWVXUU9fUmlfUmV0VjJKQ181UHNycWpIMU9mRmN2Q1d4ODJXNWJ5MVdkcU5nVndTeUhybXNpZXU1VS1JVHJWVXBaNnNOYTNZRGxwb0RPc01J0gHuAUFVX3lxTFBRNjdrcy05RmJ6UzNuVmVNWnQxYjk1eWlsa19SdGpLLVc3YU5sUEhYZkdlb21kTTBOZmVlVlNvanJBeDVfUjdOU0lHcDhQT2pKSElJb3pzN0VmX1RLQkZjX09UYkd4UHV0MG5iM25GQ2NrLVlvcGY1WWZzRkhTNW5vRVlKNHRSTDdHYUp5UVgwbU9kcFUxTzQ5aXZNcHNOZzRNeFRrenM4azdoZVlLUWMwVEhId1JaVS14aVpnWExtMW9aNnlIX3UwM1dramNwTW1wX2w4R21OVkJqUjNEWjg2aFZxemlSRFRKaURZZHc?oc=5",
+     "outlet": "Times Now",
+     "title": "Australia's Grocery Giant Woolworths Hit By Massive Cyberattack: Customer Data Leaked, $116 Million Lost",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Reported cyberattack leaked customer data and caused a reported $116 million loss."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPa3MwTjY3c1NyTVJVZjdoWWs4dFJkREc5bnU0TmNuVVZMc3JrMm0xdGd2YkdVT2daN0pBLW9rd1dGUGtWbUxyT0VWUkJGbFB0emlwMDNGWmtmMXFWV2laZ21JZVpoZDN0WGNLdjhKUlozT3MyTElJakxLM1lUa2M4UUFNV09aSlBuVHdGanRBLVp6TENoRW90NW1MMkpmMU9hb1ZLUTZidjZCWUpCMkdNMlJUQmtaLXgzWnh6UjdKblZrMDhfVDJ3ZUZSVjR2WGRPd1BhbEFDbEFCbG5XSFF0bFREOTY5WXZIekhScGhBcWFKelJhTFE?oc=5",
+     "outlet": "The Daily Telegraph",
+     "title": "Coles delivery slots skyrocket in wake of Woolworths data hack",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Coles delivery slots surged after the Woolworths data hack; no other details given"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdFhVc3JiS0trODZjR0JOMHIyX3d2OVdlOW15dXQtdEpxTWhkTjVMV2dsYlhHVXRoOFBQYWZtaGJmWmJHSDlPVGtySUF1M2M5ODQyajkxdFJMTHJLMno3ZlM3eGFPMGZiWTVTRUtBM3NiQ2hUa3BtYnNWZWpkNTZJRXJmX0xZOUx0Q3k3aVpGNWlOME1STGlhZlZobk9MZTZORk54N004UVM3MWVDQTczT08xd2g0a1Q2YUdKNDlMV1YzblNwLVNTSksxRQ?oc=5",
+     "outlet": "UrduPoint",
+     "title": "Woolworths Reports $180 Million Sales Loss After Cyberattacks",
+     "date": "2026-12-15",
+     "primary": false,
+     "note": "Reported sales loss of about $180 million linked to cyberattacks"
     }
    ],
    "milestones": [
@@ -4817,7 +5381,26 @@
      "date": "2026-12-13",
      "label": "Reported"
     }
-   ]
+   ],
+   "knock_on": [
+    {
+     "organisation": "Farmers (unnamed suppliers)",
+     "impact": "Hurt by cyber attacks; Labor wants Woolworths to support them"
+    },
+    {
+     "organisation": "Suppliers of Woolworths",
+     "impact": "Losses estimated at about $20m"
+    },
+    {
+     "organisation": "Inghams",
+     "impact": "Flags a hit of up to $20m from the attack"
+    },
+    {
+     "organisation": "Coles",
+     "impact": "Delivery slot demand surged after the Woolworths data hack"
+    }
+   ],
+   "status": "confirmed"
   },
   {
    "id": "cabrini-health-2026-12-09",
@@ -5017,8 +5600,14 @@
     {
      "date": "2026-12-10",
      "label": "Disclosed to ASX"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "ASX statement issued"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "albury-wodonga-health-2026-12-03",
@@ -5482,6 +6071,13 @@
      "date": "2026-12-14",
      "primary": false,
      "note": "Fertility patients' data exposed in a hack; no further details given."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTFNOWpjZGstblRzZ0hVUlZTVzNaci1QOWFjdFA1d19vSFAwX1U1djFnZDB4SS1qV0tvZUoxOWFfOTNGSE50VjdYTXE4UU5aMkV0ZEVuaEZrN0ZMUVc4Tm5scXZlOXpOaURLSmowZ2FSYnJwMWlNT1F3cmdGR1l5N09PUVpQbVE?oc=5",
+     "outlet": "Information Age | ACS",
+     "title": "Monash IVF data dumped by cybercriminals",
+     "date": "2026-12-15",
+     "primary": false
     }
    ],
    "milestones": [
@@ -5539,7 +6135,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-27",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -5572,7 +6168,9 @@
      "date": "2026-11-30",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "kinatico-2026-11-27",
@@ -5664,7 +6262,9 @@
      "date": "2026-12-02",
      "label": "Services restored"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "flight-centre-travel-group-2026-11-26",
@@ -5892,7 +6492,9 @@
      "date": "2026-12-11",
      "label": "Customers notified"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "tca-accountants-and-bookkeepers-2026-11-25",
@@ -5941,8 +6543,14 @@
     {
      "date": "2026-11-25",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-11-25",
+     "label": "Regulator notified"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "peninsula-energy-2026-11-23",
@@ -6064,8 +6672,14 @@
     {
      "date": "2026-11-25",
      "label": "ASX announcement"
+    },
+    {
+     "date": "2026-11-25",
+     "label": "Lance project shut down"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "hitachi-vantara-2026-11-20",
@@ -6162,8 +6776,7 @@
     "Unauthorised access"
    ],
    "data_types": [
-    "id_documents",
-    "other"
+    "id_documents"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -6272,7 +6885,9 @@
      "date": "2026-11-20",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "cabcharge-2026-11-18",
@@ -6283,8 +6898,7 @@
    "parent_organisation": "Bell Financial Group",
    "related_organisations": [],
    "third_parties": [
-    "Third-party web supplier",
-    "Unnamed supplier"
+    "Third-party web supplier"
    ],
    "sector": "Logistics",
    "government_level": null,
@@ -6329,7 +6943,9 @@
      "date": "2026-11-18",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "coles-2026-11-16",
@@ -6648,7 +7264,9 @@
      "date": "2026-11-16",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "muji-2026-11-15",
@@ -6708,8 +7326,7 @@
    "data_types": [
     "name",
     "contact",
-    "address",
-    "other"
+    "address"
    ],
    "records_affected": null,
    "detected_date": "2026-11-01",
@@ -6783,7 +7400,14 @@
      "date": "2026-11-14",
      "label": "ABC News report on compromised camper da"
     }
-   ]
+   ],
+   "knock_on": [
+    {
+     "organisation": "Parks Victoria",
+     "impact": "National park booking system disrupted; suspicious messages reported"
+    }
+   ],
+   "status": "confirmed"
   },
   {
    "id": "calvary-christian-college-2026-11-10",
@@ -6833,7 +7457,9 @@
      "date": "2026-11-10",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "who-gives-a-crap-2026-11-10",
@@ -7005,7 +7631,9 @@
      "date": "2026-11-05",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "ihg-hotels-and-resorts-2026-11-04",
@@ -7062,8 +7690,7 @@
    ],
    "data_types": [
     "name",
-    "contact",
-    "other"
+    "contact"
    ],
    "records_affected": 100000,
    "detected_date": "2026-10-29",
@@ -7179,7 +7806,9 @@
      "date": "2026-11-06",
      "label": "Privacy Commissioner statement issued"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "qantas-airways-2026-11-08",
@@ -7394,7 +8023,9 @@
      "date": "2026-10-26",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "campbelltown-anglican-schools-council-st-peters-anglican-2026-10-22",
@@ -7461,7 +8092,9 @@
      "date": "2026-10-22",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "australian-broadcasting-corporation-2026-10-22",
@@ -7548,8 +8181,7 @@
    "parent_organisation": null,
    "related_organisations": [],
    "third_parties": [
-    "Salesforce",
-    "Unnamed supplier"
+    "Salesforce"
    ],
    "sector": "Technology",
    "government_level": null,
@@ -7558,8 +8190,7 @@
     "Third party"
    ],
    "data_types": [
-    "contact",
-    "other"
+    "contact"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -7601,7 +8232,9 @@
      "date": "2026-10-19",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "napoleon-perdis-2026-10-17",
@@ -7802,7 +8435,9 @@
      "date": "2026-10-14",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "all-souls-st-gabriels-school-2026-10-13",
@@ -7859,7 +8494,9 @@
      "date": "2026-10-13",
      "label": "Disclosed"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "icon-oncology-group-2026-10-12",
@@ -8164,8 +8801,7 @@
     "address",
     "dob",
     "employment",
-    "credentials",
-    "other"
+    "credentials"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -8292,8 +8928,14 @@
     {
      "date": "2026-12-11",
      "label": "Update: client platforms and accounts no"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Statement on client impact"
     }
-   ]
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "st-james-anglican-school-2026-10-01",
