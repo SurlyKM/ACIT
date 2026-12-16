@@ -901,5 +901,250 @@
   "rule": "no incident word",
   "title": "Anthropic commits to second Australian data centre",
   "url": "https://www.itnews.com.au/news/anthropic-commits-to-second-australian-data-centre-631125?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "skip pattern 'how to'",
+  "title": "How to protect your money and personal data during a cyber attack",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQREk1U0pjWVRpWUpoZ1BtNkx4cXBQUXJOTWd5YzEtSURGUEotU1V0WENaWlIyMnRoajV2dGszUTNmUGFCVXN2b0V3eDdjNHVXWDF1WWN1N2lkTWNnQ0tCSWktZ0VZaXZIeExKMm1wcEk2cGljTXhrSVpyVHFmVWw4UUxCc09Xb3BkdFVTLThLQlR5alBaTExUMk95VzdxZ3pCTnRIQ2ctTVdGV050UEtOOWRwOVVCa05mSW0xWnNibTFIbFhqRGJsVkNZNFpBcVdqQ1RNWnk3aHJXRnU3eWpUNUxKZkptd1RHSTBjVjJaODM5SDZEMXV1MGZR?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of TAFE NSW",
+  "title": "TAFE NSW says student and staff data breached in cyber security incident",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWjQyenFZMF9KeHdlNzltbFREZEx5WUh6U1lIdW9tZTg3V04zallxRVRkR2NtaGdtMXNnbDV0NmFpZDZEaEhidHcyV192SXo2T2dwZy12SlpYNDRUMGRlbU1hS3l2QllrU3VWWGhQS3lSV2pLOUZrNHlFNGtTYUhrbXRVWVdzbzBCNHJYMVBvaUo2akV1TVJpYi1DMi02dzRhdTF2ek5qZlVZaGJqNHNWWDdGQQ?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths cyber attack a wake up for food security",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGdEbjNQQmdKakRySWhCNzhGMElIX1c1SUVFODhtVjlTVk9Xc2sxM1owa1B6VmkxME1wU2RxSTVmNGZtNnJ0dGNGa3pTUWlPYlQ2d205TE16OGxZX0UwelBWZHRWbXJUR1ZsSldkZThUaGJmcmVHaXRLdlg2U3BYSmUyQld1bHdqTVFpckpR?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbExDXzRhLWQyZUF5a3JMaURFaWxENXVpZ3pmNkpFVFJfOU9TVW9xRnBtcGhrWHR5UE9BNXZ3M0RGOEg0emI3eU1hamtfV0psMzcyZW5nSEIyTHF4VTZRY09Oc1hqUGVmenJRbVhqeDFsUC1NaFc2QjZ0eHpmSWxaeEtPNjZyU0E?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Legal Aid NSW",
+  "title": "Hackers target NSW Legal Aid in dupe phone call as cyber breaches hit Aussie organisations",
+  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObDQxVDItamJWQ2dfSmYwaXFOWlBHVnlvSWEzWnpPVFhjdFNlU0twNlVlWTB2eGxhZk5mQWpBU0JIcGxmTmZxRVNJb1NISEdteFREQUFJaGVKcEY3TzNZeHhYR1RCcE1Ud2pqUnZJeDBDclB2NDA3dEZMVDAyQkpIb3VIX0ctRThKTmEtTTBFcXV0VXVDeE9SWHpxeHVJaEIwR0gzakh3YVlna0k2WjFuX1o4X2FGelFTM1gzcl9xY0JFbEFaNkp0UGRFdDhxNEFXVTJ1QnlGM0o3OWpBWndYdUloYW4zb0FWWjdmMGljeHpOWFJEYmJPVmw3NXlTcWJQSmQ0YnpvdFc5T0I1UEZJVQ?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "How Woolworths’ little-known CEO Amanda Bardwell is fighting a “worst nightmare” cyber attack",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZUVvTXhjN0FEWVV4dVlsZkl4ZnEyeF9NaHloeXI0SDJmVVpaX3pQTjltWXJxQjE5NGlwcFFOOHNULUZQbHdvenJGQjAwRzR1RzBZSFFQTEhGNWFGVDZ5ZVIwSnhZNk1XaEw2enozZkFmYUlJRU9MQW1pX0FZVkJCRnFSMVRvVVlMTDIzZktWVXlnQ1IzdTVjVDhoc21wNEJDN01KTHg5eHNnd3JvUng0MkNHcnFub0xZcjJ1dGVEOVRyclBkZXZzdzA5X2UtcHhfTzlsMlV1ZDFWcjNFTG1MNHRuVVZlSEFqbHk2YmV5SXpfbktCYm10QVd3?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Australia can’t wait for Trump and Xi to tame AI",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSzZnb1lldWg4cWR0QUZLbWVRWmxEcThFUmJfLW14OWNISVdJWHlCU0s3V1NEXy1XdjJJMmJoT0hLWUdMUkpfbzd5N0ctRDhyUlJhamVfdzFJYkxLVHdTTFNOTjBYcEZMSkw5dVpMSEItc0xYS1BaLUdPNkVjSWUwb0hWbzRfX2RGdnFsb2xLT2MyMHZMTFNfSzh3WC1Hbm9leTJV?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Who is behind the Woolworths cyber attack? Government points to criminal gangs, but no one is named",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFpkbVVjVm9PblhfRlVLU3Blc3h2TDhEcklzVFdrMW0zM0EzYXJQYndENmtmRTlLV1N1V2V1eG53R0JiWGtpMjhVSFRBLXJ4LWRBbms5blIzd19vY2F1VE1DdU1zOU1qaklvNDNxSXBBTFVHVzFhdno1cTRueFdGYTVoNFBfenNmZmRHaFRpSEFfdkFZLXpqd3VpZEh5RmFkTC00cWZrSkdwQzlmVENFaktOWHhJX3NLRHJCVEtB?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths cyberattack: ‘Criminal gangs’ being investigated as shelves remain bare",
+  "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSDBZMkFaU1IzMGRiNjRWVGp0eGQ1X081dHNmbXA0SGxGTVZYdWx2bXpXWGR0ei12SlMwVjhqZmxGVFVyMTA2RWQzUGJ5S3daVTJkOVZZSW0wVFZxQV9YZThuMDhkd0d2RGl3SFFnX0E1VkxGQ1dJUzRxMUlfNGpkRFhkdjlqd1F0ekZfSW42Y0wta0dXRTJzWjZpekhDQ0czSXE0VmpvdEFOZVRMVWtKeVpEaWxvN3d3SUlvTDBoLXVGdmRSTTNqZkxJc3A1b1JYLUVURmx3MGEyTGhrd044bm9oM21Qa3QwaWRMN0RtbDVPT3VFdHowejlKWE14Z09obFhuZ01hNGZhZnQ5MF9jNzJPazNLRnhpa1FVTzVrNW9pZUQzZTNSbUJ5V1lRUFFCeExkNHpqTG54ZmhfdzV30gHEAkFVX3lxTFBoWTgtSkNDVHJKSjZKVktWS0Y3MWVYNFVaUDhnRlpsZ3hwa25LUDBFS2JBcjJMR1FaUVNadklQTmIyUDJhZHhzSXZRdUt6T1lIQXRXNjRIb2pEbUxZS0w5eWViUlMzTGhYYW9HMUNTZkdwckpQQ2g4Unotb1ltVS1lZXV4blA1VFMyeXpKNGxaWjRsMmlyOGRzdEVHT2NTc01GTUlNZHZhcjMwOFp1bzRaSGp6N2FPRXVJUUd2UTNPRkJId1FKOHZtRmtKdVlBZTZ1Vmd3VHNzLUp1bFRQYTNnbDRCWEtHRnI3M2hBQUNtMzRxVUc2bW1rMVd1UmFoVVhCTUNYaFlRMmhSVE44eDVNTUdjUHlORHlfdXRXMFdTTmhwYmI2MkVJcTR5NkNEaU5Fekg5dUkxLUo1WU5tcjFWdDdSdA?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHFUM3JuTThYRndjUzdvUTN5ckstYkhWTFk4SjNrLTh6N1RVQmY1NFFUYTg1dWhXS25zREtrWjMzYlBvYlpjWElCTDhiUktqMmZkSlhaVVhCUHdfbTFtTEJVZEJvSll5VWhTOVQ1VEt3eFBSS0FEY2tubVpka0JINXUza2pFOG56akt0ckZIOUNFc3lwZUpIM2dUSXdsT1dvd09qanBia3R4ZmR4QjE1RGNzNTFKb1U?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "MP warns Australia faces security crisis from Huawei-powered electric cars",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHVSVW91bnoxcW5Oa0VtNUZhOEFBb2VsRFozbTBPTldwRUxYQWVmZVQzbFAxdGVXZ2hYSWllOGQ2cXJuUFRiUzFGNTBYVEdTNjI2VFo1dGxNbmhReDJfUWJzMmVFeUluaU9vb1NjTGNFaDl0WlpoVmdkcmJWRVpkeUIySHlod2dmZlJfNXBybk9yUHZQaVpNU2dHR2YzMk1hd3FaUGNxX2o?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of ForHealth Group",
+  "title": "Exclusive: Aussie healthcare provider ForHealth discloses cyber security incident",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDkwUjIxY1Z6UHlOWWFqS2pzcUM1Vnh3cllBMTB4YWhfOWpwNXc0S1hQZWdFMzVaLXBfbzVHWjRJM2ZpVGRmTHVKSUtwaTJ1dHlxOFllNEkwbzhrR1BvNUNjVzdQcHo2dzNHOTRDTC02bE9idTdfT0VaeHNvcFBMT3lvOUtPVVlMdng2OUg1RDM2MU40QlMxWDRzM3BiRG1wT0k3Y3p3dzRrU0FvanB0TmswXzlGM21acXB1MjdB?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Australia brings AI security concerns to G20",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZUVfU05iWkVadFlZaWxQYkg1VFdrbWp2QmtsdkVlN3BvYlZuaF82a3NqektwbTFESHlmY001b184SDNvNWQyQzBESzJReVU0Yk9xNk5feTVLRVM4VDBlWWhzLWVFalRLai16cU5uTzE1OGxtOS1RQk1LSDBuajAyZllZNEs5Y1ZadmlLTVhHQzdDNVJvYmc?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths Cyber Attack Renews NZ Call For Food Plan And Minister",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWTdsU250T2hsWk0tTWI2M3A0STRtOElhSERRQjdpQ0F2czJ1MWh6VDJkYjJSR2dwU0xHYl8tSWJIMjNQS1VScEhqYlZ4S3hwd09aN3YxMFYyeTFfc2pReWR5QnY1WmRiSmNpVTlzanNqQjhraHZTOWVNek92YnVGc3BsbnlKWW8wWEFZUTV2Sk5lYUhQTG53?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Announcing Prisma AIRS in Australia – AI Security for the Agentic Enterprise",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbFdkMDNBU3FKNjBDdWpOWXNCdFNQTXRCbUk4RkVpaF8tQ1Y4TDM4dEtLaW5sSkVGNnUwaEJvd1BfOE1nU01Xd0czSFBBZEJJMVdsSDR0TGhxZFVKYTdaR2FTcWl0eFFWZHdyd0JCYVJlSHlCaXNKbGZDeWdJNDFSUWRFcHZ3c21TLTBINVpKaU5KUmVrZWdZZC1tbzRPM0s2aW1ibVBxaTREU2JBT3psektDYkNBb1MwOElfVVNn?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of Virgin Australia",
+  "title": "Customers not affected in recent data breach, says Virgin Australia",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUtKUnRBclUtdWVYZ0h1R2hVNy13bEs5YWFpZS1Na25EWTNCTkZ2alJ0RkkzcjRhNDN5SVAyZkN1VzhTakdEeEFaVG1YRnMzeC02aW1nemhpTHBMUDlycmhFTlpVUG5VZUltVHFMd1IxZ3lyT1EzZ0F5cDNWVzFhMTVnZmlPWkNWWmtvMUFEMmZDWUdxTTN3TEJOVVJsR0Fla0Ryd0gxdkZ0QUt4Nmc?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "CFMEU-linked man charged with sharing intimate images",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqcVJRSUxQa3ZVc0cyR05iLVN3bUZBRTNNOHZPOTczSHQ0RngzbXNHbmZYSjBfTkNiY281X280OGYyNXdfaEtwN1cyTGdYbHZPS1dBaFJJTlpkT2pIWlJoR3c1clJMNWN2QXBrazM5OGF4bUE1NXpfQmVONU1LZw?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Monash IVF",
+  "title": "Monash IVF Cyberattack: Patient Data and Healthcare Risks",
+  "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQTlQxTDBMOTBuVno3S3RqbnlFRm95aDBLMGRSZFZ3LU1lZ3FESGtuWUFMbXdUZGVQRUdzUGFydVhJY296ZURzTHRZWWRJTHUtTk9wNXJrWGFPdFRJd1U5eGNIbGRpd1JsSjU0Nnk3Z0xOMG9MLTJHWlp1UkFKeExFeGNjMDlWYjk5MmpERmVOZzVJbTVQN1BqTFR3YVNXb3NQdEhwbml0dks0bHZYandFN0UzS3h6VHVJZ1BoUm5yb3MzWGIxTXNENlRvYWpBdmpEZ3V0ejBsTy1pSDBEVHNybFJvRzRMYy1XNm1DNjFaNXVrT19Ua244RXd0V0dBNzZycFM0aHR3X0Z5aXg1cUFUQUc3UVc1alBuTlNldUNTZ2lJMDlUTGRhNXk0SERGV0RJRFZaTi05Zw?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths Cyberattacks Disrupt Grocery Supplies Across Australia",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44Y283bEx4RHZLaHdTNldnSWZ1WlcxMmRLVnV5dkZieTFfLTZCdGpXVG5WdXJjNVNOWWlONWJEcmlVZVNRWXpVNVNCZGk4MXVRVUlwYkY2R2N2R0xKZVZNaGF1YWxPMFF2YnpRY0hOTWlLaFhX?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths cyberattack disrupts food supplies in Australia",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQenNETEdMLTU3eFh3bVZST2dPMTlZWkZDVGItVHNKdG9tWXdkZ2Q4dElwVmhMWmY3Z3pHOE05LVREUzZkai1kemhSNy1kNU9USjJaTk1ZU3d6T1duY3RxdEQzM09McS0ydjQ5U3FkNVg3Vnl5NDhUdzN2UDA5OGxWUGVQSjJERVUtN3FLTmlKZC1vaWlNb2NwaU8tcVdoWGRfTFUxd0gzQmhLYnhIazZ6cDZnUDNVeHNXVGNaUXR3?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths Cyberattack Disrupts Grocery Supplies Across Australia",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1Um0xVjFSZW9aMHlsYU1aYmtNUEpYQlczSGpBakN3WVZJazlzUXc1WXBNVW5zaUlpSWpQTmZnb25UYVVUaldMNFB2RGh2cVJWbnNUdDU2R3lybFI1T2lGUW5HbmtqSE9ZLVVoMU5Dd1JvbXllX1J4YQ?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Cyber experts detail painstaking path ahead for Woolworths as retailer still offline",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2FIanNlNC1UUkMyZ3ZFakRvVllvV2pESHBZc1lYa2ZjMzVHdW9sd29zSTBZX2k0SkRVaUJIR05SVXRjN0NGSU9YaGxxNUs3Yjg3WFo5T0tBZnc5QXlQX2tMYnd3VU5nWVp0WG4xM0xCakxSRHJYTWJ5QWZzMXRES1MyaXNQR0VPbnc?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths Cyber Attack Empties Shelves Across New Zealand And Australia | Woolworths group - YouTube",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84WjRETnY4TmR4WnJORkdVYlBTMzAxYzFTc25NRmpyZDJPdWsxZEUwY2Z1Qi1kTzhOck9B?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "New Hacks Hit Australia as Woolworths Crisis Enters Week Two",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3pYdmpMOWw1WmkzaEo3SmxLS1liU2Q2TVY2RFE3cUZHdEszMS1SVmZHdTNLaHJIRjJ1eTJzY1hFZGNGeGZFV2xNU3hqTldTWW1DYk5IeGdsTXNkbHhpVG4tYnVURUxqWmgwMkhNbVhTZ0tHTlNiS1plc2NjTXhGVkRudWdHX2VGeHVDa1hlRmUydkZ0QTF1NzdwZVlVUi00QzZOWWpjWVVZUm1JdXRlbXJmNA?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths cyber attack devastates SA food producers",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQVhUd05EU0p0aXlBQVV1cGlRYzFDblVGcklNMm1fdU5rSlZzekc3Mmx6YW0xUmQxcXJUdm91Sy1GUU13WFdGZVFfSFR2aWVPS0thWUhLM0JuM3pwUGlOQjFrRkFjUVk0bEFNcDgyMkxPbGdUU3dOaWpXVXk3cUtYcWdaYlA0YkZsdDhUYnc1cXhRVGt2RURzQV83VDE1OUg4TUFEV3pyMndHMWZNLW5aeDZ3MUxORERRblRYLUp0WEhDbjJSZ2t1dWY2bWRjLVhTLUowQVFZVHpCZmdIcTNSX2xaLVFYcFkxRF92aFlpdm42cWt0dmRjc29CM29udV9uYkZucmFXV1g2Q28?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths suppliers go old school as outage drags on",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVDZyNlhSZjZwemJ3VXU3TWJvdldpcENMMnlkNHYtZXdtbmZzR2g1UGZIWWM2SXdFYXBxcjBfTDMwZ1l6MWhKdllxdWlrWl8xaHp5Vy11WjBCcExtdlhEVjJXSUJRdXAyZU1QN2pFYThFc1VzcGVLUUszekEzZFUwekYweE5MYk5zYU5hU0xidk0?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths shoppers face bare shelves as cyber outage drags on",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbVBaU2ZEUTk0OU5VV1NSTUxXNi1uMnJhS1pOYWJsZUY0VjB3T1p5SE13cHBYV203a2ZDMUlIMmdLVjh2a080TFFDNm5lNlJHV192UzF5Wk0zM0x0Tk4tUW1PSXMtbHFranFuUVEyM24wWjhKaDUwTFhWdU15cVZmZnR0V3FqTWoyR29UZkVWZWttalp6S3phQW96dldNdy1DUUdVVTZPWk90NGVjS2p2SmlKMkotaGxYZ0prMF9aVFJlV1c4SEE?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Origin Energy (ASX:ORG) Provides Update on Customer Portal Security and Investigation",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0kxR24weHg0WWNHcERfUGlWRC00Z3NKWVdZaTFUZXhuVkppSUlMVzBRRHFPZGJCQXlhOW40RmE3R0hCR0FDYjNGcEF4REtRR0lZWmU2RU1PandrZU5JdVN2SUNjRkNVTXMwUU5mVEVUaG93cXplQ0hNZk13dnluVXRuVllCcHZMUmVyNmk0OHZlZzQ2SzFJVTBvNjZQSkhYNkFqQUZydE1rcnM4aWNnbUxVQTFETWRU?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "ASX slumps in broad selldown after Wall Street falls; Viva Energy shares tank",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUTREdUhiNk9jekJ6dTcwRXVjcTVDZlB3STFQUEhhYzR1SVIydnBQTFRJNnc3RFoyU3NZdU5SRVI3M1Bsem4ybnpxU19NOTZBRW9xQ2tVV2ZnRmRiQkRGR2ZEb2JPaDN4RWw4TnRyeVJadkp5b2lHaHJjb01VRUE1b3o5SjNfNkNFZjg3cFdjVnRnR0swZ3hNcFNIR2dJRXBNUHVseXlB?oc=5"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Retail theft in NSW surges to record high",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHo5Um9COGtoSk5fbHlENGYtOVg5LUdUTENfZkN1cHgwT2IwVjFJeE80Wm81UksxS1VFU0RSZHdtMDRsUEFQMV8xaXo0NlhHZ29IR2Zkc0FtZVJvZ21QQmRCZmZsMGR4YndYWDMzSzVOUHd3MW4zRGtTOHh0ZG8wdA?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "skip pattern 'explained'",
+  "title": "ChatGPT Skydive Explained: Should You Let AI Drive Your Computer?",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOE5PYUd1cGZqSlB1YkFZUnowSjNhWm9vMEtiSDBHeEJPajhWckhIYVNKVXlCZnVsME9UZWROb3dvTWd1WXJFSWFnNE5FcVV5ZDh3R1dPMmZIY0k0VVFOVEtQWU4yTG4wYVZFeDh6ZktpOVJ5NGJ3UFNzY3FValhXU184Q1Y?oc=5"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Stolen Woolworths data left on open server for days",
+  "url": "https://www.itnews.com.au/news/stolen-woolworths-data-left-on-open-server-for-days-631157?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+ },
+ {
+  "date": "2026-12-16",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Optus fined over MFA challenges for customer account changes",
+  "url": "https://www.itnews.com.au/news/optus-fined-over-mfa-challenges-for-customer-account-changes-631134?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "RMIT finds its next IT chief at another Victorian university",
+  "url": "https://www.itnews.com.au/news/rmit-finds-its-next-it-chief-at-another-victorian-university-631135?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+ },
+ {
+  "date": "2026-12-15",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Zurich A/NZ to retire chief technology and transformation role",
+  "url": "https://www.itnews.com.au/news/zurich-a-nz-to-retire-chief-technology-and-transformation-role-631136?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
  }
 ]
