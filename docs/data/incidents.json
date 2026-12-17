@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T23:42:35+00:00",
+  "updated": "2026-12-17T01:07:58+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -9,21 +9,21 @@
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
   "incident_count": 111,
-  "source_count": 835,
+  "source_count": 840,
   "pipeline": {
-   "articles_processed": 1266,
-   "duplicates_skipped": 6427,
-   "prefilter_skipped": 164,
-   "prefilter_attached": 90
+   "articles_processed": 1283,
+   "duplicates_skipped": 6837,
+   "prefilter_skipped": 168,
+   "prefilter_attached": 92
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 336
+    "items": 347
    },
    "ASX announcements": {
     "ok": true,
-    "items": 10
+    "items": 5
    },
    "The Record": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -594,6 +594,14 @@
      "title": "Universal Store data breach reached staff tax file numbers, dates of birth and super details",
      "date": "2026-12-16",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRERzZnp2czBTTVRZcWlES05PVWR4LVhNTWh5cE5tc29EVVZHUmpDa1YweWJLMkhPaThNQ1dpWXlkWFVNOU52c1FaMkRmdWxGYXVXRDNGZEl2QklqYTBSTjFxMGhIZ0Y2U2FxMVVKc3Vaa0xpYWVINS1OTkJUVENaeUMxcVE5YVhtRzUyQ0NB?oc=5",
+     "outlet": "shattered.io",
+     "title": "Universal Store Data Breach: 5 Days, 0 Victim Counts",
+     "date": "2026-12-16",
+     "primary": false,
+     "note": "Data breach reported; no victim count disclosed yet."
     }
    ]
   },
@@ -1111,6 +1119,13 @@
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
      "date": "2026-12-16",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS0poY3hLc3llWVhyMVB5TTRmVGlTUUh5QUxLVU04M1dVQnJFSGsyajA1RHJFMVY0V0tfVDM5TWZ4TTl3QXN0T1RzOXRKNnpaX1YzTGZ0amdwN2tSdDJzMGU5MWV5ZnU4VW9KN2Z6SUhrckc1TU9UQ2JpcFhicTA4bXBZQVVhNW1fNTk1amljdHRRRVhKd3NVZWw2WUM?oc=5",
+     "outlet": "Illawarra Mercury",
+     "title": "Legal Aid NSW struck by cyber attack",
+     "date": "2026-12-17",
      "primary": false
     }
    ]
@@ -6374,6 +6389,14 @@
      "note": "CEO customer update: criminal cyber attack disrupting online services until New Year."
     },
     {
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03175492-2A1717344",
+     "outlet": "ASX announcement",
+     "title": "Wow (WOW): Further update on criminal cyber incidents",
+     "date": "2026-12-16",
+     "primary": true,
+     "note": "Further update on multiple criminal cyber incidents; specifics not stated."
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc1BiZDh0ek9yUWtaUmVIWTFubW9TeFBkYUJjdndUN3lEeGpabnd3UE9WNEE2M1pnR1VQR0dMWXRMc05rd3FIOHFqd181QzF5UXhiaEtZekVzRFExS3NwSDdpbU9SMHFQOFpHVVRieVJRdzdETjhKZnVVa3VHWnRKV1JYalh6WF9LZzZCSm5faGNGUkU2ZTZpbWdHZFFyQ0VyMWVNdGRDZTEyUFR0Ujc3R3JPZzhnZkt2TzRZWHZ1THRqZw?oc=5",
      "outlet": "Nine.com.au",
      "title": "Coles and Woolworths shoppers issued urgent warning after cyber breach and gift card theft",
@@ -7391,6 +7414,13 @@
      "primary": false
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeXNRWDEzNExJTUk0VTRkZ1ByRm40QzZVOVpFX2N0ZDNzSHBWeTBuLUlSRkVySDNVYlZtVjRpRnRkUTBfTHZORUt5MUIzZWMxWF8tU3lQQ1ZyUjZxcHFSc0dQT2hwQlZ5b0E1YThvcmpPTXFJLTI0LVF5d0hXOFlGMGZRdWlsVWcxU193U1d3Ump2RWFMSWJwNGZaWWNMMlZWODh2Y0w3cDRTVVFuNkF4elU2M21DTkdBbUV6dl9MUkY2d0RZVkJaS3MzNVdIOUlUSWV1alQzWQ?oc=5",
+     "outlet": "The Nightly",
+     "title": "Cyberattacks tipped to increase over Christmas holidays in wake of Woolworths outage",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGdEbjNQQmdKakRySWhCNzhGMElIX1c1SUVFODhtVjlTVk9Xc2sxM1owa1B6VmkxME1wU2RxSTVmNGZtNnJ0dGNGa3pTUWlPYlQ2d205TE16OGxZX0UwelBWZHRWbXJUR1ZsSldkZThUaGJmcmVHaXRLdlg2U3BYSmUyQld1bHdqTVFpckpR?oc=5",
      "outlet": "Beef Central",
      "title": "Woolworths cyber attack a wake up for food security",
@@ -7606,6 +7636,14 @@
      "date": "2026-12-16",
      "primary": false,
      "note": "Hack reported; online shopping expected down until 2027"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXVkOFV1cVhzUjZFV3hPU0p0RDQxR25iV1YtZDdETmQ1d1hWMmdiNlJkaUtiSGNLMlJPYVZUQnlIbFZxQkZIZVJSaGM1bURSSDREbEkyWlBTdU56VzNJaFhIVlNfWURydVY5eW5SZUNvNGthRVJxY1B4NmdfUnRfVTJMczY0aS11UVlIcTc5V0tDZUJjOVBvMmNB?oc=5",
+     "outlet": "The Daily Aus",
+     "title": "Why Woolworths has empty shelves after a cyber attack",
+     "date": "2026-12-16",
+     "primary": false,
+     "note": "Cyber attack linked to empty shelves at Woolworths stores."
     }
    ],
    "milestones": [
@@ -7668,6 +7706,10 @@
     {
      "date": "2026-12-16",
      "label": "Reported by The Guardian"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Further update disclosed"
     }
    ],
    "knock_on": [
