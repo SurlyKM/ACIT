@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T14:47:01+00:00",
+  "updated": "2026-12-17T23:07:45+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,22 +8,22 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 121,
-  "source_count": 879,
+  "incident_count": 123,
+  "source_count": 892,
   "pipeline": {
-   "articles_processed": 1339,
-   "duplicates_skipped": 7198,
-   "prefilter_skipped": 173,
-   "prefilter_attached": 97
+   "articles_processed": 1353,
+   "duplicates_skipped": 7577,
+   "prefilter_skipped": 180,
+   "prefilter_attached": 103
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 341
+    "items": 319
    },
    "ASX announcements": {
     "ok": true,
-    "items": 6
+    "items": 7
    },
    "The Record": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -231,6 +231,103 @@
      "date": "2026-12-17",
      "primary": true,
      "note": "ASX announcement flags a potential data breach; no details given."
+    }
+   ]
+  },
+  {
+   "id": "jumbo-interactive-limited-2026-12-17",
+   "organisation": "Jumbo Interactive Limited",
+   "keys": [
+    "jumbo interactive"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Technology",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Other"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Jumbo Interactive disclosed a cyber security incident involving its Gatherwell business in an ASX announcement. Further details were not available in the text.",
+   "summary_from_primary": true,
+   "milestones": [
+    {
+     "date": "2026-12-17",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03176223-2A1717685",
+     "outlet": "ASX announcement",
+     "title": "Jumbo Interactive Limited (JIN): Gatherwell - Cyber Security Incident",
+     "date": "2026-12-17",
+     "primary": true,
+     "note": "ASX announcement of a cyber security incident involving its Gatherwell business"
+    }
+   ]
+  },
+  {
+   "id": "yotpo-2026-12-17",
+   "organisation": "Yotpo",
+   "keys": [
+    "yotpo"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Technology",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Data breach"
+   ],
+   "data_types": [
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Yotpo's systems were breached, exposing customer information belonging to major Australian retailers. The breach date, number of records and data types are not stated.",
+   "summary_from_primary": false,
+   "milestones": [],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQng1TmNMaVBBeUFOeVcwMUZ0QkdfQm1MbGcwNnB5Qnc1VngtZEMzNWU5LWduYm9ScGZTUG01YWhhMkpobHJGWm5vdVprNm1ySWV1T1JMZWwxcVUxS1Q0Y2JQVFJwT2dVcmxRNERTM2MxMC1KNGR4d2NEd2l5Y0hreEJseDcxUGs0akp4c2d1elZHYTl4VTkwdllaeDhkM0drdFotby1XcGU5UE1TZUo1LWRWRHU?oc=5",
+     "outlet": "International Business Times, Singapore Edition",
+     "title": "Yotpo Data Breach Exposes Customer Information From Major Australian Retailers",
+     "date": "2026-12-17",
+     "primary": false,
+     "note": "Yotpo breach exposed customer data from major Australian retailers; no details given"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kb3FhMW5SOVpQeTdLSzhHbVVGSDRxV0sxX3QzSGxiQmI2Y25qUjFzZ2cwTjJrYlhTVTg5SWdITEJIa2ZSRWRJN2FCNkFFeWpQTXdQeUJqLUVlb3NrS0thcXFHVmIxbG42ajcwcA?oc=5",
+     "outlet": "www.suaralandak.co.id",
+     "title": "Yotpo Data Breach Exposes Australian Retail Customers",
+     "date": "2026-12-17",
+     "primary": false,
+     "note": "Yotpo breach reportedly exposed data of Australian retail customers; no details given."
     }
    ]
   },
@@ -2358,6 +2455,13 @@
      "date": "2026-12-17",
      "primary": false,
      "note": "Hacker group claims breach; family law case data allegedly compromised"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzlycEhLQkpieDdvRG5BRGpnYjBtNnpaT3lYYU5xQzdPTWtMZ052OEVEdnhVZWQzbUxuRG5VVFJlUm4wYzNZWXdkYjhGcGp3Qk41OHY0b1BOQW8yWTBORnJid3c0UWxua3pOWm01NXo1cDlrS3lJclptS0trd3QyajI5N08ybzhheDJuaHQyVGVjenkxUzR6ZkkyazFCekMw?oc=5",
+     "outlet": "Lawyers Weekly",
+     "title": "Alleged Legal Aid NSW hackers reveal extent of breach",
+     "date": "2026-12-17",
+     "primary": false
     }
    ]
   },
@@ -3584,6 +3688,13 @@
      "title": "Customers not affected in recent data breach, says Virgin Australia",
      "date": "2026-12-16",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFNXdnJUdTdpb01obkt1Z3dmYk12aER5UWt3bmJBa3l4UW83VVROTEtMR0N5Q2lDaE5uUjBSdlBsdkZtbGEya0hBN09YZDRpVnhBc3NVR19WSnl1cEFkV2Z6SzQtYUNwb2xodC1oQW5sem9EaTEzZTZ6WjZGdzZYTWtJbWJQLUx5R09ybDFybEJ5dXZPY1hWcG9Ia0YzZC1hQm8tNWFUWUhoRkhVOEE?oc=5",
+     "outlet": "HR Leader",
+     "title": "Virgin Australia says customers not affected by recent data breach",
+     "date": "2026-12-17",
+     "primary": false
     }
    ],
    "milestones": [
@@ -3961,7 +4072,9 @@
    "related_organisations": [
     "Quad Lock",
     "Selfie Leslie",
-    "LSKD"
+    "LSKD",
+    "Bonds",
+    "Kathmandu"
    ],
    "third_parties": [
     "Yotpo"
@@ -4082,6 +4195,14 @@
      "title": "Yotpo Data Breach Hits David Jones and Other Retailers",
      "date": "2026-12-17",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzY0SHNVUzczbllMdHpIQXFvLVVwZnNnT3VrZU5zQ3dxZXlwTXVZWlE0bll4WXNFZWRaVnN6bk9GSVNQSmdiMDdxcFd2TVRVWDFYWm9Wd19OcWV6VTlma3JpWTQ4bnJMR3JOTXdGbkpvRV9Ec0U2WXJhcjEyY3JISWI5ZlFlV2wtMWk5bVZ4REpOamZkcVhXRXlZNVVTNnpvQ1E?oc=5",
+     "outlet": "Daily Voice Of Asia",
+     "title": "Yotpo breach exposes shoppers at David Jones, Bonds and Kathmandu",
+     "date": "2026-12-17",
+     "primary": false,
+     "note": "Yotpo breach reportedly exposed shoppers at David Jones, Bonds and Kathmandu"
     }
    ],
    "milestones": [
@@ -5967,6 +6088,13 @@
      "date": "2026-12-14",
      "primary": false,
      "note": "Reports a DDoS attack on NAB, referenced around its AGM."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXRKRlYxbTJIN0VabXQwQUZfTWxKUkJUNUVNZUxkUXFOWkQzRnJ5RngzblJVdWJ2NHNrWjZab29McTk1QjFQNDBZMERIVk9vanhYSjVCd3A1NXBZUmZtNlZjX1hJMXNJdV9ZcTJ5SnRwQnJVZ2Q1Zkl2ci1lWEhjMXFTR3JWdS1hdU13Q21hNXB4M2l6a3lPdmRRMzZhUm1OOS02SDY2d1pyOENsUUdsOEpBQlhsSEst?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Former NAB chief pushes for cash plans to protect against bank cyber attacks",
+     "date": "2026-12-17",
+     "primary": false
     }
    ],
    "milestones": [
@@ -8515,6 +8643,43 @@
      "date": "2026-12-17",
      "primary": false,
      "note": "Online shopping will stay shut until 2027 after cyberattacks."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZFVoVmFSQjN5YkJKZHJMMUNVM18wcy1YYzZNVUdBb1hWNmV0Qjh3bmNLVEpsWEFpeHBaTTJGM0hZV2xMQzdYeDgxYXJJT2F5SVkwVWVKSkpwRUlRTXY2ZTdVT3ZTLXVrTUp4VUNEQWhjZVNMYnJieVhYNFdFbXYzZnlKb3NDRmJWcGR6MHk0OVJoV3NGdlBzcGZBVWZEaDVqY1h1YUU0Tkx5M01qOThGeE5YVnY0WHVJazVBeXdrNHgzdm1ldXFjdU03N3FlTXBtZGhVMm43WmpYQdIB3wFBVV95cUxNeHE3UzdKQ1ZPb3l1VFJLUlV1V1dVSkhKYnJWU25qWlM1Y2o5Qnpab2N4eVhJNWk2dThkWG9iUDFTc0dGWTNlSmRPNFM0V0xUTFR2NkNqTlJDcVpoYW9IWElsVTkxT3I3Rm96ZDN4eXFialZsV0duaHFKSEp2NmxoU2UtSnppSHhrX0dkN2Q3OHhTek9WSFlLdjVSVEFWWXRxVFZOSDRLLUE2UDJhRy1jbTN4YXVnOTlRY1ZXdm9Uekh0YTZqYWU5X0xrM1gyallDdjczam9jZng5WkJsN0lz?oc=5",
+     "outlet": "News.com.au",
+     "title": "‘Diabolical’: Farmers crippled by Woolies hack",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTVhLTGExSEZGVDh3a3FJblUtMzJrR1BZUV9ua0hFX04tT0FWbV8xY0ljUExRdFRjT0ZVLTgzWDNPb2Y0NlllRl9FLXo2ZFIxbTFnY2poRWRUVWtVaTNVS0dTdm1EYXZwZVN1MkdwRkdyOUk5RE9ZUFlCM0o5TnRocmRUY20xcjBmcUsxVm05QVVORHhQb3FlaHE5OWJsUQ?oc=5",
+     "outlet": "SmartCompany",
+     "title": "“Just killing us”: Farmers count the cost of Woolworths cyber attack",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1BNaG5sdDNsYUZ4UEk2SlByaVJiOVdhakVmQ1pHMW9JQ1QyM1c0VEdiVmNTX2U4SVlSRWVOZ3BpUVhVa0swT2ZXQ1doT2MzbkhkUHJrYlg3LXRVYjZ4U2dpcGdYejd5dHFoNkZDaEhZVlBYUEFKMHRHUFZ0S2lqVHBmM0VlWG9seUdiaERVV1hFZ0ZZ?oc=5",
+     "outlet": "1News",
+     "title": "How a self-help tool was 'weaponised' in Woolworths hack",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUdhYzA3NzI5eTkzVVFibHdSWWJnQjlDdU9pZGlVUVlkM09Gb0FXSkxGak5EVHdpMThUYXJyV0thdzkxbFA3Yld5d0pBcmJuSmpQWm9PRUdMaDNRelFWNWFRbVFIdTFwWXdaNlJkRk9MY0VlSmtCNXlOY05WUHE1YzQ1NWpuUQ?oc=5",
+     "outlet": "AFP.com",
+     "title": "Australia's Woolworths warns of more gaps on shelves after hack",
+     "date": "2026-12-17",
+     "primary": false,
+     "note": "Hack has led Woolworths to warn of further shelf gaps"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTI3cE9sa3dvU3VzTU5FMlNJNTBBQjJkdm40aVlCYVZfMXJ1ZDBqSzlCa1NwMG1ObzNobTZ5YWVfR0hlQ3g2eFAxa05JdTRHOTRqRVY1bHJYV241bjFhQm82Zy1nYXpkRGdHSjVRVlJ1VHlvNWlCOHkxbUJfYlpEbGxEaE01NF9rVU5OZ1E0aWtRNlFQXzd5ZTlEMWNlbjNBbkoyRnpZdDY0X3p4RE9GV2YzaGNVYndN?oc=5",
+     "outlet": "AFR",
+     "title": "Burke warns of stretched supply lines amid Woolworths hack crisis",
+     "date": "2026-12-17",
+     "primary": false,
+     "note": "Reported hack crisis at Woolworths; supply line strain flagged by Burke"
     }
    ],
    "milestones": [
@@ -10695,6 +10860,14 @@
      "title": "Coles hit by cyber incident, Woolworths shoppers say their gift cards vanished. What’s going on?",
      "date": "2026-11-17",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLV91SEs1emk2eDZaWmxZX3dGclhmSnIxUFhTODBmdkd4T0d4RUdGenBvcnloV1pIY0ZjSkRyMnphUk9OMjJISUdfY1hQRlo5N3lzdURrNk0wWnJHSTRKM1NIYlhuVUFUMFRtWVFOaXRPMzJlTnpiOWRKdGVwVnlWcXhzeXBmLWtXQ3g0M3NGMG1ReW5wY2prR2pMS1FSTjN3dlk4aHJn?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Australia's first known AI-assisted hack hit Coles harder than reported",
+     "date": "2026-12-17",
+     "primary": false,
+     "note": "Reported as Australia's first known AI-assisted hack; impact greater than first reported."
     }
    ],
    "milestones": [
