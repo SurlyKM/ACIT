@@ -1643,5 +1643,54 @@
   "rule": "skip pattern 'how to'",
   "title": "Last-Minute Christmas Shopping Scams: How to Spot an AI-Built Fake Store Before You Pay",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeG5Ka1hCN0F4Ujc5V29YSHI0b3c5d1pyS01PZU9kWTJERFB2MGRPVG5taEtzQ3pSbVc3X2RYbnFkeHo4ZjZtWE1GaHJtYmFDY3J0Ty1iVmYyeWl1SGRpU3RfSURNTjhPRXpZcW9EVjRNNkRwMS1QLTJiY0xHazk1SVkyRkJodkVnM3dV?oc=5"
+ },
+ {
+  "date": "2026-12-18",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Fears AI will crack encryption prompts urgent warning from Microsoft",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNV9fLWdYVm40SFpFazhORmo4SDl3ODZIcno2MmhCVjQ4RGpZZEFuRUVHcEYweXlQc21KM05FTktVcW1Bd28tR3dYc2kzVGo0clJ1a0FmQUNNaDhTVTFQajRoei1KUTVSc1BGanAxRnQ2bmFlZHZmdlN6a0xEbGxuU293SnhSeUpMUTc1VkZObk9SY3BMYlE?oc=5"
+ },
+ {
+  "date": "2026-12-18",
+  "decision": "attach",
+  "rule": "repeat coverage of AMP Bank",
+  "title": "AMP Bank breach puts thousands’ private details at risk",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeTRuWFhlZ1JHZXBGODVXS0M1ZGpUdmU3anZydUp1Ukl0SW1LZXNtVnpPVHdTaWs4QjVpVWpiVWxCaVhCck1fX2JCY2wyZzZzSkJZRVNwWXQ0RnVzbU1xRnNraE15UmZTTk5BRlZnQzlVZ3liR2RBdVQ4WnNDN0x3eHV5LVpsOHdtVmhuVW1pYlBvRlBfbG5QUzB3cW4zQUVuaUFVSEotSy1kSEpCNEtXVzVkVHl0SUdtTHBNbTZSdG9zLXI5NmxlNFV6d1kzZWVjb2R6QkowdHNmNzN5QTV0QTRQNXJ3clVZUEVMU05n0gHzAUFVX3lxTE1Ic3NDMGg0VDJFNktlV3RtODN2N3FBV2JHTzFFNVdhdjVBanBHbmVGampFMU5FYUI1WkQtaGcwdmdGWHpoRndRUGF0U2RKVzV2YXl5ZDdNWmQ0Vkg0RUkwUUxxM25RTHoxb3lONlEwNkpaTWVQellfV01CalBHT2JBTS1Od2NWSEtFNmc0UzFxcm5wWklwSUhxbWwwWERhZVNPYVZZSUNNMlozWUtha1ZpLUhTb3BQcUVaZl81d0ttRWFGb2xSR2ZWY0VuM2xsTEVuXzJEVlNldlNQTVFDdTZCZWI3VmtyU1ZPei1aQUlKdVJ4TQ?oc=5"
+ },
+ {
+  "date": "2026-12-18",
+  "decision": "attach",
+  "rule": "repeat coverage of Yotpo",
+  "title": "Kmart Warns Customers of Data Breach Through Yotpo",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iUjNEUUcxTms0NkRJNllZd1ZtdXoxcm9ZS1oxcUF1RDBWbFdhU3B2VS0zanRTdzJlRVZ5V1VKTW50SUEyd2RTZTRZbG9mc0FjVDg5dXVNRFJ6UTdBRVZQcm9PWGw1WGs?oc=5"
+ },
+ {
+  "date": "2026-12-18",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Small Caps Wrap: ASX Small caps makes strong gains during the week",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaHE5WF95ZU5SUXZ2X1pXZG8xblZIcFhPMUUtRkFXN1hvME9KUC16ak1GdElxU284ajZFNmE4Q1o0TnNyREdEdXRXekkyTlRvZG94YTlkUjF5RmtmWnM3RlNRZjJRV2Z2WDU1S1lFVmhxNkJwWnhDUkNvcHJsZ0lSeHJ5VXFzUzRXVkJCN3ZfZHJMMDJNZHU4eHRBV0dnV3NPRzA0clRudU1KSVZ2WkNoSnh1Z2lsMmxLalhfWkNrLVFEWm5BV2xXZkcxaFlaZUNER2c?oc=5"
+ },
+ {
+  "date": "2026-12-17",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Why Coles Group (ASX:COL) Now Expects Flat First-Half Supermarkets EBIT",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWFJqbnBHUlZhSldRNDNRZXRDSGxRc256ZEdnSjAzQUlvdkw3aS1JX1JvSlBnc3E4ejIwcXRwT3BFTnpsbW9HaFp1aEplVk1udG9VX3RBNkQ0QW9wdUFUZ0FnUVBkSDBqakozTS16WHR0ZjlRLTVUaFRsQXZvNlJKbXh5bEV4Y2pCYlNfQUdzSWEwSGhJRWc2T01oZ2ZETTdFX0VEM0NjLVI?oc=5"
+ },
+ {
+  "date": "2026-12-18",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+  "url": "https://therecord.media/italy-social-media-ban-children"
+ },
+ {
+  "date": "2026-12-18",
+  "decision": "attach",
+  "rule": "repeat coverage of AMP Bank",
+  "title": "AMP Bank home loan customers caught in data breach",
+  "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
  }
 ]

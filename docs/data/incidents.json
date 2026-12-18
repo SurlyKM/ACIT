@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T14:35:38+00:00",
+  "updated": "2026-12-18T23:08:16+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,18 +8,18 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 131,
-  "source_count": 954,
+  "incident_count": 132,
+  "source_count": 965,
   "pipeline": {
-   "articles_processed": 1409,
-   "duplicates_skipped": 7851,
-   "prefilter_skipped": 187,
-   "prefilter_attached": 116
+   "articles_processed": 1426,
+   "duplicates_skipped": 8180,
+   "prefilter_skipped": 191,
+   "prefilter_attached": 119
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 284
+    "items": 266
    },
    "ASX announcements": {
     "ok": true,
@@ -27,7 +27,7 @@
    },
    "The Record": {
     "ok": true,
-    "items": 0
+    "items": 1
    },
    "BleepingComputer": {
     "ok": true,
@@ -38,12 +38,12 @@
     "items": 0
    },
    "iTnews": {
-    "ok": false,
-    "error": "HTTPSConnectionPool(host='www.itnews.com.au', port=443): Max retries exceeded with url: /RSS/rss.ashx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.itnews.com.au', port=443) at 0x7fdb69cfd"
+    "ok": true,
+    "items": 20
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -495,7 +495,7 @@
    "keys": [
     "amp bank"
    ],
-   "parent_organisation": null,
+   "parent_organisation": "AMP Limited",
    "related_organisations": [],
    "third_parties": [],
    "sector": "Finance",
@@ -550,6 +550,93 @@
      "date": "2026-12-18",
      "primary": false,
      "note": "AMP Bank disclosed a data breach; no further details given."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeTRuWFhlZ1JHZXBGODVXS0M1ZGpUdmU3anZydUp1Ukl0SW1LZXNtVnpPVHdTaWs4QjVpVWpiVWxCaVhCck1fX2JCY2wyZzZzSkJZRVNwWXQ0RnVzbU1xRnNraE15UmZTTk5BRlZnQzlVZ3liR2RBdVQ4WnNDN0x3eHV5LVpsOHdtVmhuVW1pYlBvRlBfbG5QUzB3cW4zQUVuaUFVSEotSy1kSEpCNEtXVzVkVHl0SUdtTHBNbTZSdG9zLXI5NmxlNFV6d1kzZWVjb2R6QkowdHNmNzN5QTV0QTRQNXJ3clVZUEVMU05n0gHzAUFVX3lxTE1Ic3NDMGg0VDJFNktlV3RtODN2N3FBV2JHTzFFNVdhdjVBanBHbmVGampFMU5FYUI1WkQtaGcwdmdGWHpoRndRUGF0U2RKVzV2YXl5ZDdNWmQ0Vkg0RUkwUUxxM25RTHoxb3lONlEwNkpaTWVQellfV01CalBHT2JBTS1Od2NWSEtFNmc0UzFxcm5wWklwSUhxbWwwWERhZVNPYVZZSUNNMlozWUtha1ZpLUhTb3BQcUVaZl81d0ttRWFGb2xSR2ZWY0VuM2xsTEVuXzJEVlNldlNQTVFDdTZCZWI3VmtyU1ZPei1aQUlKdVJ4TQ?oc=5",
+     "outlet": "News24",
+     "title": "AMP Bank breach puts thousands’ private details at risk",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+     "outlet": "iTnews",
+     "title": "AMP Bank home loan customers caught in data breach",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRjZtLTNTcDFYbXFMMmhjWk03OXVLWGhnT3RYaEFaS0FPaENqSnc0MGZRR0xyRHVGVHMxQkRsNFN4VjcxTTF6cGZkb0JLNzNjU0hSeHhXYUJxOEJfTEd1a3JmMEJhOW9lQUhJeFB1S3VRb0J2UFRJQmROQUtRVmQycnVZRmZnZklNUVJmdGdGdDRkS2NnWnc3TmVlUjhEb2FNMS1jZjJWbjVJeDZCZTN1Y1RVOEo3MlpQSkVPX3JjcDl6cmx1eTNN?oc=5",
+     "outlet": "Australian Cyber Security Magazine",
+     "title": "AMP Bank confirms cyber breach exposing personal data of nearly 5,000 individuals",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Headline says the bank confirmed a breach exposing nearly 5,000 people's data."
+    }
+   ]
+  },
+  {
+   "id": "kmart-2026-12-18",
+   "organisation": "Kmart",
+   "keys": [
+    "kmart"
+   ],
+   "parent_organisation": "Wesfarmers",
+   "related_organisations": [],
+   "third_parties": [
+    "Unnamed supplier"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Data breach",
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-18",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Kmart, a Wesfarmers-owned retailer, apologised to customers after a breach exposed their personal data. Further details were not available.",
+   "summary_from_primary": true,
+   "milestones": [
+    {
+     "date": "2026-12-18",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaERpeU5vcEE4VjZhbUlfNTJ2RU1fUXRYOFBXOF9HVnRWWG9SUjJLSktROXNUb2ZBazlNaThBUE9aUk1lYkFENUxBSDQ4YzZMWkZhb0lhYm1VLXZRd0o5ZXVOby02eXNhUU5waEMzLWxDVi03ZXJnN1RCbmVCNlZmSGRqSG9iNDRjM2J5eW85Tkc3ci16bGxiOXF5Um5OMjJ3c2s5b0J6R1NPTGstanRvYzV2TG83cEVFOEk3ZllTQUlWWW41QWh1eF9wQlMxZ1AtUXhXaXkzZGJ2eHpPZTFyM0JYLVJfamg2WHVma2dMV3RaY3l5aXMyYTN2QS0zZUhnMWJHSi05b0l6X1VYLTE0NFgxVVhmUHNwY0liUi0wRkoxUW_SAagCQVVfeXFMT3ZpN2RNLXpjbUp4LU04QzZWSFVFR1BxVVpudnZ4cmNOZjQ5MTREclpyaXVwWW8tQm1iR01XT3JreEpoLThxeWhNazVhS2lPck9ZVmpKNFdLaXpwb2dvZmZKQUxDTWp5a0JNWVBiQUQ2TUNuWk45c2FkWGo1N3ZZTmU0THN3bXRjVDVRcW9HZWFSYjllMkM3d1JyazRnTF9sNDJHdlFESmZNaXRCQy10MGMyeHVMX0lKeC1FNUdIZlM2MF94bjdTLTF2VUZuNWk5cXJjZVpKZ3pjSHB2WGJFS09aS0s3YXRuX25NY2xLUjFGYlJVbWw5b3NzSEh4Q3Y1Q08zUFNiVXppaFB6cVpLaENNeUhpRUFNSWpXejRTMDV2LTdLM1dUcnc?oc=5",
+     "outlet": "News24",
+     "title": "‘We are sorry’: Kmart’s late-night apology after customer data breach",
+     "date": "2026-12-18",
+     "primary": true,
+     "note": "Kmart apologised to customers over a customer data breach."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
+     "outlet": "7NEWS",
+     "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Kmart named as an Australian retailer exposed in a global Yotpo supplier hack"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYWpFY2Fod0c3WXRCeDVLRzdrOEhvX2pxakh5RkxrbG9rYXRtVXpBMm5YOHEyZUlOcHZ1MzBrLXJES2tMM282Nng4WEx1QkhpZkFfOV9vRldMZzVHSmE1OGY2SzRYay00SjZyb0xRXzFKOUMxc2Ribm4ydTQ?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Kmart becomes latest to reveal customer data breach via third party",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Headline only; Kmart disclosed a customer data breach via a third party."
     }
    ]
   },
@@ -850,6 +937,13 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGlzTGY0bkt0dUxvd093Wk5rYUlxOVA4RDNGbUVGeFc1NzVoa2tRWndOSjVyS2x0R3ZFMmdwNUsxUWFOQ1Y5aFkwZGw5eVY3a0pXOGhqRDZka3Nwd2tIYnZPZy1nWDMta0FfUk8wcTdQZDFJM2ZjOWViMkZvVVREaWF0UWg4aDlQLU1HVDU2LVNCY3FrRm0zRlUtb1U3Tk5OT3hvb3RqcTlJNTFJaW8wSXUxU280UWU4Nnl3M0h3cw?oc=5",
      "outlet": "Nacionale",
      "title": "Was Bonds hacked? Customer names, emails and phone numbers exposed through Yotpo, not Bonds' own systems",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iUjNEUUcxTms0NkRJNllZd1ZtdXoxcm9ZS1oxcUF1RDBWbFdhU3B2VS0zanRTdzJlRVZ5V1VKTW50SUEyd2RTZTRZbG9mc0FjVDg5dXVNRFJ6UTdBRVZQcm9PWGw1WGs?oc=5",
+     "outlet": "www.suaralandak.co.id",
+     "title": "Kmart Warns Customers of Data Breach Through Yotpo",
      "date": "2026-12-18",
      "primary": false
     }
@@ -9641,6 +9735,38 @@
      "date": "2026-12-18",
      "primary": false,
      "note": "Latest update on a Woolworths cyber-attack, with a Christmas trading focus"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObG5EdDgxQWNCYTNxSHltTmo4THFiY2RiS25lRWx2blZsVVZVem94M2JOSXBNb0ZhT2NLV1hkbUVrSUFldDFBV0E5WGVERzh6alhPYk5VeVN2Nms1RlNHSnZLRU5vNnVuTmNQUlhBSlhsVGo3QnZyVE5sTGdKNVgyb1l3?oc=5",
+     "outlet": "tandoorikitchen.com.au",
+     "title": "Coles Online Delivery Demand Surges Following Woolworths Data Breach",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Reported breach; Coles online delivery demand reportedly surged as a result"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeTFFdGMzZW51Rno3ZUsyYjNnYnRDSHZ3OWxRazJvM0c5QVRnTTZBZ1V1akpXbDFFUE5jaTh2XzhaQ29kUmw0TTdlM0NXai1IVF95RXMwSGdpQy1wRUMwRHNKNy16c2hmaUg1Mnpnc1Rtb29yeldMbDg5OWptMl80UWRDQzRFMEppV1BOUmxvMk53ektHX1MyeHhxTkFHODZRdkNxdW1qTktCOVAwVXNJ?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Headline only: Woolworths cyber attack referenced; charities report donation surge."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUxqY05OVGpGNGxzMnQ0eVU5TFY5ZnZsX0RwaW9DbVZRSTFVa0tSSjdSMmhKMFlNVnFKZDlxaVpFeDk1eDBqczN4REZkYUpUdXBhaF9Lejk3SmV5R0xkMjdQSm9qaXRTeXVNY0pUa1BZN2xDNDFLZjdyNkJHOFFsUmlybnJTV2kyblkxM3dyZkQ2TXpSTWYtd29EeFh6YTBncFM4VmNnbURCcm5leHRid0hvaw?oc=5",
+     "outlet": "RNZ",
+     "title": "New Zealand customer data may be exposed in Woolworths hack after all",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "New Zealand customer data may be exposed; earlier position reportedly reversed"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONGxwMzdrNHBoYnlobjNZRzd2ZkMyUW16M3l1X29uNjRVRjZ6WkVvWXdHd0w3NmtPcGFvNGtxOUR6WUhkTlVmUmphVF9wQzJQQV9idUtrOGFqeFFJcEhVVm5qUk51VDFiUFBDd1pvLWJ1VU16bVFVdGZPOXQwVzdEeTR6T2dJVEM1a0RMRkxxcGM0MTROUTAwTmUzREYySzRaeVM2NnBVZ3N5V3Qwb0pNc1A2UXBWd0Rua0tfSm5PQzV4WkZXd2gtaUctZXp4NnRFaElaOEx5TQ?oc=5",
+     "outlet": "The Union Star",
+     "title": "Coles Urges Australians to Finish Christmas Shopping by Monday as Woolworths Cyber-Attack Strains Supply Lines",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Cyber-attack reported to be straining supply lines ahead of Christmas"
     }
    ],
    "milestones": [
@@ -9737,6 +9863,10 @@
     {
      "organisation": "Farmer suppliers (unnamed)",
      "impact": "Hurt by cyber attacks; Labor urges Woolworths to support them"
+    },
+    {
+     "organisation": "Coles Group",
+     "impact": "Urged shoppers to finish Christmas shopping by Monday"
     }
    ],
    "status": "confirmed"
