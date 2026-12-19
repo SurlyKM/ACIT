@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T13:46:19+00:00",
+  "updated": "2026-12-19T22:35:34+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -9,17 +9,17 @@
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
   "incident_count": 136,
-  "source_count": 1003,
+  "source_count": 1008,
   "pipeline": {
-   "articles_processed": 1472,
-   "duplicates_skipped": 8444,
-   "prefilter_skipped": 201,
-   "prefilter_attached": 126
+   "articles_processed": 1489,
+   "duplicates_skipped": 8713,
+   "prefilter_skipped": 204,
+   "prefilter_attached": 128
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 239
+    "items": 223
    },
    "ASX announcements": {
     "ok": true,
@@ -38,12 +38,12 @@
     "items": 0
    },
    "iTnews": {
-    "ok": true,
-    "items": 20
+    "ok": false,
+    "error": "HTTPSConnectionPool(host='www.itnews.com.au', port=443): Max retries exceeded with url: /RSS/rss.ashx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.itnews.com.au', port=443) at 0x7fab37da3"
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -89,6 +89,10 @@
     {
      "date": "2026-12-19",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-19",
+     "label": "Reported"
     }
    ],
    "status": "confirmed",
@@ -166,6 +170,14 @@
      "date": "2026-12-19",
      "primary": false,
      "note": "Headline says Aldi admitted a security incident; no details in text."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdHc4LWdmbVFkREtadVFqRWlOTS1zaWoxMU1hODNSdTZJalRodThESnQyRmwxRG1IUmVodEpERHk1VEplVjhNdWFCR095SXV1d3FOaUZncGtFLTNoQTc4RHAtbGw1OUE3RHgyUktkMUt1aFF0Q24waUs4ZzUzcVdRNHZpSlhpeXVObHdpSWdubDZMZw?oc=5",
+     "outlet": "International Business Times Australia",
+     "title": "Aldi Hit By Security Incident Hours After Kmart Breach As Australian Retail Cyber Crisis Deepens At Christmas",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Reported security incident at Aldi, hours after a Kmart breach; cause unclear."
     }
    ]
   },
@@ -713,7 +725,8 @@
    "id": "kmart-2026-12-18",
    "organisation": "Kmart",
    "keys": [
-    "kmart"
+    "kmart",
+    "kmart australia"
    ],
    "parent_organisation": "Wesfarmers",
    "related_organisations": [],
@@ -728,11 +741,13 @@
     "Third party",
     "Unauthorised access"
    ],
-   "data_types": [],
+   "data_types": [
+    "other"
+   ],
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -886,6 +901,29 @@
      "date": "2026-12-19",
      "primary": false,
      "note": "Headline reports Kmart hit by a string of cyber attacks; no details given."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdzJXWVh0WHI0Y3hmc1gyZURvWmU1UWVsOWRITkVNLU1uUnFoSnFpeFE1TGh3aERBYkVqLTNtR0p4dFVDWUdzZ0NfUWVCSFEtUFktWS1MaUZKSTRQTHV6NFJoeWJJWFBJQzVGOG5CbGQxam12MnlxZ0w4ZGtkWGU5ZDk1R2YzbGc1c0x6NlpycTJpZ2RlY1dxSVpNYXdZVkwtVXI1SmY2c2QyZjdVRXY4bUIzQ3VlamRiZWVzMjZ6YUd6TjlVZnJPZERFeW9jNUJybmREb0I4TkJVMFAzXzJQNG1rOA?oc=5",
+     "outlet": "BBN Times",
+     "title": "Kmart and Aldi Cyber Incidents: How a Third-Party Breach and a Supplier Hack Exposed Australia’s Retail Blind Spot",
+     "date": "2026-12-19",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak1JNjQtX0tiM0ZUNWRKa2s4b2N3aHp6SGdWWGZJbjloNXJ2TEEwZzlWYU9BM1dNb2phQ2tvMGpRdHdfOXhxMkFITXNkcGlwTVZsQ192RkNaZzhoVXkwOWR1eEtTc1N2bUtuWlI0bm5oQXRmYndiZjR0OGwxeW1PM2RSUVhTMlI3YWhIRmVPd3JlZ3hiM2RqX3lRc2tFZ1VyTkF6ZFpyNE5wNDg?oc=5",
+     "outlet": "Beinsure",
+     "title": "Kmart Yotpo data breach exposes customer details amid cyber attacks in Australia",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Customer details exposed through a Yotpo data breach; headline-only report"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYWp6a0JrSGhQaDd3R0YxdUVBT2ZEcVk1eHdla2lWT3BOdXNMdG5wMHN4Qm1aY29ub2FxYXd5NGstRmw3bVBBQi1BMGtWQjZVYnJKUjN3LWZGXzgtQ0toNktIdUVWenctLXZ0NEw0ZHd5dnpTZk02OEhjVUtyT3ZSdEpvWEZXeGdGd2xLS2lYN3YtelYtX2pNa09Tek9JYXBKV2hNY0UtOUtKQWRJMkZ3Z2JRVjRCbjBjUkFkelZCRQ?oc=5",
+     "outlet": "NewsAffinity",
+     "title": "Kmart Australia Confirms Customer Information Accessed in Yotpo Third-Party Cybersecurity Breach",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Kmart confirmed customer information was accessed via Yotpo breach"
     }
    ]
   },
@@ -1216,6 +1254,13 @@
      "date": "2026-12-18",
      "primary": false,
      "note": "Bonds, David Jones and Kathmandu emailing customers about the Yotpo breach"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDRUYlJpN2h6cTdmT1lMMGpDVmlJMXc4Z01RVE9lTDNGMkJ1R0gzV2xsYnh2OWc5MkhlVDFFZWR1Q3JPSHcwWTN5bnBGOU8zYWJIanZXYk0wVzlWRXZvc3RoSnFTVVFLd1IxcW9SeGM4TTNjVUgtZmFCMklHLUJad0poQ09nenVPV0hRd0N2dGk4cm9qenlqSnJB?oc=5",
+     "outlet": "Beinsure",
+     "title": "Yotpo data breach hits Liverpool FC, Wimbledon, Lewin, Ann Summers and Simba",
+     "date": "2026-12-18",
+     "primary": false
     },
     {
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0Q3TmRzREY1bkRRVGR5NGE5NEJKXzlIa1RUQUdiMmN1QXBYSE55NU5vQk1SczJIZDBKSmNBRXo5NWlCazRsaUJfSWhESVY3bGpiX0VHNW5IUHdPdTMxNHRFdW1yRXlkR0E3RGJSMFFtTTRLcFV3MU1WVEh0UTg0OHBKSGtCS3loNlRqRXZfZkZXcGFsdXhTcTZ3ZVA?oc=5",
