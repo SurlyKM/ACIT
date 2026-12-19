@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T23:08:16+00:00",
+  "updated": "2026-12-19T13:46:19+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,18 +8,18 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 132,
-  "source_count": 965,
+  "incident_count": 136,
+  "source_count": 1003,
   "pipeline": {
-   "articles_processed": 1426,
-   "duplicates_skipped": 8180,
-   "prefilter_skipped": 191,
-   "prefilter_attached": 119
+   "articles_processed": 1472,
+   "duplicates_skipped": 8444,
+   "prefilter_skipped": 201,
+   "prefilter_attached": 126
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 266
+    "items": 239
    },
    "ASX announcements": {
     "ok": true,
@@ -43,11 +43,11 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 0
+    "items": 1
    },
    "Ironsights breach feed": {
     "ok": true,
-    "items": 60
+    "items": 61
    },
    "Bright Defense list": {
     "ok": true,
@@ -57,6 +57,191 @@
   "note": "Facts extracted automatically from public reporting. Check the linked sources."
  },
  "incidents": [
+  {
+   "id": "aldi-2026-12-19",
+   "organisation": "Aldi",
+   "keys": [
+    "aldi"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Unnamed supplier"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-19",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Aldi was hit by a cyber incident, which it described as a security incident.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-19",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-19",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBreTdwbk5QcVFfbDdSMnFpTDRCQi1rb2pHaVAxMUpjRFBYR2JjQzhOZnBjQkc1dmM5S3NrcUczc0pSM21EN1R3SEh1eWdIeGFBOG85R29JenEwajhGTzBIUlk2eG9tMmVOazNrV3Zn?oc=5",
+     "outlet": "Rampart",
+     "title": "Aldi hit by cyber 'security incident'",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Headline only; Aldi described the event as a 'security incident'."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1AxckIwN1ZVRFQ5dDZLc2tuTGV6bVpNTVF6cXdTNGNETE4tNVh4VnRTTlJvZmRTcmUtOVlTMkNkSFpKVkV2cXBVRjUxbjc1YVZzeVVCZWdyT3U4TzhXWUhObjhRUnZneURVWnJDOEhkYk1JN3BrcDV0Q0d0ekhjYXlhNklxaVpJLTJKVXJNb0JudU1fMFJyaUdjQWhqSkRXMWhlM3RVTlFSUEl1emc1YS1OWDRFMkk?oc=5",
+     "outlet": "SMH.com.au",
+     "title": "Aldi struck by ‘security incident’ hours after Kmart cyber attack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Reported security incident hours after a Kmart cyber attack; nature unconfirmed"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUVxT1MwbzdpcWJnQzd5TGFVU2Y4QnVhSDNoaC1ESV8xeE10aUQ0cGRqdHdFRFJGR2V0bXl3bV9nRVZfVDdkSTlyUC1qRzlVM3dMTWROeVBvRGF4STB2cjJCRFRqeG9Mbk1ZZGlrdXJWMDVpR1g0bVhtQ2JTVk1ocTlLMmNRVzZxdzh0clVhQ0xyZGhZT2k0X2VfWXdwdw?oc=5",
+     "outlet": "CNA",
+     "title": "Grocery chain Aldi suffers cybersecurity incident in Australia",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Headline only; reports a cybersecurity incident at Aldi in Australia."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamI2NkdMaEtRMTlFaUl0bENDZ0pRVkp2OVJiWFdqZ0RPYmc4bVlNX0ZLR3BwVWtTVG5rY25CM0dGRXoyQ1lSaHRhejV3VWl4NFhNTU1HTUMxMzB2clJUcjBDbWktRUZKeTZPTkR0ZWx4dnBvRmR0SkZIcnM3bW15VVF4bTVHZWhUM3VfeTlhUkdySTlobEl2cnN4dDNCdFV1a3dFbWhEcGZ6N3ZLUWc?oc=5",
+     "outlet": "Bloomberg",
+     "title": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Aldi says Australian systems were affected by a security incident; no details given."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlY1RGlhZkRabWtGNGowa0tJQ0E1MDVrUHJwOGFwSVBDRVlxRmctck5KaU5IdFFidDBMaHZhSW5wTHJQNnYzRG9QUGdQZHVsOEQ4RVY0Qk54RGxITnVZWjJwai1acVFvSDRpdnY2NmhvVlhqQWFpalp4clZuVHhDQ0tXQ1dJYWVNRzZkNWNLUzk2NllTaGVEU1ZUOG9WYlVVMkc0?oc=5",
+     "outlet": "The Canberra Times",
+     "title": "Aldi reveals supplier system 'incident' amid Kmart hack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Supplier system incident reported; only the headline was available."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaldRV2VaWWthcUV1aUozVVVFYXpreURKY2h2X3hSVUR2UFB3aThqZkVIMGdtYWxkX3EzcmRDTFJySDdhRFM5Z3NUUXAzX09ZdGZVWFFaRGEyQ2NrWHpHdFVfLVRUdGZaQ0ZhMWlOUHFuaGhoSjZGSi1RY2M0X1d0N2VZNXgtWFc5d0c3YldXSEh1aVdFMFVWSDd6MkNfbXBOdWRwd1lWeE9jX1QyeTEyWnZIUWlwdkhiM1ZF0gHAAUFVX3lxTE9BOGVBMzc4V1VLOE1XUUJOMnBYeUpoNDdiS0xCbWVNVERYU0QxUFd4c3VjLS1rSWRyZDlhZF9VazZwWWw5SzZmUzI5OGs0WWZPcFNIWE1ucm5uTUE4YjdZbkp5MnJNdU5JOXBmQVA5MVlzb2RTZzEyU3hORkRycVh5OU85Rk43a3JDV21BQW5ZU0I2S2lEcktKcVVuSjBtN0g5M01WOE51TmRNODFxU0NEMHU5REpHbTJYQUZCWGJTcQ?oc=5",
+     "outlet": "CNBC TV18",
+     "title": "Grocery chain Aldi hit by cyber incident amid spate of attacks in Australia",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Reported cyber incident at Aldi amid wider attacks on Australian organisations."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFVyckhfVU9FWl9pOWpoaVhONEkyLTMzenNHaVFEb1pxQk1wRGc5N0J4SGlvdnhsTmFqcjBzVko3MnZzZzAxa1lLbFRnNndPdEZ3dW95RDE5YVJadVowSFd5THgtVFNOWVhqc1pTRXBBVFZiQXo4Q0xFbzdoNnlMVl9fY3NLdFEtNHR4S0M0TUNMY3VMVFg5SGpaUVEyT0tFNVZBZE5hcmpsbXN3ZG01Nm93?oc=5",
+     "outlet": "Startup Fortune",
+     "title": "Aldi confirms a security incident hit its internal and supplier systems in Australia",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Confirmed security incident hit internal and supplier systems; no further details."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWXpPUnJvNTJhakplV29Ed2FCYkUxRTlibFpaY3dTVGZDcFo0WU1TbE5HVUFTLXNPbWhIcW1lOTBHRTA3MFp2NnJPbHUxMm1YZHowQnBsY0xRMDlNa2JBWlpHSy1fbGFTOGhBS05pMVlLN3VyMTJhQXQxdVlQVWx5SWQyZkJHLWp6dG4wZUJQTHFjZVotbnRZOTZscmV5eU1faFdEbGRBMDRvUzVTRUdBc2g2ZXRFSS1uRDc4SVZWdw?oc=5",
+     "outlet": "TradingView",
+     "title": "Aldi Reports Security Incident Affecting Australian Systems",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Security incident reported affecting Aldi systems in Australia; no further detail"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS3pGaFRBU0Noamk5N29TWHNjWnppaUVsMk9EbVRHeHlkUlhxTGY2N3hLZWlWMWhGZGcwZl9jNjVoSEFjWGhmZnV1bG1NSUY5dXZwSS16YUlpQVhGckUzUG1MX3BoSE5HMU9ycU5ad3pSbWdLdDJTNzJDemczUUVVamJINEEzRXphRW5vWXc1MFcxYmV6WDlNc29oVkIxcVcyUW9GQkxjdWhkUmx6V2ttVnZHR1ktcldVZ2d5MFZ0LUphM3dxd1RjeUFMVGR1Y3R1MHk0WW02LTlrVHFoN1pRY2RmM2w4TVRBYTAteHYydE8xcG8?oc=5",
+     "outlet": "The Australian",
+     "title": "Aldi admits ‘security incident’ hours after Kmart hit by cyber attack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Headline says Aldi admitted a security incident; no details in text."
+    }
+   ]
+  },
+  {
+   "id": "golf-australia-2026-12-19",
+   "organisation": "Golf Australia",
+   "keys": [
+    "golf australia"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Not-for-profit",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-19",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Golf Australia has been reported as the latest Australian organisation hit by a cyber hack.",
+   "summary_from_primary": false,
+   "milestones": [],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-19",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeVFzTVZja3JvVnRMSkJsWTFoRm9hQmpmcjVuN1BvMFowemt2ZmdFdWFCUlpuNXVlUDV0cFB0Y3FNQ3A5LWotWExQVXZscGN3eFlPZVRQbTZndlBfaUFtTXBXVzdXeWtXdUlNbkllWWhLby1sdGtQMjJMSExLdXJicE4zYW1wTkVDTzNHZWF4U2lSZkJVdmQ1TUl1eTVZZUxEMVRyNTNnZHhYcVF2MFRCck5jcDJjLXhnSEowR3hFeHZHVkdYeTZ0a0tKQl9pRm82U3UtMmM3bUxDZHZkaFNtQmdfN1BPLU5DcVJxdW5oNG1MZnNwQXVXTkxrbHhLOGFoeUExYms4LXRLZHIyR2JWdlRB?oc=5",
+     "outlet": "Herald Sun",
+     "title": "Golf Australia latest victim of Australia’s cyber hacking crisis",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Reported as a cyber hacking victim; no attack details given."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWnh1TVdWY3g0STVCUVQ4WjNGdjRjb3ZHY3E3V0pPZGpnMUl2LXB5OTVkV0tRdkNLazhHRUl5Y25XNjNoS3BsSTZBMHNnR0FEYll4OUpadlFzLTE2dk4wWG12QXp6TmVBclNfX2RBSmJFUnNHX2x4cEtCcmt4UUJvdW40ZFdLSXBsbmR5NE14bHdJbWpGTlQ4ak9sY05mM0kxRW5BN2IzTEw2ZEk1akVYSC1wZnJTWkpWZzg0ZGxHeF9iMG5td3FKSzZYQjgwMlNsRWFMZUhZTmktbHA4ZEQwbzRB0gHnAUFVX3lxTE51OXl3cm5seTZObmxzOXhrTkhSbFNMNlhuZU45Q2dGWU9HY2RJQUdfLVE5YThGZGROVDZZXzYwZWttZjFtQV9mcHBiNlVNVzJwWUN3LXlGUVBNRW5aVGp1RGVnZlBrdUFPaVFrWEF5QjQ5ZjVZR2hBTnRIYmROZjR3Nkk3OHNsNUhOWnpCYlJaOUZBUVRaeVBhRVgtc0x3M1duMDBiQmNfUEpOdmdfT040OVc5N3JrNkVWUzhnUjREQ21BTGRBeHNiMTVBM29NTzNybHh0R05ieFdXbWdib0preHQtRS0tOA?oc=5",
+     "outlet": "The West Australian",
+     "title": "Golf Australia the latest target for spate of cyber hacks, with scoring and handicapping system impacted",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Scoring and handicapping system affected in a cyber hack; part of a wider spate."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnIzeFJDQ25vODdMTXZBT3lYdFkyQU5jYlRrd1FIc00wTDZZY3FFV1Qtd3BlcXZNTWNjS3RPWi00bUpJTE9QVnF0WFFnTERhWkhTRVlSS0t0WERDLXB2RC1NcjNJWERUY0hCLUZuUXFYaE1Tc3pvaV9RcmJxTUE4Y1JqS0F1SzBkN2Y3Qm1FcGxXU0VuLWE4ZFFmS1EzU0xvbTdHVkhQWTZOWDIyTU9BS1dmN3c3dWVUblpxOUlGbnFZQ3dKZURZOGdZX3ZaNnB0UmRqbW9GWF9vUQ?oc=5",
+     "outlet": "Australian Golf Digest",
+     "title": "Golf Australia security incident: Clubs urged to change passwords as handicapping disruption continues",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Security incident disrupting handicapping; clubs urged to change passwords."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcVpZakhEQlZ2anMtNHJ3MmhFSlJvZHFZQ1lGVi1XS0owUG5WVXRnbk9kamE4ZkZuMUI4N1J4SXM5RjNnbEctZ0VoUWcwem5xWHpBNXJ6aHlhY1hRdGsyc1pva0RPWm51RlRGcHB3MlVnVUwtR0RqeDBxdHo5NTlId2EwOUhzVk1ZYURhM3FOa1FoLXhXSE9OeU1zYTI2S2lKazY1T0hNb2hqTFNmSnpTUw?oc=5",
+     "outlet": "Nacionale",
+     "title": "Was Golf Australia hacked? Handicap scores from club software are on hold after 'unauthorised activity'",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Handicap scores on hold after unauthorised activity; hacking not yet confirmed."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnV3WkthQnRWekloQWN3X3JvUWgwSHd3eWx0bGxlU3ExbEphR2J6S3hVLS1lN0xHVmU4aVJPTXJfR0N2OFNReUtmNTVoR0xHQTM1Wi1LV1o4UXE4TUd0M3h6aUhXamQxWkhaQUpuUF9SYl82SXJmdDJuRmhCQ1Z1NTNobFZSMlF5dE92WC0ydFJjRFBtUi11ZlNiRlk?oc=5",
+     "outlet": "The Sporting Base",
+     "title": "Golf Australia Security Incident Disrupts Club Handicapping",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Security incident disrupted club handicapping systems; no further details available."
+    }
+   ]
+  },
   {
    "id": "go-to-skincare-2026-12-18",
    "organisation": "Go-To Skincare",
@@ -344,7 +529,15 @@
     "Quad Lock",
     "David Jones",
     "Kathmandu",
-    "Rip Curl"
+    "Rip Curl",
+    "David Jones (Yotpo)",
+    "Selfie Leslie",
+    "LSKD",
+    "Decjuba",
+    "SABA",
+    "Sportscraft",
+    "Antler Australia",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -362,7 +555,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -373,6 +566,10 @@
     {
      "date": "2026-12-18",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Customers told"
     }
    ],
    "status": "confirmed",
@@ -419,77 +616,6 @@
    ]
   },
   {
-   "id": "pushys-2026-12-18",
-   "organisation": "Pushys",
-   "keys": [
-    "pushys"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [
-    "Go-To Skincare",
-    "INDUSTRIE",
-    "Archies Footwear",
-    "Beacon Lighting",
-    "Bonds",
-    "Quad Lock",
-    "David Jones"
-   ],
-   "third_parties": [
-    "Yotpo"
-   ],
-   "sector": "Retail",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Third party"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": null,
-   "summary": "Pushys emailed customers saying it stopped using reviews platform Yotpo before Yotpo's breach. It warned that historic customer data held by Yotpo may have been exposed.",
-   "summary_from_primary": false,
-   "milestones": [
-    {
-     "date": "2026-12-18",
-     "label": "Disclosed"
-    }
-   ],
-   "status": "confirmed",
-   "knock_on": [],
-   "first_seen": "2026-12-18",
-   "sources": [
-    {
-     "url": "https://au.news.yahoo.com/aussie-undies-brand-swept-hacking-011404463.html",
-     "outlet": "au.news.yahoo.com",
-     "title": "Pushys: original source",
-     "date": "2026-12-18",
-     "primary": false
-    },
-    {
-     "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
-     "outlet": "smartcompany.com.au",
-     "title": "Pushys: original source",
-     "date": "2026-12-18",
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": "2026-12-18",
-     "primary": false
-    }
-   ]
-  },
-  {
    "id": "amp-bank-2026-12-18",
    "organisation": "AMP Bank",
    "keys": [
@@ -505,9 +631,9 @@
     "Data breach"
    ],
    "data_types": [
-    "other"
+    "id_documents"
    ],
-   "records_affected": null,
+   "records_affected": 4950,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
    "data_confirmed_taken": null,
@@ -572,6 +698,14 @@
      "date": "2026-12-18",
      "primary": false,
      "note": "Headline says the bank confirmed a breach exposing nearly 5,000 people's data."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9BdEs1Q0VMSTZxT1FwWk9KMUlsSmlsVjdzbW03U1Rzd0pVQ1BFM0x1WVFHcVhqUVUzUlljOUVYTlB4aG53?oc=5",
+     "outlet": "www.mltzm.com",
+     "title": "AMP Bank cyber attack exposes ID documents of nearly 4,950 home loan customers",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Headline reports a cyber attack exposing ID documents of nearly 4,950 home loan customers"
     }
    ]
   },
@@ -584,14 +718,15 @@
    "parent_organisation": "Wesfarmers",
    "related_organisations": [],
    "third_parties": [
-    "Unnamed supplier"
+    "Yotpo"
    ],
    "sector": "Retail",
    "government_level": null,
    "state": "National",
    "attack_types": [
     "Data breach",
-    "Third party"
+    "Third party",
+    "Unauthorised access"
    ],
    "data_types": [],
    "records_affected": null,
@@ -608,10 +743,23 @@
     {
      "date": "2026-12-18",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-19",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-19",
+     "label": "Publicly reported"
     }
    ],
    "status": "confirmed",
-   "knock_on": [],
+   "knock_on": [
+    {
+     "organisation": "Aldi",
+     "impact": "Confirmed a supplier system incident linked to the Kmart attack"
+    }
+   ],
    "first_seen": "2026-12-18",
    "sources": [
     {
@@ -621,6 +769,14 @@
      "date": "2026-12-18",
      "primary": true,
      "note": "Kmart apologised to customers over a customer data breach."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUt4MUFURGExMWhLc3ZLVENtbm1HOUU3d0hBUWl1azhDeUU5amRwQVlzVGdRN0RyUE80eUNHdzU0UWlVSVdvYjN6aWlDQ3pyM3Qycy1XbXoyTk9reXVzZXZTVEwtSEV3R2k1OVVwWDhKS2lwVUNFdl9iZklCQmdUOFpJd2ZINUZnemhXQzZuOTJ0LTRMNjg3MmdvaTRPRnpHV0Fj?oc=5",
+     "outlet": "Daily Voice Of Asia",
+     "title": "Kmart apologises after hackers reach customer data through a vendor",
+     "date": "2026-12-19",
+     "primary": true,
+     "note": "Kmart apologised after hackers reached customer data via a vendor."
     },
     {
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
@@ -637,6 +793,153 @@
      "date": "2026-12-18",
      "primary": false,
      "note": "Headline only; Kmart disclosed a customer data breach via a third party."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSG1YSWhDQnlsSFlPUGQ3TzBBLWx5eFNxSEJhcnd3UlZZVXBpSWdtTFJpaTBybzVxblItcW1GYTBBWkFnbk01S3oxX0w3MmczaEVNS2F0QURVb3QxUzZxSTRGY0phTEY4WGpxSldlbDN5cEtZNUV2RmU2WUtTYVQwcGRKTDlBTmpqcGZoZnlFVTZQYWQ5aUtNLUZNeVl2bGxBOWtIemtR?oc=5",
+     "outlet": "SBS",
+     "title": "Kmart becomes latest retailer to be hit by a cyber attack",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Headline only; method, scope and affected data not specified."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5",
+     "outlet": "Reuters",
+     "title": "Australian retailers Kmart, Aldi disclose cyberattacks",
+     "date": "2026-12-19",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXNqX3VlakRJcy1aaDFhelZsX3JGbG9SVXk1OTJfcGZiQ2tDLV9vaHhEdnRuWVRxS2ZqT0U5WkhPQ3FFVEJOM0xqRXdDdEdSUmo2RVNCVVJKU014Y2dhbXZEZFlIV2hqaU9ycWYyTzNhWVY0LS1tT2VheGhzX25Ha1hIVk9DMUJrd3kzTkFHY2VVVU1leV9qVkJvT0Z2QW1kcnplcExDN0lGV3A4bnRuUERMVVdCZXU3RENXcmRB?oc=5",
+     "outlet": "NewsBytes",
+     "title": "Australian retailers Kmart and Aldi hit by cyberattacks",
+     "date": "2026-12-19",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGNPdlVCS0hWcHRDUjRfaTMyRFhrRTZkZ0hBRHgwb0pfb0h3cFBqTnZ5TmRKYUJCcEV4UlZnR0tReTJHaXV1dGszekJad1A3R1lZUHM1d1EtQjBPa0dXYVZfRWJ0NXB5cmdiM0FaaEU5UHNvQXFSajBsaGNpa1NXbUdkWlFodnplUGpGMw?oc=5",
+     "outlet": "Startup Fortune",
+     "title": "Kmart Australia customer data breach phishing emails",
+     "date": "2026-12-19",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWhJRHpwOWFTRXh3UXl6ZG55cm1FdUlXcVI2U1FKRF9ldGlDVmlVX3pTUW84NmNwZXNoSHotVVM5ckJVT2MwVUVmelpxN1ZrSFotMDhnRGduUjRRY1RkT3JvSFpjTUhGUlZxaEliYU1aQzIzTGZmVExhREFjME0zWk40YnRHT0VxR0lPa0NkOFVwczRjWVdna0V6Y3VlcHBYZFFPYXRWN2JPdWVkNDVCaC1n?oc=5",
+     "outlet": "SBS",
+     "title": "Aldi confirms supplier system incident following Kmart cyberattack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Headline only: Aldi confirmed a supplier system incident after the Kmart cyberattack."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1AxckIwN1ZVRFQ5dDZLc2tuTGV6bVpNTVF6cXdTNGNETE4tNVh4VnRTTlJvZmRTcmUtOVlTMkNkSFpKVkV2cXBVRjUxbjc1YVZzeVVCZWdyT3U4TzhXWUhObjhRUnZneURVWnJDOEhkYk1JN3BrcDV0Q0d0ekhjYXlhNklxaVpJLTJKVXJNb0JudU1fMFJyaUdjQWhqSkRXMWhlM3RVTlFSUEl1emc1YS1OWDRFMkk?oc=5",
+     "outlet": "SMH.com.au",
+     "title": "Aldi struck by ‘security incident’ hours after Kmart cyber attack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Cyber attack reported; only the headline was available"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlY1RGlhZkRabWtGNGowa0tJQ0E1MDVrUHJwOGFwSVBDRVlxRmctck5KaU5IdFFidDBMaHZhSW5wTHJQNnYzRG9QUGdQZHVsOEQ4RVY0Qk54RGxITnVZWjJwai1acVFvSDRpdnY2NmhvVlhqQWFpalp4clZuVHhDQ0tXQ1dJYWVNRzZkNWNLUzk2NllTaGVEU1ZUOG9WYlVVMkc0?oc=5",
+     "outlet": "The Canberra Times",
+     "title": "Aldi reveals supplier system 'incident' amid Kmart hack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Hack reported; no details beyond the headline available."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbXY0QjlOY2hnWTRUZG5CY2xpSV9tcVN5Nzhzdmd2b3lJcFp6UlNNSDZtT21yaHlNUENDN2lwcVM2ZGdVcFJLMUNVUEpwZDJDVUtoemEwOU9XemFfbWRHYVhKSS1jS0NVOEdKMjA0a1FlbGJEZ2JjSUdmeTJfanZaaURBQUg0LTZ0NUlsQVJVc1hJazNIQ3MxOG12RVBHUnUwR0FaSWItS2VXMDF2cklLV1pvOVRXenZyMTlUOXU0d3NtN2ZlUTQ1eG9EZVRQbDE5NzFEekNOVnk5V09Oanc?oc=5",
+     "outlet": "The Australian",
+     "title": "Kmart apologises after partner Yotpo hit by cyber attack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Kmart apologised after supplier Yotpo was hit by a cyber attack."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLTZmSm5yWFFkMmczaUJ2aDlfa21VS3hjTFR6SV95akNLTGFlYUtWRjZwSTAydEtPZUpPR09hSHN5QzFybFRIbUF5WkozcENCNlJXZG5VWDlYZ0U3TkZvYmRQRU5lODc1bXhqenhSX1FqNmFNTExnRm44N1k4WnBLNEtlNE5JTjR4czFWYlJXZzlEZnRjR2QxZzlMMVRDdk95U2FtXzBZRTA0Rkhpd2JMQ254X0k2LWcwUE5JeU02WVZISV9Ic1F0b0lWUQ?oc=5",
+     "outlet": "Free Malaysia Today",
+     "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Kmart apologised to customers affected by a cyberattack; no further details given."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RS3pacE0ySEpBS3o0ZC0tRzFWV1VLVXFodjRpOTU5R1FHMU11WFh4LXlzemdLQ2hiaWgxdjYxWG1OOXJS?oc=5",
+     "outlet": "www.mltzm.com",
+     "title": "Aldi Australia confirms security incident hit supplier systems as Kmart breach widens retail cyber wave",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Headline reports a Kmart breach that is widening; no further detail."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS3pGaFRBU0Noamk5N29TWHNjWnppaUVsMk9EbVRHeHlkUlhxTGY2N3hLZWlWMWhGZGcwZl9jNjVoSEFjWGhmZnV1bG1NSUY5dXZwSS16YUlpQVhGckUzUG1MX3BoSE5HMU9ycU5ad3pSbWdLdDJTNzJDemczUUVVamJINEEzRXphRW5vWXc1MFcxYmV6WDlNc29oVkIxcVcyUW9GQkxjdWhkUmx6V2ttVnZHR1ktcldVZ2d5MFZ0LUphM3dxd1RjeUFMVGR1Y3R1MHk0WW02LTlrVHFoN1pRY2RmM2w4TVRBYTAteHYydE8xcG8?oc=5",
+     "outlet": "The Australian",
+     "title": "Aldi admits ‘security incident’ hours after Kmart hit by cyber attack",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Headline reports Kmart was hit by a cyber attack; no details in text."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTklmQjhvSEFtRG10MEJ6NlA1YU1OYmRnUnFNSmdrX0RSSy1kT1VWOTZPa3FkNU5lUlpzQ3hVTC14MzZ5dWJPQzNER1pPLUVncEs3Y2U1TS1tMmNDcUFiemRlckN5cUZYamZyRk5wa0NQaXlicEpFejZ0R2VPWjVuMkhUSkl1VFRpbWQ0NQ?oc=5",
+     "outlet": "9Now",
+     "title": "Watch 9News Latest Stories - Season 2026 - Kmart gets hit in a string of cyber attacks",
+     "date": "2026-12-19",
+     "primary": false,
+     "note": "Headline reports Kmart hit by a string of cyber attacks; no details given."
+    }
+   ]
+  },
+  {
+   "id": "amp-2026-12-18",
+   "organisation": "AMP",
+   "keys": [
+    "amp"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Finance",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Other"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-18",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "AMP confirmed it was hit by a cyber attack. No details about the attack or any data affected are available.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-18",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
+     "outlet": "Reuters",
+     "title": "AMP says third-party breach exposed data of nearly 4,950 individuals",
+     "date": "2026-12-18",
+     "primary": true,
+     "note": "AMP says a third-party breach exposed data of nearly 4,950 individuals"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlJ4U3AtSXhtaXdTSC13ZGhkYmlpa1JSQjZjRjFWc0ZDVnp5a1NTS00xTU9rYVA2ZDQ1dTlNMnUzRGpGYlRVc3FsNzBpcXcwbFVVZ3VWcV9YQkVKdzBLaWh1WjhLTFpCR3BwaGJLeDRzbTRUTk9IMzVfeGJkd091WFJpVncxbVpaT1loQUZkWGdOWWNLbzgwQU1iVy1tamk1bmdwOUJndVJZY2RpWUdIb3hOSk1udzdzMzNxZE54NFRnUQ?oc=5",
+     "outlet": "The Australian",
+     "title": "Today’s News Headlines: AMP confirms cyber attack",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "No further details given."
     }
    ]
   },
@@ -678,12 +981,24 @@
      "label": "Unauthorised access began"
     },
     {
+     "date": "2026-12-08",
+     "label": "Unauthorised access window began"
+    },
+    {
      "date": "2026-12-11",
      "label": "Unauthorised access ended"
     },
     {
+     "date": "2026-12-11",
+     "label": "Unauthorised access window ended"
+    },
+    {
      "date": "2026-12-17",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Members notified"
     }
    ],
    "status": "confirmed",
@@ -702,63 +1017,6 @@
      "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach",
      "outlet": "Cyber Daily",
      "title": "Professionals Australia: original source",
-     "date": "2026-12-17",
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": "2026-12-17",
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "ms-plus-2026-12-17",
-   "organisation": "MS Plus",
-   "keys": [
-    "ms plus"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [
-    "Funraisin"
-   ],
-   "sector": "Health",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Third party"
-   ],
-   "data_types": [
-    "financial",
-    "name"
-   ],
-   "records_affected": 17,
-   "detected_date": null,
-   "disclosed_date": "2026-12-17",
-   "data_confirmed_taken": false,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "MS Plus said its fundraising platform provider Funraisin found unauthorised changes to donation software on an MS Gong Ride page. Its own systems were not compromised; 17 donors may be affected.",
-   "summary_from_primary": false,
-   "milestones": [
-    {
-     "date": "2026-12-17",
-     "label": "Disclosed"
-    }
-   ],
-   "status": "confirmed",
-   "knock_on": [],
-   "first_seen": "2026-12-17",
-   "sources": [
-    {
-     "url": "https://www.msplus.org.au/funraisin",
-     "outlet": "msplus.org.au",
-     "title": "MS Plus: original source",
      "date": "2026-12-17",
      "primary": false
     },
@@ -877,11 +1135,15 @@
     "yotpo"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "Bonds",
+    "David Jones",
+    "Kathmandu"
+   ],
    "third_parties": [],
    "sector": "Technology",
    "government_level": null,
-   "state": "Unknown",
+   "state": "National",
    "attack_types": [
     "Data breach"
    ],
@@ -895,7 +1157,7 @@
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
-   "asx_listed": null,
+   "asx_listed": false,
    "summary": "Yotpo's systems were breached, exposing customer information belonging to major Australian retailers. The breach date, number of records and data types are not stated.",
    "summary_from_primary": false,
    "milestones": [],
@@ -946,6 +1208,228 @@
      "title": "Kmart Warns Customers of Data Breach Through Yotpo",
      "date": "2026-12-18",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWG8tNXVuX1IxUXJTNl8wd3JudmJSby1pR0t5bDRzZ1VTVTI5cks3SU5qZTZ2ekc4Njh4M1JFdGFtMTV4SUxmQktqb1piTjN1cEtaLXF5NF9jbjFkNmNuSlJpNnp5dU1vWndwNGJsZ2VOMnBNRTlFTmtjQmhBd05YUll3?oc=5",
+     "outlet": "The Original PC Doctor",
+     "title": "The Yotpo Data Breach: Why Bonds, David Jones and Kathmandu Are Emailing You, and What to Do Now",
+     "date": "2026-12-18",
+     "primary": false,
+     "note": "Bonds, David Jones and Kathmandu emailing customers about the Yotpo breach"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0Q3TmRzREY1bkRRVGR5NGE5NEJKXzlIa1RUQUdiMmN1QXBYSE55NU5vQk1SczJIZDBKSmNBRXo5NWlCazRsaUJfSWhESVY3bGpiX0VHNW5IUHdPdTMxNHRFdW1yRXlkR0E3RGJSMFFtTTRLcFV3MU1WVEh0UTg0OHBKSGtCS3loNlRqRXZfZkZXcGFsdXhTcTZ3ZVA?oc=5",
+     "outlet": "SMBtech",
+     "title": "Sydney Coffee Roaster Pablo & Rusty’s Swept Up In Global Yotpo Data Breach",
+     "date": "2026-12-19",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "frank-body-2026-12-17",
+   "organisation": "frank body",
+   "keys": [
+    "frank body"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Unnamed supplier"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Beauty brand frank body says its rewards program software provider confirmed customer data was accessed. Names, emails, order details and some phone numbers were involved. Passwords and payment details were not.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-13",
+     "label": "Software provider confirmed data access"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Customers notified"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-19",
+   "sources": [
+    {
+     "url": "https://frankbody.com/pages/security-notice",
+     "outlet": "frankbody.com",
+     "title": "frank body: original source",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-17",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "pushys-2026-12-18",
+   "organisation": "Pushys",
+   "keys": [
+    "pushys"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Go-To Skincare",
+    "INDUSTRIE",
+    "Archies Footwear",
+    "Beacon Lighting",
+    "Bonds",
+    "Quad Lock",
+    "David Jones",
+    "David Jones (Yotpo)",
+    "Selfie Leslie",
+    "LSKD",
+    "Decjuba",
+    "SABA",
+    "Sportscraft",
+    "Antler Australia",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
+   ],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Pushys emailed customers saying it stopped using reviews platform Yotpo before Yotpo's breach. It warned that historic customer data held by Yotpo may have been exposed.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-16",
+     "label": "Customers warned"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://au.news.yahoo.com/aussie-undies-brand-swept-hacking-011404463.html",
+     "outlet": "au.news.yahoo.com",
+     "title": "Pushys: original source",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+     "outlet": "smartcompany.com.au",
+     "title": "Pushys: original source",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-18",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "ms-plus-2026-12-17",
+   "organisation": "MS Plus",
+   "keys": [
+    "ms plus"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Funraisin"
+   ],
+   "sector": "Health",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "financial",
+    "name"
+   ],
+   "records_affected": 17,
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "MS Plus said its fundraising platform provider Funraisin found unauthorised changes to donation software on an MS Gong Ride page. Its own systems were not compromised; 17 donors may be affected.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-16",
+     "label": "Disclosed in statement"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.msplus.org.au/funraisin",
+     "outlet": "msplus.org.au",
+     "title": "MS Plus: original source",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-17",
+     "primary": false
     }
    ]
   },
@@ -964,7 +1448,12 @@
     "Purebaby",
     "Alpha-H",
     "LSKD",
-    "Selfie Leslie"
+    "Selfie Leslie",
+    "Bonds",
+    "Pushys",
+    "Quad Lock",
+    "David Jones (Yotpo)",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -1009,6 +1498,10 @@
     {
      "date": "2026-12-16",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Customers warned"
     }
    ],
    "status": "confirmed",
@@ -1060,7 +1553,12 @@
     "Purebaby",
     "Alpha-H",
     "LSKD",
-    "Selfie Leslie"
+    "Selfie Leslie",
+    "Bonds",
+    "Pushys",
+    "Quad Lock",
+    "David Jones (Yotpo)",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -1092,6 +1590,10 @@
     {
      "date": "2026-12-16",
      "label": "Disclosed to customers"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Customers told"
     }
    ],
    "status": "confirmed",
@@ -1137,7 +1639,12 @@
     "Alpha-H",
     "JAG",
     "LSKD",
-    "Selfie Leslie"
+    "Selfie Leslie",
+    "Bonds",
+    "Pushys",
+    "Quad Lock",
+    "David Jones (Yotpo)",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -1334,6 +1841,13 @@
      "date": "2026-12-18",
      "primary": false,
      "note": "Company investigating a cyber security incident; flights reported unaffected."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fRDFsZWprWWtwS1Z4OURfWHZjS1RJcHJ4UGpTSklyWVl4WEZCX0tIeEllZ2I5ejRZSEdJOEx4cXEybEZYaUtFZ09LMlZYODZYLWxYS2dLUTk0Q3I5QjJ5emxmck9TUEJZd1lfc0RBQ2FKUTA?oc=5",
+     "outlet": "Avi-Go",
+     "title": "Alliance Airlines investigating cyber incident involving employee, contractor and commercial data",
+     "date": "2026-12-18",
+     "primary": false
     }
    ]
   },
@@ -1353,7 +1867,12 @@
     "Alpha-H",
     "LSKD",
     "Selfie Leslie",
-    "Mr Vitamins"
+    "Mr Vitamins",
+    "Bonds",
+    "Pushys",
+    "Quad Lock",
+    "David Jones (Yotpo)",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -1390,6 +1909,10 @@
     {
      "date": "2026-12-16",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Local customers told"
     }
    ],
    "status": "confirmed",
@@ -1572,7 +2095,11 @@
     "Antler Australia",
     "KMD Brands",
     "Purebaby",
-    "Alpha-H"
+    "Alpha-H",
+    "Bonds",
+    "Pushys",
+    "David Jones (Yotpo)",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -1605,6 +2132,10 @@
     {
      "date": "2026-12-16",
      "label": "Disclosed to members"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Members notified"
     }
    ],
    "status": "confirmed",
@@ -1697,7 +2228,13 @@
     "Archies Footwear",
     "Beacon Lighting",
     "Bonds",
-    "Pushys"
+    "Pushys",
+    "David Jones (Yotpo)",
+    "Decjuba",
+    "SABA",
+    "Sportscraft",
+    "Antler Australia",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -1792,6 +2329,10 @@
     {
      "date": "2026-12-16",
      "label": "Regulator notified"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Disclosed in council statement"
     }
    ],
    "status": "confirmed",
@@ -1848,6 +2389,10 @@
     {
      "date": "2026-12-16",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Disclosed in statement"
     }
    ],
    "status": "confirmed",
@@ -1909,12 +2454,24 @@
      "label": "Unauthorised access began"
     },
     {
+     "date": "2026-12-08",
+     "label": "Unauthorised access window began"
+    },
+    {
      "date": "2026-12-11",
      "label": "Unauthorised access ended"
     },
     {
+     "date": "2026-12-11",
+     "label": "Unauthorised access window ended"
+    },
+    {
      "date": "2026-12-16",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Disclosed in statement"
     }
    ],
    "status": "confirmed",
@@ -1969,6 +2526,10 @@
     {
      "date": "2026-12-16",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Disclosed in statement"
     }
    ],
    "status": "confirmed",
@@ -2005,7 +2566,11 @@
     "Decjuba",
     "SABA",
     "Sportscraft",
-    "Antler Australia"
+    "Antler Australia",
+    "Bonds",
+    "Pushys",
+    "David Jones (Yotpo)",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -2066,7 +2631,8 @@
    "keys": [
     "rip curl",
     "kmd brands kathmandu rip curl oboz",
-    "kathmandu"
+    "kathmandu",
+    "kmd brands"
    ],
    "parent_organisation": null,
    "related_organisations": [
@@ -2077,7 +2643,16 @@
     "Alpha-H",
     "Mr Vitamins",
     "Rip Curl",
-    "Bonds"
+    "Bonds",
+    "Pushys",
+    "Quad Lock",
+    "David Jones (Yotpo)",
+    "Selfie Leslie",
+    "LSKD",
+    "Decjuba",
+    "SABA",
+    "Sportscraft",
+    "TEAMM8"
    ],
    "third_parties": [
     "Yotpo"
@@ -2109,8 +2684,16 @@
      "label": "Detected"
     },
     {
+     "date": "2026-12-13",
+     "label": "Breach learned of"
+    },
+    {
      "date": "2026-12-15",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Disclosed to customers"
     }
    ],
    "status": "confirmed",
@@ -2439,7 +3022,8 @@
    ],
    "data_types": [
     "contact",
-    "financial"
+    "financial",
+    "address"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -2463,6 +3047,10 @@
     {
      "date": "2026-10-15",
      "label": "Breach window start"
+    },
+    {
+     "date": "2026-10-15",
+     "label": "Breach window opened"
     },
     {
      "date": "2026-10-22",
@@ -2521,7 +3109,12 @@
     "Alpha-H",
     "Mr Vitamins",
     "TEAMM8",
-    "LSKD"
+    "LSKD",
+    "Bonds",
+    "Pushys",
+    "Quad Lock",
+    "David Jones (Yotpo)",
+    "Selfie Leslie"
    ],
    "third_parties": [
     "Yotpo"
@@ -2554,6 +3147,10 @@
     {
      "date": "2026-12-15",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Disclosed to customers"
     }
    ],
    "status": "confirmed",
@@ -2656,6 +3253,10 @@
     {
      "date": "2026-12-15",
      "label": "Members notified"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Disclosed to loyalty members"
     }
    ],
    "status": "confirmed",
@@ -2866,6 +3467,10 @@
      "label": "Data accessed from 15 Oct"
     },
     {
+     "date": "2026-10-15",
+     "label": "Breach window opened"
+    },
+    {
      "date": "2026-10-22",
      "label": "Data access ended"
     },
@@ -2886,93 +3491,6 @@
      "url": "https://www.designerappliances.com.au/pages/data-breach-information",
      "outlet": "designerappliances.com.au",
      "title": "Designer Appliances: original source",
-     "date": "2026-12-15",
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": "2026-12-15",
-     "primary": false
-    }
-   ]
-  },
-  {
-   "id": "mr-vitamins-2026-12-15",
-   "organisation": "Mr Vitamins",
-   "keys": [
-    "mr vitamins"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [
-    "Alpha-H",
-    "TEAMM8",
-    "Purebaby",
-    "KMD Brands",
-    "Antler Australia"
-   ],
-   "third_parties": [
-    "Yotpo"
-   ],
-   "sector": "Retail",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Third party"
-   ],
-   "data_types": [
-    "name",
-    "contact",
-    "address"
-   ],
-   "records_affected": null,
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "data_confirmed_taken": true,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": false,
-   "summary": "Mr Vitamins said reviews supplier Yotpo confirmed data was downloaded from its systems. Names, emails and phone numbers may be involved, plus order details and postal addresses for some customers. Payment details were not affected.",
-   "summary_from_primary": false,
-   "milestones": [
-    {
-     "date": "2026-12-13",
-     "label": "Yotpo confirmed data downloaded"
-    },
-    {
-     "date": "2026-12-13",
-     "label": "Supplier confirmed data download"
-    },
-    {
-     "date": "2026-12-13",
-     "label": "Yotpo confirmed data download"
-    },
-    {
-     "date": "2026-12-15",
-     "label": "Customers notified"
-    },
-    {
-     "date": "2026-12-15",
-     "label": "Disclosed"
-    }
-   ],
-   "status": "confirmed",
-   "knock_on": [],
-   "first_seen": "2026-12-16",
-   "sources": [
-    {
-     "url": "https://www.mrvitamins.com.au/pages/notice",
-     "outlet": "mrvitamins.com.au",
-     "title": "Mr Vitamins: original source",
-     "date": "2026-12-15",
-     "primary": false
-    },
-    {
-     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
-     "outlet": "yotpo.com",
-     "title": "Mr Vitamins: original source",
      "date": "2026-12-15",
      "primary": false
     },
@@ -3059,6 +3577,97 @@
    ]
   },
   {
+   "id": "mr-vitamins-2026-12-15",
+   "organisation": "Mr Vitamins",
+   "keys": [
+    "mr vitamins"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Alpha-H",
+    "TEAMM8",
+    "Purebaby",
+    "KMD Brands",
+    "Antler Australia"
+   ],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "address"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-14",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Mr Vitamins said reviews supplier Yotpo confirmed data was downloaded from its systems. Names, emails and phone numbers may be involved, plus order details and postal addresses for some customers. Payment details were not affected.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-13",
+     "label": "Yotpo confirmed data downloaded"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Supplier confirmed data download"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Yotpo confirmed data download"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Disclosed in notice"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-16",
+   "sources": [
+    {
+     "url": "https://www.mrvitamins.com.au/pages/notice",
+     "outlet": "mrvitamins.com.au",
+     "title": "Mr Vitamins: original source",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Mr Vitamins: original source",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-15",
+     "primary": false
+    }
+   ]
+  },
+  {
    "id": "legal-aid-nsw-2026-12-15",
    "organisation": "Legal Aid NSW",
    "keys": [
@@ -3105,6 +3714,10 @@
     {
      "date": "2026-12-14",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Disclosed; eLodge taken offline"
     },
     {
      "date": "2026-12-15",
@@ -3289,6 +3902,10 @@
     {
      "date": "2026-12-15",
      "label": "Privacy Commissioner notified"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "NSW Privacy Commissioner notified"
     }
    ],
    "status": "confirmed",
@@ -3493,6 +4110,10 @@
     {
      "date": "2026-12-14",
      "label": "Disclosed by regulator"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Regulator statement published"
     }
    ],
    "first_seen": "2026-12-15",
@@ -3646,7 +4267,7 @@
    "government_level": "State",
    "state": "QLD",
    "attack_types": [
-    "Other"
+    "Unauthorised access"
    ],
    "data_types": [],
    "records_affected": null,
@@ -3667,6 +4288,10 @@
     {
      "date": "2026-12-14",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Queensland Government cyber update"
     },
     {
      "date": "2026-12-16",
@@ -3711,7 +4336,9 @@
    "related_organisations": [
     "Alpha-H",
     "Mr Vitamins",
-    "Workforce Health Assessors"
+    "Workforce Health Assessors",
+    "KMD Brands",
+    "Purebaby"
    ],
    "third_parties": [
     "Yotpo"
@@ -3803,7 +4430,8 @@
    "data_types": [
     "name",
     "contact",
-    "address"
+    "address",
+    "financial"
    ],
    "records_affected": null,
    "detected_date": "2026-10-31",
@@ -3823,6 +4451,10 @@
     {
      "date": "2026-10-31",
      "label": "Supplier unauthorised access"
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Supplier access confirmed"
     },
     {
      "date": "2026-12-14",
@@ -4100,6 +4732,13 @@
      "title": "Origin Energy: original source",
      "date": "2026-12-16",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTGkyZnJDSGFiMWNyb3c5N21tME1pRkxIbWJEQ2FyTzZWRUVJUmhTcV9fVVc1MkI5UVJWcWVVd0VqUlpVVnAzZ0liUzdFamlVS1RnQXZVZmZ3ekludFVHa2tEeXM5aVBLMThMRVBVemZSOW80TUxCTmlVbDB3eUxKWVlRRk1MZDhHM25GYmtsQTVjOW0zZTU0N1VCNnI4d0MzU0kxdjhFczJwcnhNWkFHLVg2YkJvT2ZaeGZYa3FqUXNfVkY0NGtseVZPbWVvbUFRWjF6cUlDOUpGZw?oc=5",
+     "outlet": "Nine.com.au",
+     "title": "Origin Energy fires employee believed to be behind recent data breach",
+     "date": "2026-12-17",
+     "primary": false
     }
    ],
    "knock_on": [],
@@ -4166,6 +4805,10 @@
     {
      "date": "2026-12-12",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Meter data platform taken offline"
     }
    ],
    "knock_on": [],
@@ -4175,7 +4818,8 @@
    "id": "queensland-rural-and-industry-development-authority-2026-12-12",
    "organisation": "Queensland Rural and Industry Development Authority",
    "keys": [
-    "queensland rural and industry development authority"
+    "queensland rural and industry development authority",
+    "queensland rural and industry development authority qrida"
    ],
    "parent_organisation": "Queensland Government",
    "related_organisations": [],
@@ -4238,6 +4882,14 @@
     {
      "date": "2026-12-12",
      "label": "Disclosed by minister"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Disclosed by Queensland minister"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Affected individuals contacted"
     }
    ],
    "knock_on": [],
@@ -4306,6 +4958,10 @@
     {
      "date": "2026-12-12",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Disclosed by minister"
     }
    ],
    "knock_on": [],
@@ -4659,6 +5315,10 @@
      "label": "Broker data accessed confirmed"
     },
     {
+     "date": "2026-12-11",
+     "label": "Broker data access confirmed"
+    },
+    {
      "date": "2026-12-13",
      "label": "Disclosed"
     },
@@ -4689,6 +5349,14 @@
     {
      "date": "2026-12-14",
      "label": "BrokerEngine platform taken offline (ASX"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine platform taken offline; ASX"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Disclosed via ASX announcement"
     },
     {
      "date": "2026-12-17",
@@ -4883,7 +5551,12 @@
     "Beacon Lighting",
     "Pushys",
     "Barnes & Noble",
-    "Yotpo customers"
+    "Yotpo customers",
+    "Decjuba",
+    "SABA",
+    "Sportscraft",
+    "Antler Australia",
+    "KMD Brands (Kathmandu, Rip Curl, Oboz)"
    ],
    "third_parties": [
     "Yotpo"
@@ -5032,8 +5705,16 @@
      "label": "Customers notified"
     },
     {
+     "date": "2026-12-11",
+     "label": "Customers asked to reset passwords"
+    },
+    {
      "date": "2026-12-16",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Customers contacted"
     }
    ],
    "knock_on": [],
@@ -5272,6 +5953,10 @@
     {
      "date": "2026-12-10",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "Customers notified by email"
     }
    ],
    "knock_on": [],
@@ -5348,6 +6033,10 @@
     {
      "date": "2026-12-10",
      "label": "Donors urged to cancel cards"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "Donors urged to cancel bank cards"
     }
    ],
    "knock_on": [],
@@ -5410,6 +6099,10 @@
     {
      "date": "2026-12-08",
      "label": "Detected"
+    },
+    {
+     "date": "2026-12-08",
+     "label": "Became aware of incident"
     },
     {
      "date": "2026-12-10",
@@ -6146,6 +6839,10 @@
      "label": "Customer and supplier database access di"
     },
     {
+     "date": "2026-12-10",
+     "label": "Hack reported to affect more systems"
+    },
+    {
      "date": "2026-12-14",
      "label": "Disclosed"
     },
@@ -6324,6 +7021,10 @@
     {
      "date": "2026-11-30",
      "label": "Checkout compromised from"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Checkout compromised"
     },
     {
      "date": "2026-12-09",
@@ -7544,7 +8245,8 @@
    "data_confirmed_taken": null,
    "threat_actors": [
     "Cyber extortionist (unnamed)",
-    "Unnamed extortionist"
+    "Unnamed extortionist",
+    "Unnamed cyber extortionist"
    ],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -7621,7 +8323,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-08",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -9767,6 +10469,13 @@
      "date": "2026-12-18",
      "primary": false,
      "note": "Cyber-attack reported to be straining supply lines ahead of Christmas"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmRtcjhhZ0dzcnFFSWNub3o4d0l4bXVrTEpPTlo3anV1SjBQOGwyUnBSaXFjNFhhaVZ1cjBKbndoRFBWNjJzaWZRSVpXTFpkZjkwUUdqaTZqWi1lR3l5cjZRWGhXQmdDSkstUmZWR3VvQVNPdXhYeTZ2dEFSYmRJeXZsbE1ZMlpYaDlXaWZ1R0QtczRHcUEwT1VOaWZHZENodEE?oc=5",
+     "outlet": "The Land",
+     "title": "Growers hit by payment delays, scam warnings as Woolworths cyber attack fallout drags on",
+     "date": "2026-12-18",
+     "primary": false
     }
    ],
    "milestones": [
@@ -12246,6 +12955,10 @@
     {
      "date": "2026-11-10",
      "label": "College statement issued"
+    },
+    {
+     "date": "2026-11-10",
+     "label": "College statement published"
     }
    ],
    "knock_on": [],
@@ -12419,6 +13132,13 @@
      "title": "Exclusive: Epichealth Medical Clinics confirms ransomware-related data breach",
      "date": "2026-11-05",
      "primary": false
+    },
+    {
+     "url": "https://www.cyberdaily.au/security/14406-exclusive-epichealth-medical-clinics-confirm",
+     "outlet": "Cyber Daily",
+     "title": "Epichealth Medical Clinics: original source",
+     "date": "2026-11-05",
+     "primary": false
     }
    ],
    "milestones": [
@@ -12429,6 +13149,10 @@
     {
      "date": "2026-11-05",
      "label": "Clinic statement issued"
+    },
+    {
+     "date": "2026-11-05",
+     "label": "Clinic statement published"
     }
    ],
    "knock_on": [],
@@ -12606,6 +13330,10 @@
      "label": "Breach reported; police investigating"
     },
     {
+     "date": "2026-11-04",
+     "label": "Breach publicly reported; police investi"
+    },
+    {
      "date": "2026-11-06",
      "label": "Privacy Commissioner statement issued"
     }
@@ -12659,6 +13387,10 @@
     {
      "date": "2026-11-03",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-11-03",
+     "label": "Company statement; ACSC and OAIC informe"
     }
    ],
    "status": "confirmed",
@@ -12852,6 +13584,14 @@
      "label": "Disclosed"
     },
     {
+     "date": "2026-10-29",
+     "label": "Breach publicly confirmed"
+    },
+    {
+     "date": "2026-10-29",
+     "label": "Guests targeted with phishing"
+    },
+    {
      "date": "2026-11-20",
      "label": "Second incident contained"
     }
@@ -12938,6 +13678,10 @@
     {
      "date": "2026-10-26",
      "label": "Cyber incident confirmed"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "Club statement; incident contained"
     }
    ],
    "knock_on": [],
@@ -13007,6 +13751,10 @@
     {
      "date": "2026-10-22",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "CEO statement; forensic experts engaged"
     }
    ],
    "knock_on": [],
@@ -13147,6 +13895,10 @@
     {
      "date": "2026-10-19",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-10-19",
+     "label": "Canva statement published"
     }
    ],
    "knock_on": [],
@@ -13231,6 +13983,10 @@
     {
      "date": "2026-10-17",
      "label": "OAIC notified"
+    },
+    {
+     "date": "2026-10-17",
+     "label": "Company statement; OAIC notified"
     }
    ],
    "knock_on": [],
@@ -13369,6 +14125,10 @@
     {
      "date": "2026-10-14",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-10-14",
+     "label": "WA Government statement"
     }
    ],
    "knock_on": [],
@@ -13428,6 +14188,14 @@
     {
      "date": "2026-10-13",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-10-13",
+     "label": "School statement published"
+    },
+    {
+     "date": "2026-10-13",
+     "label": "School statement"
     }
    ],
    "knock_on": [],
@@ -13533,6 +14301,10 @@
     {
      "date": "2026-10-12",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-10-12",
+     "label": "Icon notification to patients"
     }
    ],
    "knock_on": [],
@@ -13857,6 +14629,10 @@
      "label": "Disclosed"
     },
     {
+     "date": "2026-10-15",
+     "label": "Incident disclosed"
+    },
+    {
      "date": "2026-12-11",
      "label": "Update: client platform databases not ac"
     },
@@ -13883,6 +14659,10 @@
     {
      "date": "2026-12-11",
      "label": "Further statement: client platforms not "
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Update: client platforms not accessed"
     }
    ],
    "knock_on": [],
