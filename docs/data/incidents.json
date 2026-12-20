@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T14:00:55+00:00",
+  "updated": "2026-12-20T22:53:55+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -9,17 +9,17 @@
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
   "incident_count": 147,
-  "source_count": 1119,
+  "source_count": 1134,
   "pipeline": {
-   "articles_processed": 1578,
-   "duplicates_skipped": 8944,
-   "prefilter_skipped": 209,
-   "prefilter_attached": 133
+   "articles_processed": 1601,
+   "duplicates_skipped": 9239,
+   "prefilter_skipped": 214,
+   "prefilter_attached": 139
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 246
+    "items": 245
    },
    "ASX announcements": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -354,7 +354,8 @@
     "australian department of home affairs",
     "australias home affairs department",
     "australian home affairs department",
-    "home affairs department"
+    "home affairs department",
+    "home affairs"
    ],
    "parent_organisation": null,
    "related_organisations": [],
@@ -822,6 +823,89 @@
      "date": "2026-12-20",
      "primary": false,
      "note": "Cyberattack reported; services taken offline. No further details available."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10SjN6Y3d4WDlqa0J0MUsxRXVEd2lWSWNXV2ZUTTcxdExlbUFwbEtQMXNnT3lxRGJQWmRFSG1sVGtZYk1aVThiVkVvMURzM29DelFXVWoyMUljVEx0eUxucU8zVHRJdUxHcW9iTFAycWRHWkxRZzV1bQ?oc=5",
+     "outlet": "Taipei Times",
+     "title": "Cyberattack strikes Australia’s Home Affairs department",
+     "date": "2026-12-20",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lbWl6UXdfcWQwZ3l0eERTbUpEbVlFMUM1N1R4c0Z1LXlON2ItWEFvOERqaVliMG1mRmhuamVLQW9adkYyVGJ6MGxKaEZTNENtV1djeE5GcWFLLUlKRDlxbkNUZ0tJLVB3MHc2RUlKaTRGM0FDQTljam51RlNOQQ?oc=5",
+     "outlet": "Sada Elbalad English",
+     "title": "Australia’s Home Affairs Department Hit by Cyber Incident",
+     "date": "2026-12-20",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WOUI1eFN3cGU3Y0p4bjZtWlZ3MWhZVTg2dUlzMlBZNG9nNHRPU3dSa0Vyb0JkUXF6RHZfM3UzSFpNVlQ5ZkM0eEZyRDhvZ1daVXpv?oc=5",
+     "outlet": "سانا",
+     "title": "Cyberattack targets Australia’s Department of Home Affairs",
+     "date": "2026-12-20",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm1XeGdnTDhWOEVoYTJBZnJhNm95OUxtZHU4MlBEaEN1RlhpMGRnZFNwa0ZwMUxZY0lRU3BLRjVUaU1vbjMwd0l2Q1JMZ2lfclI5YnZSYVB0Rm1qMGRqNXl5NkpoeDNCem1LRWRZV3JPR1ZJaUIycW5yb3ozN3BCRTJEUDA1LUdRaGRFRWFtaUx3YlMwdXBQQi1McE9fYnVHSFEyNjVQYWFkWUxRYXhIeTBldFFPcFk0bnJtR013WDMtN2g5ejBtZWZIQzNFRlV5ZVVr?oc=5",
+     "outlet": "Morocco World News",
+     "title": "Australia Investigates Cyberattack on Home Affairs Department, Shuts Down Online Services",
+     "date": "2026-12-20",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTnVXbVpfMkFJSGZzTGZIZjFudUZHZUdUeGIteHc1OGZJOVZHSUNvdFZtMGVQR3RlTEN0MktZcFpZTW1IQWtOdDM5TjdqX3c2U2d5UXNLRFlvcEVQVEk4dWRmV29RaHN4X245LW9TZUoxeU8ycTE3eHNEN2NZZXJGSDBxSW9iUnFYVE5WX0FEN3ZXNFhPZ2NsYW14djBDSW1rUTVSQVhRNm9sQW54NVpZ?oc=5",
+     "outlet": "The 420.in",
+     "title": "Cyberattack Hits Australia's Home Affairs Department, Government Takes Online Portals Offline",
+     "date": "2026-12-20",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjRzdWRYUFJCbWttVEhxWmRKbS1QYWVhdms0RWxCb0JLOVdsMUh5TklqOC1HeDRydURMdGhqRVBaS0twZUV5WWE5N3AyejFYQnBmdUhYT0VTWUZCQmY4dUpidV9GTlBFR1RyRzhnRnVISlFRYkMtS2E4ZWZ5NmJrY1h5MENZbXpqUDY3OThPTEpxQ2FySkhrT2VHZEU4bTJlbHh3cjRudnNCNjAzVUQ0?oc=5",
+     "outlet": "Australian Cyber Security Magazine",
+     "title": "Home Affairs Cyber Incident Forces Government Services Offline",
+     "date": "2026-12-20",
+     "primary": false,
+     "note": "Headline only; cyber incident forced government services offline."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11WW02Ry1ZZGpwckJNWllYNVBnUHM0aUtQUWxobXVHMFJGOVNneWZIeERnZDM0dV9ZNjNLZ2h3eTJLZW1GUEF1YjNKdXJ6T0FDLVV1bDlDZWRWc29wNlM5OW0tZk9vRDJZU1g3cA?oc=5",
+     "outlet": "Diplomacy and Law",
+     "title": "Cyber Attacks Australia: Home Affairs Hit. Who Is Responsible, and How Can Canberra Respond?",
+     "date": "2026-12-20",
+     "primary": false,
+     "note": "Report states Home Affairs was hit; no attacker or impact given."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc095NnhpRWFGVXl2RUFNckI3QllYX1FFcXNtcVZYcmJDTXVhQ3ZZMldxT2FBMUdSNXBleWJNM00waFlVUl90czZzVmk3STRvV1RpZFI0WXllaWdaTkxySEQtMWdjeEV6X0JLUWN0RUlLTjhva21rT2V5blY3Zk9MWTdjWGU4OFR5WWFKOHRxbEprT2xDQVhQak00VC10MnZFMllmUEFxS1h1cGpBZnBn?oc=5",
+     "outlet": "Crikey",
+     "title": "Home Affairs joins long list of cyberattack victims ahead of national cabinet meeting",
+     "date": "2026-12-20",
+     "primary": false,
+     "note": "Department named among cyberattack victims; no further details available."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenJta2FVRkNaUTRXU0taVVFVYXRwdUNxbnVRSVZDOXhrNGZ3NkdoVU0ybVdiS0JqdTM4bGFDS3JYWTdhbHFDRGVKR1p1eVVrZ0xMY3ZrSS1URlBPMC1jQlBWVl9HZ191WmRyUlJFcGJMcno2S1A2RzFnY0loc18wUFQzY2pPNkRVd1BocDR6T2lwMWFWVTJ3WDZ3aHFGSTNlekNhMjI2T3UzWGRzWUFra2RWWWNSWFNWNzYw?oc=5",
+     "outlet": "Indiablooms",
+     "title": "Australia's cyber crisis deepens: Home Affairs confirms fresh security incident",
+     "date": "2026-12-20",
+     "primary": false,
+     "note": "Reported confirmation of a fresh security incident; no further details available."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRXMweTBWLXctMnVNWDRxZDlkRVh4NUlRM3BjY2pnM181V1RjQTFZeWVBYmFGYWlqZC0wN2tQMDQ2SlNxNV8yNS1BRklJMjU5ZXo1ZDA1bTJZUGtXT2czU1dMNkp5NUZNLVA2eXI3X2dxaWFzbklCTEwxSUNIaWR3X0t5Wk1yZw?oc=5",
+     "outlet": "Yahoo News UK",
+     "title": "Australia's Home Affairs Department hit in latest cyberattack",
+     "date": "2026-12-20",
+     "primary": false,
+     "note": "Headline-only report of a cyberattack on the federal department; no details."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXVCSjVCcEZFUGZNLXVuc1c5aXFWVjY5TlJCZlZWTlptcjdWMHJWYlFZcU0wX3VXcy03WjY1VW5PUGwxRE1jSGhEQXhuZXBUZEcyZXlkQ0dTSm03SFhwbWVrcXExUjR5SVZ4WGtFbnFsVjRUR29BUVBORlozdHN1NmlMYWtKZ2lSMVZxVlZmY0R2NTBncDFoNVZfdw?oc=5",
+     "outlet": "iTnews",
+     "title": "Home Affairs \"non-core online services\" hit by cyber attack",
+     "date": "2026-12-20",
+     "primary": false,
+     "note": "Non-core online services hit by a cyber attack; no further details given."
     }
    ]
   },
@@ -1397,6 +1481,14 @@
    "summary_from_primary": true,
    "milestones": [
     {
+     "date": "2026-12-10",
+     "label": "Yotpo became aware of third-party claims"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Yotpo said unauthorised access contained"
+    },
+    {
      "date": "2026-12-18",
      "label": "Disclosed"
     },
@@ -1437,6 +1529,14 @@
      "date": "2026-12-19",
      "primary": true,
      "note": "Kmart apologised after hackers reached customer data via a vendor."
+    },
+    {
+     "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+     "outlet": "iTnews",
+     "title": "Kmart and Aldi Australia disclose cyberattacks",
+     "date": "2026-12-20",
+     "primary": true,
+     "note": "Customer order data accessed via Yotpo's platform; Yotpo says contained."
     },
     {
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
@@ -2130,8 +2230,8 @@
    "ransom_demands": [],
    "data_for_sale": false,
    "asx_listed": false,
-   "summary": "Aldi said a security incident affected some internal applications and supplier systems and it was working to restore access. It said supply chains were not disrupted and customer data was not affected.",
-   "summary_from_primary": false,
+   "summary": "Aldi's Australian business disclosed a security incident affecting some internal applications and supplier systems. It said no customer data was affected and that supply chains were not disrupted, and it was working to restore access.",
+   "summary_from_primary": true,
    "milestones": [
     {
      "date": "2026-12-18",
@@ -2142,6 +2242,14 @@
    "knock_on": [],
    "first_seen": "2026-12-20",
    "sources": [
+    {
+     "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+     "outlet": "iTnews",
+     "title": "Kmart and Aldi Australia disclose cyberattacks",
+     "date": "2026-12-20",
+     "primary": true,
+     "note": "Internal applications and supplier systems hit; Aldi says no customer data affected."
+    },
     {
      "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8",
      "outlet": "SBS",
@@ -12037,6 +12145,21 @@
      "date": "2026-12-20",
      "primary": false,
      "note": "Coles reportedly warned Woolworths of a cyber attack weeks before an incident."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0and2bGRCUDhMMm5KV1VOZzFxUjlDOVhuQUMyLXp1RF8zcDE0amV4V1FZVG16R1o4Y3p6YUxGQlhWYmpIRGw2QmJhU2Q4amZYOG5CMGlQQVlDcVQ3Zm5ndlQ1TEF5b3FoUEVKNnZXejdIdw?oc=5",
+     "outlet": "cwibc.co.id",
+     "title": "Woolworths Cyberattack Disrupts Australian Grocery Supply Chains",
+     "date": "2026-12-20",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakJwNElLaTRNLVotaFZuYlU5VHU3TUhtX3VRZTdyVGFkR0hEY3dxNmQ3UlNnX29LbUFIQzlNSzZjUVZTRkVhaVo3U0ZYdFA0LTl2cWl6MHNlend0dXN1bWdJUnk1WDhBQ09lNEZRc3kyTkpYY3NaeXk5M0ttMTgzMWdoYlBGVXh2MF9wbE9jVVAxNUQ3eVdPelBYbw?oc=5",
+     "outlet": "Ticker News",
+     "title": "Coles warned Woolworths of imminent cyber risk weeks before major attack",
+     "date": "2026-12-20",
+     "primary": false,
+     "note": "Report says Coles warned Woolworths of cyber risk weeks before attack."
     }
    ],
    "milestones": [
