@@ -1993,5 +1993,131 @@
   "rule": "no incident word",
   "title": "AustralianSuper appoints CISO",
   "url": "https://www.itnews.com.au/news/australiansuper-appoints-ciso-631217?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "skip",
+  "rule": "skip pattern 'how to'",
+  "title": "How to lock down your money in preparation for a cyber attack",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzlNNHJmUWw3aElhZzd2WXZTemRQaXZ6UzhWemNYM2FXVklyNnppY19RbkpYalh1YlJQM05XWFR4SHlQUjRERVdndzNwNFIzZ1EyVjlkOVZoZjdpRU1RRG1KbjVOZ3JmQUtzR2JDVUZBRTYzSmRMcVJiUDJhaXQ0VnVHU1Foc2N4R2Y5dzU5UnozYnpubDQxTlBSUQ?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "skip",
+  "rule": "skip pattern 'how do i'",
+  "title": "How do I protect my bank account from cyber attacks? Steps Australians can take now",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUG1EUGp3cWgxX3Z3eHdMV1Y1TXBpZlZSdTJKN05mNXk0anNVR0lJdWdrZzlocUdWX1dVV1QtLXZkSGZHdXFvZmhfSXpqeUM3VjJnX190LUo2dXkyOXhQdGczN29yVWZiZmYxTlkwMmlpamdSdGFTejVET2diUGlITmNRaGI3RUlZUGI5dnFIUE9pRlVJaV9Yd3NjaGZjS2RmN2N2UDJBM3JMVkw4WUlWRFBOZ3dWSE0y?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "attach",
+  "rule": "repeat coverage of Yotpo",
+  "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRENIZWYzQzJLamx2Y3djcGxuNG9vYmJzQXRfWGU2TGdLeEV2Rmp6VVp4d1lPajJsaUpiRHQ4ZE1SRzZESkc1ZklQd3lncHpoXzYycmViWDBCLXpJY2ZWejNXMkx0ZU80VUtDcE9WcUZqZHA4RVF5em5qZEdtVmQ5aEFuOVc1SXIzczNWdnhqTTlFMWdwN1kxbkxqeXFrM1E?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "attach",
+  "rule": "repeat coverage of Department of Home Affairs",
+  "title": "Why Is Australia's Home Affairs Department Probing a Cyberattack?",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkFadnVsU2ZtQW9SUldGdWNxOWJGRXFqYjV0TUtSUnhJOWM3UnNPRkRENjljbWJQa09BeGxPLWxZcWZmZjBUaDllOVRXMDBndFM2R0hqWEVtdnZfaTFfZEZINmE3VjkyWFRTN2M2Z0hvSFJ5TmpyVDV6NnB3WElNM1FnWmVmN0RRMXp5THBrMWlQZ1hFMWQ3SnF5TW0?oc=5"
+ },
+ {
+  "date": "2026-12-20",
+  "decision": "attach",
+  "rule": "repeat coverage of Woolworths Group",
+  "title": "Woolworths cyber attack leaves shelves empty before Christmas",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMV9ySHh2Q0hOX2ptMFp2aU1kRTVicmwyaDZ6dVowTXdTSG9jQ2MyZkVGd2NQeGpJRnRqYVZwNjRVMFdGcy1xVDJic3dkbkdHdjR6UUtlYUh2WGx0WnNCUmtHNV84Q19ZTzNLelZwMjhIVUhhY3VGX0ctSUhmNWUyNGhPRDhEOVVFYWZtSmx4aEVjMDA?oc=5"
+ },
+ {
+  "date": "2026-12-20",
+  "decision": "attach",
+  "rule": "repeat coverage of Department of Home Affairs",
+  "title": "Cyberattack disrupts Australian Home Affairs online services",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFVHb21fRkoxbXN6Uk1vSW5leEszRnZnQlUwT19sdU50SXVfcmdUelQybnNQUGo1NEx5ZkpIQzFleFBZQTljeXZJaEU3dUNrcXNSc3JTenRuYjhSX1Q5clZIQkFzVmUxNGx4eXhCN3JET3F5Q3RQRHlPc1VQdzg2V2lxbGU2VEJVVGtj?oc=5"
+ },
+ {
+  "date": "2026-12-20",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "‘Insidious’: Tough crackdown on scams",
+  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaXZmUVNzRWxZcUxMSnk5cmttRHJQNGVqMmNncWQ1Njk0dVhXNzNrWFVOUEQyd2lQb0EyN29BemtTQzVybEpfQjRIUC0zSUNqQThzZG9QWXhSN25KZkdrYTRMMEl0QkhoS2JyQ2lyWk1mLXU3anZ3aUhjWHlZdEkzcTBJSWNORXVOVmt4emhrMy1JVEQyUXN6QnduMWNyMmJSM3NTeHd0OVhHYWlVOXZCeTZyUjQwcE9ucUptYWF1MnFYQlVHajk2alcxQWZ4UXNlSjNKRUR6aHh2RnpCOVcyUGNfMUd2LUV4S0NpdWVrbkl3T3Uzb09NaXNrRi0zSDJkSTZLYjVDS3Zjb1ZEU2lRbA?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "attach",
+  "rule": "repeat coverage of Department of Home Affairs",
+  "title": "Risk Analysis: Cyber Incident Disrupts Australian Department of Home Affairs Online Services",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTElIMnotYW9jSEFoTU1neE1wSy0xZHhNbmh1LXhjY0I0bjJpNjRnbEVlRUUtV0J2VXVUMUpKZzlVeXUyMUVjRkNyY2FWRXotbmFCS0RBOXdrRDlCSl90Vm9sRWMtRjFCdmxPczhKOUdINUYxaEI0YnJ2M3ROdWs3d3NYRU5pMENMVEtrRk9ENTJ2dGhhaFFlY0NuYlBBWTJJbUpHTlllZkc?oc=5"
+ },
+ {
+  "date": "2026-12-20",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Gov not powerless amid ‘deeply disturbing’ AI assault",
+  "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPdFBmZmlZM1BydmhmT245OWZfa041MGxIbUk5aEhTYU9WLVFlY0NuSnRvcXdYU2RUcnhHLUlXTGFfanA3WkZBZDVGbUtUR1lSWHh2bi1mNHR4RS1pRk1HQ1ZlOFg5aWN4Sl9WanV0dkhMTmRUVklwd0JmUFNtR2hJZElLSG9sNl93VVk0YVRzSmNXRE5QNnF2TFoxVy1wVGY3S0xzR0Q0ajRTLXFKMkItcVVwRXJuVmNMRWxFR21RS1NYSVR5NkhRZFcyQW5icjJ4U2loX3dSdVEwMzdoTWQzekZUNjc5WVB5TGdGUDdBaEVDY3NSb2drNU5LcktxZDRfTnFzRGFzRnpoQmRWLWN6OW9uemF3SmFOSlZMRjlVY2FFWXJWVG1FazQxVkFlbUgyRkVpR1dLTkJmOVBwY2lrYnNJczJwUQ?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "CommBank offers customers 12 months of Truyu identity alerts at no cost",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmpwWkVDaW5vcHJiX185SnR6ZHFtSFJOMUJLalFpdFVOWXU3eVhEd29sUnJXVVpTZzA5Z0lLekJZbmhPZXpya25UZzBhdGhJbUV3blQ1QW1vR3JvTUg3Sk9fUDhLZ005WHkzZnZDR1VXazA4c2Z1ZC04OUNqcEZETDlGX01LMVdNbW1JVjZVV1ZDOFBXZWc?oc=5"
+ },
+ {
+  "date": "2026-12-20",
+  "decision": "attach",
+  "rule": "repeat coverage of Yotpo",
+  "title": "Early Settler Yotpo Data Breach: Which Orders Were Affected?",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52eEpPSjh6c2daNGtzZUd1SWhtVFM5M3Z3SG91U0NjZmV6YUFYZDZoYUpTd0lSano3RWNLQ0IzRnVieDI0eEI3VWpEak9TOW5uRjZVZzNTejh3Y0RqbkRRbV9YVGNCR0VMVVh6OA?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "How much tax do Australia’s billionaires actually pay?",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWC1lcWlTWklMb1UyczFMX2JEcUhKeVhULVFaYzBVaU1fRHF2MS12MDZRaWRQU0pfSXA5djNmY1p1T2RSLW90c25kZ0JlbDlkMFo2eVMwVVhCbWU0SzNOUndmYkwyajBDOXBXWlZOVHNkUmo1ZHhDUVdNcUlvQWpUZg?oc=5"
+ },
+ {
+  "date": "2026-12-20",
+  "decision": "skip",
+  "rule": "skip pattern 'what to do if'",
+  "title": "AMP Bank Data Breach: What to Do If Your Licence, Passport or Medicare Details Leaked",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwSHZqTnp1QW8zb1lrZ1RpZ1ZaVzZDN21PQjZ0U2R0c0Q1SGdvTS15d0l1a1VzVDM5S1BMZ3diYS1LSkxmT3ZVQk1jUjF3cHQ5aTBoeDRVUHA4ZFhiVjhlZmVFVlQ2ZUpsdENNYWFBazZRVjVJZE83NDNyTQ?oc=5"
+ },
+ {
+  "date": "2026-12-19",
+  "decision": "attach",
+  "rule": "repeat coverage of Aldi Australia",
+  "title": "Aldi Australia Cyberattack: Customer Data Safe",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnEwYmhzdFRpNHJpVDlZN1pxOWhybl9tbnhCeW1lcWdITzdiemQ0c0ZZUFpHdUZBVGtwRUlET1lmdVlhbnN2bHhSLWo1MTVURFRDT1BoLWdxODlrQlNBNTgxXzMtTDNvS3ZQT0t0ejVwVlpMOXNFRUxJWkoyYllKODZlZGtQUllySlJDQ040SFlrejQ?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "attach",
+  "rule": "repeat coverage of Department of Home Affairs",
+  "title": "Murray Olds: Australian correspondent on department of home affairs cyber attack - Holiday Breakfast",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWRWOUtmY21IMnZicXFLNGNBWXVjWmdWNV84ZHV2dEV6V0VHNGY3R1pxSjB4NFd1anpQdncxLTB2Qmg3TmR3OE9EVllrZmJhbExyLUJDU25zUlBadUZzT29BalpUME5IemhobF9fZVRZRWVPbDNEbmIwSzNSN2lBTTBnTE93RTNFMTlGUEkxNmFPcUprR3BNVnBBQy14cFAzOUtpOWxuU2tJMHo2eXpoS29pclJiQQ?oc=5"
+ },
+ {
+  "date": "2026-12-20",
+  "decision": "attach",
+  "rule": "repeat coverage of Department of Home Affairs",
+  "title": "Australia's Department of Home Affairs hit by cyber attack, mysterious death of 'revision expert' Lee Jin-woo",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYkZoN0J6NElrNGItbEpBOWhmRUdNN2NNaF9uWmxENThESU9pcTV4aG1NZy1aLTc4TEotdG5zOVFGYzJuZlhmT3JBT1FVcVZPd1JvQ1phQ1kyR25JVU1MSWNFUk5Ccm9mNmRXQ0pzVWZkRmxJTUQ2b1htOWhYZEZJQk05ekQ4eVFIYVhWaWxZUUVjRzBhRm1yNDUxOVNBdUhrcHhPNFFFLVN0TUlfdllPOVZRT2RwWW40TlY2bFJJU2tqNTRvU0RvVjNSZnl1OVl6bWRDZk1nMUFQbkJX?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "ASX tech is at a 10-month high. This AI strategy is 24 points ahead of it in 2026",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOE1OQ2hNalgyT0lnVWtYNlRZQ0JGbWd2OF9temdOX19WRzNfTFVDU0NfVktBV2lPbkI3NV9NaG5uNms1aV9jVV94MlJDU0JGcjhaQkJRdWZ2aU1hTEstNUZKZTRaWTRUdVRTV2E1c3JGNFp1cjVBWTRVVENBVXFtOEpfRXdaNG8tMFN1a0EySnNtbWZmZ0dXYk5wdFJjZEk5Y2llR2NiTVd2ZXhBeXdzLUF6MkhoTDl4VkhlUUFScm5LWDJMaF9zTzdycWw5RGRv?oc=5"
+ },
+ {
+  "date": "2026-12-21",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "NSW Local and Environment Court list, Monday, December 21",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQNGZTdnFjazd5dXVaTFB0cWtpOXZyXzRESzFsSFhIZnQ0TjlNbmlIdldEMkV2N29UU0VKaW40amxfaUJackMydGU4b1ZwNGUtTTRGNmEzUmlCaXAzbldRY0xFU3I5cGhxbFNjaXlzX3MtNXdOZExGVmJNbDY1NnFCcFplbjRfQ3Joc3dHYVhxUjZPeVBYNEtJSFdhZzd2V3NzQ3dDZ2pxdWZoUEhuZUlCOThXOEJoLXU0RDZPVWZmX0JKcUxUdjVyV2ZTU2NuTndTZ2JBS2lsb3pOOEtVdVdmZVFZVkxNdmJHUU5QRWRmUzBaeWtYZDVqbGtodDcwUlE4TzEweVhRMHNYZVRNXzIyNXR4LWhPUQ?oc=5"
  }
 ]
