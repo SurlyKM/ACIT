@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:59:08+00:00",
+  "updated": "2026-12-24T22:00:50+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -9,17 +9,17 @@
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
   "incident_count": 235,
-  "source_count": 1736,
+  "source_count": 1746,
   "pipeline": {
-   "articles_processed": 1907,
-   "duplicates_skipped": 10549,
+   "articles_processed": 1929,
+   "duplicates_skipped": 10850,
    "prefilter_skipped": 273,
-   "prefilter_attached": 163
+   "prefilter_attached": 168
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 218
+    "items": 215
    },
    "ASX announcements": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -187,6 +187,13 @@
      "title": "Listed in breach tracker",
      "date": "2026-12-24",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcnNTRjd3Y2RFaWlSS1YyekNwWXNiQkN3THc0dWpWYXhiZUw5dXhadHdFcVYtWlM3WFBzWWNPaTR2Ty1QbEtaV1ZEUkZQdzhIQkltMHRJaVliVkxTWjdsQXBhZkpKd3AzOVQ1clJEckNzZVVHb3VRNEJncVN5dEI2WGotWFlsWkZWY0p2SFhMakxZQVdxVkhvSklITjM5ZnlyU1c2VWZwcThwck5nb25Ca3ppdHgtQWZDOTlCaEhpZUgtVjRCSWlIWTM3NUJuY1pkX0J4dDZZUdIB3AFBVV95cUxONUg4MkZGSTRDSXYtOUhuU1BFOERqclVBb1AwTk9fN0M3SXlYUEs5TmZGV2Z1X28tZEZQMHI2WFBqN09IU2ZfVDQ0SnhoOUVNRkl5Q1Q3d3o5OFp5OU0xNE56dWJnNUY1YWt0ZDFWR2FJRlpOWjZ5Z2F0N0JvdWJ4RmY5Wlc5UzhhamtFbVBkaDJBcVpNYlNvTVQ1bDdlanc3WWN3NFMxbEx2ajY5LTBxeTAzaFZ3ZDc1M0dWb1p1TDZZbktxMU5wWTdJMFg1SkgzejhLQmRQOVBjVURu?oc=5",
+     "outlet": "Firstpost",
+     "title": "Praemium data breach: Australian wealth firm warns customer names, account details may be exposed",
+     "date": "2026-12-24",
+     "primary": false
     }
    ]
   },
@@ -273,6 +280,13 @@
      "date": "2026-12-24",
      "primary": false,
      "note": "Mass credit card skimming attack reported at Australian fashion retailer Supré."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOblRheVFUNHU0UWtEQ2k4M0h3YVkzSEw3aEwwTXA3UEZlNGl6VS03WFUzXy01cmctNVhtOFJHWWdNZUxEcExOZFVtT193QThWdjZuVWxTU3lkMjljdVk1bG5pRkF3dVN6aDZhS1lja1JVaXZpM0dhSTZqOTRHUk5VTGFXeWNQMy10b1RNdFl3djFKbXRfZHZ0QnpEVWhEM1kxRmF3VTJwOVQxdkd2dkR1d0N6X3NHZFNMOHVtdDFB?oc=5",
+     "outlet": "KarloBag.eu",
+     "title": "Supré online store hit by six-week card skimming attack",
+     "date": "2026-12-24",
+     "primary": false
     }
    ]
   },
@@ -358,6 +372,43 @@
      "date": "2026-12-24",
      "primary": false,
      "note": "Cyberattack reportedly exposed personal data of about 25,000 Australian job seekers"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUdFUFd3eVlOd2hMSWw1SUp5ZWxzYUF3eTNNak1XRTkzeVRJNnFWV2p4M1lFNUdmUGJxLTA2X19TcjVmVzdtNFVOVXhaNjJlcUhrUkhuTTJfNjUxd080Mm1OcU1PRG5KbkFNamJxQW9YaUhkQ0Z0WlhzZjFYTm1sZnRxNjdvWnVhbWVPOEU3azlaRHJMQkluYg?oc=5",
+     "outlet": "dukagjini.com",
+     "title": "Matchworks breach includes reported medical data for one client",
+     "date": "2026-12-24",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXo4Q09aX3VQTTQ4cjBGRHptUFVzeXBDOHlRcEhadWUtclZwdXpzUEN5VWxxNkRkMXBnRDJzc1RYUVBxMFlTU0kxUzNscUVoV2o4ZVBSUnhCVWl0R1VJY0MxZ0tZYnNHd28yU0pRSFRJU1p6bFpzZ0lvbE90SWR1RVNjMTk3Rll2NTgzVkJlTnhQcmFSMEoyTm51Q1ZIRktOblg4UzRIU2hhOEE?oc=5",
+     "outlet": "www.mojkraj.hr",
+     "title": "Matchworks reports data breach, hackers accessed jobseeker medical data",
+     "date": "2026-12-24",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejkzOEFFU1h1WnV5aW9vM3BQSm9DeUJFNU5LVk5OY1VTalROZlBpcEU2d1Y1bi1oM0xKYW1xV1pMcFBITU8tbnVfSGF6dy00VmNXLThzYmNlcGNfUGw5RnBEU3E0bnIyaTdtV3VOUXQ4Nld4OUZ1QXNXajlzUVV2UUlNcXQ4d3laS2hCUzJXdlFUS1JHeEJHRDRzcTJva0J2Mk1xU2VKQTc?oc=5",
+     "outlet": "Dosya Haber",
+     "title": "MatchWorks Cyber Attack Exposes Client Health and Welfare Data",
+     "date": "2026-12-24",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uV3dPd3NFZjBXajhYR1VydGlnR0JWaHVXc1BMcHgtU2tlUzd0YjlnUWxhbTJqUlY1bEhaY2VZVkpja2FqRHE1aWxkN2h5cGY4X2ZmMng1d09ua0tnUkZ1Rno1RHJqa2ZCdW9TZGpKOFFoUmVMV3EzbHQzWQ?oc=5",
+     "outlet": "Antigua News",
+     "title": "Australian job services provider MatchWorks confirms client data breach",
+     "date": "2026-12-24",
+     "primary": false,
+     "note": "Australian job services provider confirms a client data breach; details not available"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oTFhmeVpWa3dNc2U2Qm5teldETkJvZi14YkZQM3FZWmFEeGxwRFBUYUFuUjREN3gtN0ZiYUpwUkFmaThQNmpOMHhNTEhTUDVoSkZ5eGN2NFVFdEZrTGdWMDdXbGRFMnFKcDR6Slg5dmw1OXFWaVhGOV9aT04?oc=5",
+     "outlet": "Oz Arab Media",
+     "title": "MatchWorks alerts 25,000 clients after cyber attack",
+     "date": "2026-12-24",
+     "primary": false,
+     "note": "Company is alerting about 25,000 clients after a cyber attack."
     }
    ]
   },
@@ -1463,7 +1514,8 @@
    "state": "National",
    "attack_types": [
     "Unauthorised access",
-    "Third party"
+    "Third party",
+    "Data breach"
    ],
    "data_types": [],
    "records_affected": null,
@@ -1583,6 +1635,14 @@
      "date": "2026-12-23",
      "primary": false,
      "note": "Cyber incident touched 57 Microsoft tenancies, affecting partners; details limited."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNm43ckNnRDF6VG54R3g3Q0RuZ0JnblBnSVVPUFZmYmlnSHlWeWo4ZWdkeWhrQW9jLVhuaWF2dHRaYTB2bk9na0RQUk10a3gyalY0blRFakZQZ0lYVTNGUXpVTk5GRjVieW1tTEZvYjkzSFY4dmhyR0dBeFliQ1Bxd2JhX0JEWUta?oc=5",
+     "outlet": "The Original PC Doctor",
+     "title": "Dicker Data Breach: 5 Microsoft 365 Checks Before Christmas",
+     "date": "2026-12-24",
+     "primary": false,
+     "note": "Reports a Dicker Data breach; no further facts stated."
     }
    ]
   },
@@ -16695,6 +16755,22 @@
      "title": "Wesfarmers (ASX:WES): How Is Bunnings Responding to Its Online Order Data Breach?",
      "date": "2026-12-17",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWc0dzhwS3lCS1dwTllHT1BmTTB3M3F2X1o4NXZPcHU3OXU4ekZJa256X1FLY2IyZEFsaTZiX29lT0J6UFVUY0NETkphTnZzVklCU0RzUm1nQUI2QVhOV3JhX0FUakl5Y3N6dVJZUHFnYWVfSFRDclhsd0t6ZGxseUdtUUFQNWcycENyaml1QTNGY2xfVmdqR096Y2lFNWFCMkE?oc=5",
+     "outlet": "Kalkine",
+     "title": "Wesfarmers (ASX:WES): FY26 Earnings, Trading Update and Cyber Incident",
+     "date": "2026-12-24",
+     "primary": false,
+     "note": "Cyber incident reported alongside FY26 earnings and trading update"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTRkaS1FTFFLSGYzMWFQTDlGMHRCYVFxSlZVRmxkUnM3cnVqeGtaMTlwTWpaUFNKcWlNeXVKNkowOV9mblcyYm5mbXktN1ZmSU02eGhSSWR2RnVPQWtKMVFOU0RxR296UFJTVmd3Q0h5dFZndVpJcHNoUzlCU3ZFWnBXN1doUjNPUkdHS1pkU0ExbUJIMzdSNExhX3AxdUQ3MnBoVDBtUXpmZ0hhdG1zZjI0WmNJYnlIaGdEN25Oc1pIX1h4c3VBTmU0S3c4eWFsSm15Rkt5N2kwUQ?oc=5",
+     "outlet": "Kalkine",
+     "title": "Wesfarmers Limited (ASX:WES): What Does the Bunnings Cyber Security Update Mean for Operational Risk Management?",
+     "date": "2026-12-24",
+     "primary": false,
+     "note": "Cyber security update referenced for Bunnings; only the headline was available"
     }
    ],
    "milestones": [
