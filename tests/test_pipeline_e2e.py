@@ -13,6 +13,7 @@ Run:  python tests/test_pipeline_e2e.py
 import json
 import sys
 import tempfile
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -51,6 +52,10 @@ def article(url, title, outlet, day="2026-12-15"):
 
 
 def run_once(tmp, items, tracker_out, article_out, cfg_patch=None):
+    # Freeze "today" to the day after the fixture dates. Without this the test
+    # depends on the real date: a week after 15 Dec the pending headlines expire
+    # and the test fails even though the pipeline is right.
+    run.today = lambda: date(2026, 12, 16)
     fetch.collect = lambda cfg, mode, state, log: (list(items), {})
     fetch.decode_google = lambda url: None
     fetch.article_text = lambda url, limit=6000, kind=True: "full text" if "/body/" in url else ""
