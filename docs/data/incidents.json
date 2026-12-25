@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T22:00:50+00:00",
+  "updated": "2026-12-25T00:03:38+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,18 +8,18 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 235,
-  "source_count": 1746,
+  "incident_count": 236,
+  "source_count": 1761,
   "pipeline": {
-   "articles_processed": 1929,
-   "duplicates_skipped": 10850,
-   "prefilter_skipped": 273,
+   "articles_processed": 1935,
+   "duplicates_skipped": 11134,
+   "prefilter_skipped": 276,
    "prefilter_attached": 168
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 215
+    "items": 207
    },
    "ASX announcements": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 0
+    "items": 1
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -75,8 +75,7 @@
     "Third party"
    ],
    "data_types": [
-    "health",
-    "other"
+    "health"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -92,6 +91,10 @@
     {
      "date": "2026-12-07",
      "label": "Happened"
+    },
+    {
+     "date": "2026-12-07",
+     "label": "Incident happened"
     },
     {
      "date": "2026-12-24",
@@ -129,7 +132,7 @@
    "third_parties": [],
    "sector": "Finance",
    "government_level": null,
-   "state": "Unknown",
+   "state": "VIC",
    "attack_types": [
     "Unauthorised access"
    ],
@@ -142,7 +145,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-24",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -153,6 +156,10 @@
     {
      "date": "2026-12-24",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Disclosed to ASX"
     }
    ],
    "status": "confirmed",
@@ -219,7 +226,7 @@
     "name",
     "financial"
    ],
-   "records_affected": 30000,
+   "records_affected": 32000,
    "detected_date": null,
    "disclosed_date": "2026-12-24",
    "data_confirmed_taken": true,
@@ -245,6 +252,14 @@
     {
      "date": "2026-12-24",
      "label": "Reported publicly"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-25",
+     "label": "Over 32,000 customers may have had card "
     }
    ],
    "status": "confirmed",
@@ -330,6 +345,10 @@
     {
      "date": "2026-12-24",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Clients contacted directly"
     }
    ],
    "status": "confirmed",
@@ -511,6 +530,71 @@
    ]
   },
   {
+   "id": "melbourne-dental-clinic-2026-12-23",
+   "organisation": "Melbourne Dental Clinic",
+   "keys": [
+    "melbourne dental clinic"
+   ],
+   "parent_organisation": "University of Melbourne",
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Health",
+   "government_level": null,
+   "state": "VIC",
+   "attack_types": [
+    "Insider"
+   ],
+   "data_types": [
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-23",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "The University of Melbourne's teaching dental clinic said two former employees copied and removed information from its systems without authorisation. It said this was not a cyber attack and the data is contained.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-23",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Reported to OAIC"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-24",
+   "sources": [
+    {
+     "url": "https://dental.mthc.com.au/updates/",
+     "outlet": "dental.mthc.com.au",
+     "title": "Melbourne Dental Clinic: original source",
+     "date": "2026-12-23",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-23",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284",
+     "outlet": "ABC News",
+     "title": "Melbourne Dental Clinic: original source",
+     "date": "2026-12-23",
+     "primary": false
+    }
+   ]
+  },
+  {
    "id": "maggie-beer-holdings-2026-12-22",
    "organisation": "Maggie Beer Holdings",
    "keys": [
@@ -520,7 +604,13 @@
    "related_organisations": [
     "The Hamper Emporium",
     "Gifts Australia",
-    "Maggie Beer"
+    "Maggie Beer",
+    "Sheridan Outlet",
+    "IKEA Australia",
+    "Minimax",
+    "GUESS Australia",
+    "ALEXANDRA",
+    "Hello Molly"
    ],
    "third_parties": [
     "Yotpo"
@@ -635,6 +725,10 @@
     {
      "date": "2026-12-22",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Policyholders being notified"
     }
    ],
    "status": "confirmed",
@@ -679,7 +773,9 @@
     "nib"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "GU Health"
+   ],
    "third_parties": [],
    "sector": "Finance",
    "government_level": null,
@@ -711,6 +807,10 @@
     {
      "date": "2026-12-22",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Incident contained"
     }
    ],
    "status": "confirmed",
@@ -795,6 +895,10 @@
     {
      "date": "2026-12-22",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Public services shut down"
     }
    ],
    "status": "confirmed",
@@ -901,6 +1005,10 @@
     {
      "date": "2026-12-23",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Affected staff notified"
     }
    ],
    "status": "confirmed",
@@ -1203,6 +1311,10 @@
     {
      "date": "2026-12-24",
      "label": "Most systems restored"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Services restored"
     }
    ],
    "status": "confirmed",
@@ -1265,8 +1377,7 @@
    ],
    "data_types": [
     "name",
-    "contact",
-    "other"
+    "contact"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -1282,6 +1393,10 @@
     {
      "date": "2026-12-22",
      "label": "Customers emailed and disclosed"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Disclosed"
     }
    ],
    "status": "confirmed",
@@ -1318,7 +1433,14 @@
     "minimax"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "Maggie Beer Holdings",
+    "Sheridan Outlet",
+    "IKEA Australia",
+    "GUESS Australia",
+    "ALEXANDRA",
+    "Hello Molly"
+   ],
    "third_parties": [
     "Yotpo"
    ],
@@ -1381,7 +1503,14 @@
     "guess australia"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "Maggie Beer Holdings",
+    "Sheridan Outlet",
+    "IKEA Australia",
+    "Minimax",
+    "ALEXANDRA",
+    "Hello Molly"
+   ],
    "third_parties": [
     "Yotpo"
    ],
@@ -1442,7 +1571,9 @@
     "wild secrets"
    ],
    "parent_organisation": "PHE International",
-   "related_organisations": [],
+   "related_organisations": [
+    "Wild Secrets Lingerie"
+   ],
    "third_parties": [],
    "sector": "Retail",
    "government_level": null,
@@ -1468,6 +1599,10 @@
     {
      "date": "2026-12-11",
      "label": "Detected"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Became aware of breach"
     },
     {
      "date": "2026-12-21",
@@ -1556,6 +1691,10 @@
     {
      "date": "2026-12-23",
      "label": "Revised count published"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Count revised to 62 tenancies and 53 par"
     }
    ],
    "status": "confirmed",
@@ -1653,7 +1792,14 @@
     "ikea australia"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "Maggie Beer Holdings",
+    "Sheridan Outlet",
+    "Minimax",
+    "GUESS Australia",
+    "ALEXANDRA",
+    "Hello Molly"
+   ],
    "third_parties": [
     "Yotpo"
    ],
@@ -1720,7 +1866,7 @@
    "government_level": null,
    "state": "National",
    "attack_types": [
-    "Other"
+    "Data breach"
    ],
    "data_types": [],
    "records_affected": null,
@@ -1835,7 +1981,14 @@
     "sheridan outlet"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "Maggie Beer Holdings",
+    "IKEA Australia",
+    "Minimax",
+    "GUESS Australia",
+    "ALEXANDRA",
+    "Hello Molly"
+   ],
    "third_parties": [
     "Yotpo"
    ],
@@ -1895,7 +2048,12 @@
     "Bulk Nutrients",
     "Kmart",
     "Macro Mike",
-    "Volcom"
+    "Volcom",
+    "Maggie Beer Holdings",
+    "Sheridan Outlet",
+    "IKEA Australia",
+    "Minimax",
+    "GUESS Australia"
    ],
    "third_parties": [
     "Yotpo"
@@ -2300,12 +2458,20 @@
      "label": "Made public"
     },
     {
+     "date": "2026-12-19",
+     "label": "Incident made public"
+    },
+    {
      "date": "2026-12-22",
      "label": "Preliminary findings published"
     },
     {
      "date": "2026-12-22",
      "label": "Preliminary investigation findings publi"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Golfer details confirmed accessed via Mi"
     }
    ],
    "status": "confirmed",
@@ -4580,6 +4746,10 @@
     {
      "date": "2026-12-18",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Regulator notified (OAIC)"
     }
    ],
    "status": "confirmed",
@@ -4681,6 +4851,10 @@
      "label": "Supplier notified Feather & Noise"
     },
     {
+     "date": "2026-12-13",
+     "label": "Detected"
+    },
+    {
      "date": "2026-12-18",
      "label": "Customers notified"
     },
@@ -4773,6 +4947,10 @@
     {
      "date": "2026-12-13",
      "label": "Yotpo confirmed data copied"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Supplier confirmed data copied"
     },
     {
      "date": "2026-12-18",
@@ -4873,6 +5051,10 @@
     {
      "date": "2026-12-13",
      "label": "Yotpo said data was downloaded from its "
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Supplier said data downloaded"
     },
     {
      "date": "2026-12-18",
@@ -5047,6 +5229,10 @@
     {
      "date": "2026-12-19",
      "label": "Made public"
+    },
+    {
+     "date": "2026-12-19",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -5455,7 +5641,12 @@
     "Macro Mike",
     "Strandbags",
     "Simone Perele",
-    "Billabong"
+    "Billabong",
+    "P.E Nation",
+    "Mode Mischief",
+    "kikki.K",
+    "Kidstuff",
+    "JAG"
    ],
    "third_parties": [
     "Yotpo"
@@ -5493,6 +5684,10 @@
     {
      "date": "2026-12-18",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -5564,7 +5759,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -5643,7 +5838,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -5721,6 +5916,10 @@
     {
      "date": "2026-12-18",
      "label": "Made public"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -5777,6 +5976,10 @@
     {
      "date": "2026-12-18",
      "label": "Made public"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -5863,6 +6066,10 @@
      "label": "Breach occurred"
     },
     {
+     "date": "2026-12-11",
+     "label": "External party accessed a computer syste"
+    },
+    {
      "date": "2026-12-18",
      "label": "Disclosed"
     },
@@ -5877,6 +6084,10 @@
     {
      "date": "2026-12-18",
      "label": "ASD and OAIC notified"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Incident made public; ASD and OAIC notif"
     }
    ],
    "status": "confirmed",
@@ -5922,7 +6133,7 @@
    "records_affected": null,
    "detected_date": "2026-12-09",
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -5935,12 +6146,20 @@
      "label": "Detected"
     },
     {
+     "date": "2026-12-09",
+     "label": "Unauthorised access discovered"
+    },
+    {
      "date": "2026-12-18",
      "label": "Disclosed"
     },
     {
      "date": "2026-12-18",
      "label": "Made public via ASX"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Disclosed to ASX"
     }
    ],
    "status": "confirmed",
@@ -6016,7 +6235,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -6087,7 +6306,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -6158,7 +6377,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -6229,7 +6448,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -6285,7 +6504,11 @@
     "Huxbaby",
     "The Future Collective Company",
     "Strandbags",
-    "Volcom"
+    "Volcom",
+    "ELK The Label",
+    "Bras N Things",
+    "Bed Threads",
+    "Dr. Dough Donuts"
    ],
    "third_parties": [
     "Yotpo"
@@ -6300,7 +6523,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -6440,7 +6663,8 @@
     "Tiger Mist",
     "I.AM.GIA",
     "Huxbaby",
-    "The Future Collective Company (Nourished Life, Flora & Fauna)"
+    "The Future Collective Company (Nourished Life, Flora & Fauna)",
+    "JAG"
    ],
    "third_parties": [
     "Yotpo"
@@ -6510,7 +6734,8 @@
     "Tiger Mist",
     "I.AM.GIA",
     "Huxbaby",
-    "The Future Collective Company (Nourished Life, Flora & Fauna)"
+    "The Future Collective Company (Nourished Life, Flora & Fauna)",
+    "JAG"
    ],
    "third_parties": [
     "Yotpo"
@@ -6580,7 +6805,8 @@
     "Tiger Mist",
     "I.AM.GIA",
     "Huxbaby",
-    "The Future Collective Company (Nourished Life, Flora & Fauna)"
+    "The Future Collective Company (Nourished Life, Flora & Fauna)",
+    "JAG"
    ],
    "third_parties": [
     "Yotpo"
@@ -6654,7 +6880,8 @@
     "Bed Threads",
     "Huxbaby",
     "The Future Collective Company (Nourished Life, Flora & Fauna)",
-    "Card.Gift"
+    "Card.Gift",
+    "JAG"
    ],
    "third_parties": [
     "Yotpo"
@@ -6965,6 +7192,10 @@
     {
      "date": "2026-12-13",
      "label": "Yotpo confirmed access"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Yotpo confirmed incident"
     },
     {
      "date": "2026-12-18",
@@ -7330,6 +7561,10 @@
     {
      "date": "2026-12-18",
      "label": "Usernames and email addresses likely com"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Usernames and emails likely compromised"
     },
     {
      "date": "2026-12-21",
@@ -7889,6 +8124,10 @@
      "label": "Supplier confirmed data accessed"
     },
     {
+     "date": "2026-12-13",
+     "label": "Supplier confirmed data access"
+    },
+    {
      "date": "2026-12-17",
      "label": "Customers notified"
     },
@@ -8260,7 +8499,9 @@
    "detected_date": null,
    "disclosed_date": "2026-12-17",
    "data_confirmed_taken": true,
-   "threat_actors": [],
+   "threat_actors": [
+    "Unnamed third party"
+   ],
    "ransom_demands": [],
    "data_for_sale": false,
    "asx_listed": null,
@@ -8369,6 +8610,13 @@
      "url": "https://assured.au/insights/australian-breach-tracker/",
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://au.loopearplugs.com/pages/yotpo-incidents-notice",
+     "outlet": "au.loopearplugs.com",
+     "title": "Bydee: original source",
      "date": "2026-12-17",
      "primary": false
     }
@@ -8706,6 +8954,10 @@
     {
      "date": "2026-12-11",
      "label": "Yotpo disconnected"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Yotpo disconnected from other systems"
     },
     {
      "date": "2026-12-17",
@@ -9048,6 +9300,10 @@
     {
      "date": "2026-12-13",
      "label": "Discovered"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Supplier told Decjuba of breach"
     },
     {
      "date": "2026-12-16",
@@ -9736,7 +9992,9 @@
     "Mr Vitamins",
     "Decjuba",
     "SABA",
-    "Billabong"
+    "Billabong",
+    "Kathmandu",
+    "Oboz"
    ],
    "third_parties": [
     "Yotpo"
@@ -9768,6 +10026,10 @@
      "label": "Detected"
     },
     {
+     "date": "2026-12-13",
+     "label": "Learned of breach"
+    },
+    {
      "date": "2026-12-16",
      "label": "Customers notified"
     },
@@ -9778,6 +10040,10 @@
     {
      "date": "2026-12-16",
      "label": "Regulators notified"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Customers notified; OAIC and NZ Privacy "
     }
    ],
    "status": "confirmed",
@@ -9818,6 +10084,13 @@
      "url": "https://assured.au/insights/australian-breach-tracker/",
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
+     "date": "2026-12-16",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261217050934/https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+     "outlet": "web.archive.org",
+     "title": "KMD Brands: original source",
      "date": "2026-12-16",
      "primary": false
     }
@@ -10154,6 +10427,10 @@
      "label": "Happened"
     },
     {
+     "date": "2026-12-08",
+     "label": "Access began"
+    },
+    {
      "date": "2026-12-11",
      "label": "Unauthorised access ended"
     },
@@ -10255,6 +10532,10 @@
     {
      "date": "2026-12-16",
      "label": "Cyber Security NSW declared major cyber "
+    },
+    {
+     "date": "2026-12-16",
+     "label": "NSW Government said records may be affec"
     }
    ],
    "status": "confirmed",
@@ -10537,6 +10818,13 @@
      "url": "https://assured.au/insights/australian-breach-tracker/",
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
+     "date": "2026-12-16",
+     "primary": false
+    },
+    {
+     "url": "https://au.loopearplugs.com/pages/yotpo-incidents-notice",
+     "outlet": "au.loopearplugs.com",
+     "title": "Billini: original source",
      "date": "2026-12-16",
      "primary": false
     }
@@ -11862,6 +12150,10 @@
      "label": "Data accessed window start"
     },
     {
+     "date": "2026-10-15",
+     "label": "Data accessed from"
+    },
+    {
      "date": "2026-10-22",
      "label": "Data access ended"
     },
@@ -11880,6 +12172,10 @@
     {
      "date": "2026-10-22",
      "label": "Data accessed window end"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "Data access window ended"
     },
     {
      "date": "2026-12-15",
@@ -12135,6 +12431,10 @@
      "label": "Disclosed"
     },
     {
+     "date": "2026-12-15",
+     "label": "Customers emailed and OAIC notified"
+    },
+    {
      "date": "2026-12-16",
      "label": "Disclosed"
     }
@@ -12161,6 +12461,13 @@
      "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
      "outlet": "yotpo.com",
      "title": "Billabong Group: original source",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+     "outlet": "smartcompany.com.au",
+     "title": "Billabong: original source",
      "date": "2026-12-15",
      "primary": false
     },
@@ -12250,7 +12557,7 @@
     "name",
     "contact"
    ],
-   "records_affected": null,
+   "records_affected": 22,
    "detected_date": null,
    "disclosed_date": "2026-12-15",
    "data_confirmed_taken": null,
@@ -12266,8 +12573,16 @@
      "label": "Incident period start"
     },
     {
+     "date": "2026-11-20",
+     "label": "Incident start"
+    },
+    {
      "date": "2026-12-05",
      "label": "Incident period end"
+    },
+    {
+     "date": "2026-12-05",
+     "label": "Incident end"
     },
     {
      "date": "2026-12-15",
@@ -12478,6 +12793,10 @@
     {
      "date": "2026-12-15",
      "label": "NSW Privacy Commissioner notified"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "NSW Privacy Commissioner and affected pe"
     }
    ],
    "status": "confirmed",
@@ -12942,6 +13261,10 @@
     {
      "date": "2026-12-16",
      "label": "Mapping system offline until at least"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "GIS system offline until at least"
     }
    ],
    "status": "confirmed",
@@ -13105,7 +13428,12 @@
     "Kmart",
     "Macro Mike",
     "Volcom",
-    "Strandbags"
+    "Strandbags",
+    "Maggie Beer Holdings",
+    "Sheridan Outlet",
+    "IKEA Australia",
+    "Minimax",
+    "GUESS Australia"
    ],
    "third_parties": [
     "Triple Whale",
@@ -13159,6 +13487,10 @@
     {
      "date": "2026-10-31",
      "label": "Supplier confirmed unauthorised access"
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Unauthorised access confirmed by supplie"
     },
     {
      "date": "2026-12-14",
@@ -13400,7 +13732,7 @@
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
-   "asx_listed": null,
+   "asx_listed": false,
    "summary": "Nala told customers an unnamed third-party provider reported unauthorised access and download of customer names, emails and phone numbers. Payment details and passwords were not involved.",
    "summary_from_primary": false,
    "milestones": [
@@ -13411,6 +13743,10 @@
     {
      "date": "2026-12-14",
      "label": "Regulator notified"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "OAIC notified"
     }
    ],
    "status": "confirmed",
@@ -13741,6 +14077,10 @@
     {
      "date": "2026-12-13",
      "label": "Threat contained"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Threat identified and contained"
     }
    ],
    "status": "confirmed",
@@ -14646,6 +14986,10 @@
      "label": "Suspicious activity on BrokerEngine"
     },
     {
+     "date": "2026-12-12",
+     "label": "Suspicious activity"
+    },
+    {
      "date": "2026-12-13",
      "label": "Disclosed"
     },
@@ -14708,6 +15052,10 @@
     {
      "date": "2026-12-14",
      "label": "ASX told BrokerEngine platform taken off"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Took BrokerEngine platform offline; told"
     },
     {
      "date": "2026-12-17",
@@ -14984,8 +15332,24 @@
      "label": "Supplier incident window start"
     },
     {
+     "date": "2026-11-20",
+     "label": "Supplier incident period began"
+    },
+    {
+     "date": "2026-11-20",
+     "label": "Incident period began"
+    },
+    {
      "date": "2026-11-29",
      "label": "Supplier incident window end"
+    },
+    {
+     "date": "2026-11-29",
+     "label": "Supplier incident period ended"
+    },
+    {
+     "date": "2026-11-29",
+     "label": "Incident period ended"
     },
     {
      "date": "2026-12-11",
@@ -15140,7 +15504,8 @@
     "name",
     "contact",
     "address",
-    "dob"
+    "dob",
+    "financial"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -15836,7 +16201,9 @@
     "Data breach"
    ],
    "data_types": [
-    "health"
+    "health",
+    "name",
+    "contact"
    ],
    "records_affected": null,
    "detected_date": "2026-12-08",
@@ -16006,6 +16373,10 @@
     {
      "date": "2026-12-09",
      "label": "Unauthorised access identified"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "Discovered"
     },
     {
      "date": "2026-12-10",
@@ -16339,6 +16710,10 @@
      "label": "Staff log-in shared with scammer"
     },
     {
+     "date": "2026-12-09",
+     "label": "Happened"
+    },
+    {
      "date": "2026-12-10",
      "label": "Disclosed"
     },
@@ -16385,6 +16760,10 @@
     {
      "date": "2026-12-18",
      "label": "Department confirmed over 11,600 files a"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "More than 11,600 files accessed confirme"
     }
    ],
    "knock_on": [],
@@ -17063,6 +17442,10 @@
     {
      "date": "2026-11-30",
      "label": "Checkout compromised"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Compromise began"
     },
     {
      "date": "2026-12-07",
@@ -18397,8 +18780,16 @@
      "label": "NSW Supreme Court interim orders obtaine"
     },
     {
+     "date": "2026-12-17",
+     "label": "NSW Supreme Court interim orders first m"
+    },
+    {
      "date": "2026-12-23",
      "label": "Interim orders continued"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Court orders continued"
     }
    ],
    "knock_on": [],
@@ -18656,7 +19047,7 @@
    "related_organisations": [],
    "third_parties": [],
    "sector": "Health",
-   "government_level": null,
+   "government_level": "State",
    "state": "VIC",
    "attack_types": [
     "Unauthorised access",
@@ -18677,6 +19068,10 @@
     {
      "date": "2026-12-03",
      "label": "Detected"
+    },
+    {
+     "date": "2026-12-03",
+     "label": "Discovered"
     },
     {
      "date": "2026-12-07",
@@ -18958,6 +19353,10 @@
      "label": "Detected"
     },
     {
+     "date": "2026-12-02",
+     "label": "Discovered"
+    },
+    {
      "date": "2026-12-05",
      "label": "Disclosed"
     },
@@ -19045,6 +19444,10 @@
     {
      "date": "2026-11-22",
      "label": "Happened"
+    },
+    {
+     "date": "2026-11-22",
+     "label": "Incident occurred"
     },
     {
      "date": "2026-12-04",
@@ -19287,6 +19690,10 @@
     {
      "date": "2026-12-23",
      "label": "NSW Supreme Court injunction obtained"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Court injunction obtained"
     }
    ],
    "knock_on": [],
@@ -21235,6 +21642,14 @@
      "date": "2026-12-24",
      "primary": false,
      "note": "Rival Coles expects higher earnings from Woolworths' cyber disruption; Coles not breached"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWHFuck95cTk5X0tRS1FTbnNQU1ZId0t3aGRqYjZyTUo0QkRfOTlqLVVSSnd2ZG5XRUtKczdOdmxVamN3ZGtUN3Jhc3VKbUREUzFEM2Fmc3BoTzM2dHZic2dubVczcE5wLUJvNk80RVNTdnNmbHhYY01jbmJHY09vRlpST2tTeHgxYmpJSnJNYjEweEd6NkdwQm1XMUx0el9OZnhsQ2RubDZNZ3o4czdzX2MxNWlMc3BOd21rY2s1anFqOXNFZzNZQV9hWm92UFZMN3lYUTNVU1NLSmFSOHZBOE9lVjN3YkkxZ21tbGo1b0hhUWdCS1dpUVNoVDctVnVTLWlR?oc=5",
+     "outlet": "Gold Coast Bulletin",
+     "title": "Gold Coast Mayor ‘confident’ ratepayer data safe as Woolworths hit with $1.1bn cyber crisis",
+     "date": "2026-12-24",
+     "primary": false,
+     "note": "Headline-only report of a $1.1bn cyber crisis; Gold Coast mayor says ratepayer data safe."
     }
    ],
    "milestones": [
@@ -21303,6 +21718,14 @@
      "label": "Second incident; online shopping taken o"
     },
     {
+     "date": "2026-12-08",
+     "label": "Second incident shut online shopping"
+    },
+    {
+     "date": "2026-12-08",
+     "label": "Second incident; distribution centres mo"
+    },
+    {
      "date": "2026-12-10",
      "label": "Customer notice reported"
     },
@@ -21337,6 +21760,10 @@
     {
      "date": "2026-12-17",
      "label": "Interim NSW Supreme Court orders obtaine"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Interim NSW Supreme Court order obtained"
     }
    ],
    "knock_on": [
@@ -21667,6 +22094,10 @@
      "label": "Detected"
     },
     {
+     "date": "2026-12-02",
+     "label": "Discovered"
+    },
+    {
      "date": "2026-12-03",
      "label": "Disclosed"
     },
@@ -21677,6 +22108,10 @@
     {
      "date": "2026-12-03",
      "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-03",
+     "label": "Made public"
     },
     {
      "date": "2026-12-10",
@@ -22032,6 +22467,10 @@
     {
      "date": "2026-11-28",
      "label": "Detected"
+    },
+    {
+     "date": "2026-11-28",
+     "label": "Discovered"
     },
     {
      "date": "2026-12-03",
@@ -22517,6 +22956,10 @@
     {
      "date": "2026-12-02",
      "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-02",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -22534,6 +22977,13 @@
      "url": "https://assured.au/insights/australian-breach-tracker/",
      "outlet": "Assured breach tracker",
      "title": "Listed in breach tracker",
+     "date": "2026-12-02",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261216220413/https://www.murdoch.edu.au/mymurdoch/announcements/cybersecurity-incident--turnitin",
+     "outlet": "web.archive.org",
+     "title": "Murdoch University: original source",
      "date": "2026-12-02",
      "primary": false
     }
@@ -22586,6 +23036,13 @@
      "title": "Lorna Jane: original source",
      "date": "2026-11-30",
      "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261210221049/https://www.news.com.au/finance/business/retail/lorna-jane-hacked-warns-customers-to-please-be-cautious/news-story/5e1e895692cbc61c68df62cf7f922abc",
+     "outlet": "web.archive.org",
+     "title": "Lorna Jane: original source",
+     "date": "2026-11-30",
+     "primary": false
     }
    ],
    "milestones": [
@@ -22612,6 +23069,10 @@
     {
      "date": "2026-11-30",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Made public"
     }
    ],
    "knock_on": [],
@@ -22754,6 +23215,10 @@
     {
      "date": "2026-12-22",
      "label": "Correction issued"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Correction published"
     }
    ],
    "knock_on": [],
@@ -23070,6 +23535,10 @@
      "label": "Detected"
     },
     {
+     "date": "2026-11-16",
+     "label": "Malicious code stopped"
+    },
+    {
      "date": "2026-11-24",
      "label": "Disclosed"
     },
@@ -23163,6 +23632,10 @@
     {
      "date": "2026-11-23",
      "label": "IT systems shut down"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "Detected"
     },
     {
      "date": "2026-11-24",
@@ -23316,6 +23789,13 @@
      "primary": true
     },
     {
+     "url": "https://announcements.asx.com.au/asxpdf/20261125/pdf/",
+     "outlet": "ASX announcement",
+     "title": "Peninsula Energy: original source",
+     "date": "2026-11-23",
+     "primary": true
+    },
+    {
      "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03166214-6A1356841",
      "outlet": "ASX announcement",
      "title": "Peninsula Energy Limited (PEN): Update on Lance Cyber Security Incident and Recovery Program",
@@ -23423,6 +23903,10 @@
      "label": "Detected"
     },
     {
+     "date": "2026-11-20",
+     "label": "Incident occurred"
+    },
+    {
      "date": "2026-11-23",
      "label": "Trading halt"
     },
@@ -23477,6 +23961,10 @@
     {
      "date": "2026-11-25",
      "label": "Voluntary trading suspension requested f"
+    },
+    {
+     "date": "2026-11-25",
+     "label": "Voluntary trading suspension requested o"
     }
    ],
    "knock_on": [],
@@ -23715,6 +24203,10 @@
     {
      "date": "2026-11-30",
      "label": "Clients told names, addresses, phone num"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Clients told personal and account data w"
     }
    ],
    "knock_on": [],
@@ -23778,6 +24270,10 @@
      "label": "Detected"
     },
     {
+     "date": "2026-11-03",
+     "label": "Discovered"
+    },
+    {
      "date": "2026-11-16",
      "label": "Disclosed"
     },
@@ -23788,6 +24284,10 @@
     {
      "date": "2026-11-18",
      "label": "Breach notice published"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "Incident made public"
     }
    ],
    "knock_on": [],
@@ -23827,6 +24327,10 @@
     {
      "date": "2026-11-16",
      "label": "Incident made public via ASX"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -24388,7 +24892,8 @@
     "contact",
     "id_documents",
     "financial",
-    "credentials"
+    "credentials",
+    "name"
    ],
    "records_affected": null,
    "detected_date": "2026-11-10",
@@ -24406,12 +24911,20 @@
      "label": "Detected"
     },
     {
+     "date": "2026-11-10",
+     "label": "Discovered"
+    },
+    {
      "date": "2026-11-14",
      "label": "Disclosed"
     },
     {
      "date": "2026-11-14",
      "label": "Customers contacted"
+    },
+    {
+     "date": "2026-11-14",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -24526,7 +25039,8 @@
     "Bookeasy",
     "ACT Government (campsite and VisitCanberra bookings)",
     "Parks Victoria",
-    "Queensland Parks and Wildlife Service"
+    "Queensland Parks and Wildlife Service",
+    "ACT Government"
    ],
    "third_parties": [
     "Bookeasy"
@@ -24606,7 +25120,8 @@
     "Bookeasy",
     "Queensland Parks and Wildlife Service",
     "ACT Government (campsite and VisitCanberra bookings)",
-    "National Parks and Wildlife Service South Australia"
+    "National Parks and Wildlife Service South Australia",
+    "ACT Government"
    ],
    "third_parties": [
     "Bookeasy"
@@ -24705,7 +25220,8 @@
     "Bookeasy",
     "Parks Victoria",
     "ACT Government (campsite and VisitCanberra bookings)",
-    "National Parks and Wildlife Service South Australia"
+    "National Parks and Wildlife Service South Australia",
+    "ACT Government"
    ],
    "third_parties": [
     "Bookeasy"
@@ -24717,7 +25233,8 @@
     "Third party"
    ],
    "data_types": [
-    "contact"
+    "contact",
+    "name"
    ],
    "records_affected": null,
    "detected_date": null,
@@ -24908,6 +25425,13 @@
      "title": "Bookeasy: original source",
      "date": "2026-11-11",
      "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-11-12/queensland-parks-booking-system-hacked/107376788",
+     "outlet": "ABC News",
+     "title": "Bookeasy: original source",
+     "date": "2026-11-11",
+     "primary": false
     }
    ],
    "milestones": [
@@ -24918,6 +25442,14 @@
     {
      "date": "2026-10-28",
      "label": "Incident occurred"
+    },
+    {
+     "date": "2026-10-28",
+     "label": "Unauthorised access window start"
+    },
+    {
+     "date": "2026-11-01",
+     "label": "Unauthorised access window end"
     },
     {
      "date": "2026-11-10",
@@ -24956,6 +25488,10 @@
     {
      "organisation": "Parks Victoria",
      "impact": "National park booking system disrupted; suspicious messages reported"
+    },
+    {
+     "organisation": "Queensland Parks and Wildlife Service",
+     "impact": "Booking customers' data exposed; issued security notice to customers"
     }
    ],
    "status": "confirmed"
@@ -25045,6 +25581,20 @@
      "primary": false
     },
     {
+     "url": "https://web.archive.org/web/20261215143435/https://www.smartcompany.com.au/information-technology/who-gives-a-crap-data-breach-raises-questions-over-third-party-security-risks/",
+     "outlet": "web.archive.org",
+     "title": "Who Gives A Crap: original source",
+     "date": "2026-11-08",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261216121838/https://www.abc.net.au/news/2026-11-08/who-gives-a-crap-hack/107359858",
+     "outlet": "web.archive.org",
+     "title": "Who Gives A Crap: original source",
+     "date": "2026-11-08",
+     "primary": false
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcWxMSUlMdlNwQjFOT29ORTJoVFMyNkZrNk8wN0dPYl95dnBwUXBtcm83U2F5RkxiNGpoRXJ1Yy1tRlJGZ05vY2xXR2swb3JDWEtNSjg1aktrTUdONWdIWWNLNW1mdGNtUE1md2ZPcGY0QVdNV1RmZVBrYW9DQ3lQdFVESy1RZzhvUk9xWGl3Q1dKY01ENUNXQXBBSEhWU3hYUEhza1hpWlI2SWlsT3BZWTBZUWFpSEZmU09jTVdaSzFYYkppejdlQXlNRm0yUQ?oc=5",
      "outlet": "SmartCompany",
      "title": "Who Gives A Crap data breach raises questions over third-party security risks",
@@ -25083,8 +25633,16 @@
      "label": "Breach window began"
     },
     {
+     "date": "2026-10-30",
+     "label": "Access window start"
+    },
+    {
      "date": "2026-11-01",
      "label": "Breach window ended"
+    },
+    {
+     "date": "2026-11-01",
+     "label": "Access window end"
     },
     {
      "date": "2026-11-06",
@@ -25249,6 +25807,13 @@
     {
      "url": "https://www.cyberdaily.au/security/14406-exclusive-epichealth-medical-clinics-confirm",
      "outlet": "Cyber Daily",
+     "title": "Epichealth Medical Clinics: original source",
+     "date": "2026-11-05",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261213193217/https://www.cyberdaily.au/security/14406-exclusive-epichealth-medical-clinics-confirms-ransomware-related-data-breach",
+     "outlet": "web.archive.org",
      "title": "Epichealth Medical Clinics: original source",
      "date": "2026-11-05",
      "primary": false
@@ -25558,6 +26123,10 @@
     {
      "date": "2026-11-03",
      "label": "ACSC and OAIC informed"
+    },
+    {
+     "date": "2026-11-03",
+     "label": "Regulators informed"
     }
    ],
    "status": "confirmed",
@@ -25863,14 +26432,17 @@
    ],
    "parent_organisation": null,
    "related_organisations": [],
-   "third_parties": [],
+   "third_parties": [
+    "RMS Cloud"
+   ],
    "sector": "Travel and hospitality",
    "government_level": null,
    "state": "NSW",
    "attack_types": [
     "Unauthorised access",
     "Data breach",
-    "Ransomware"
+    "Ransomware",
+    "Third party"
    ],
    "data_types": [
     "name",
@@ -25939,6 +26511,10 @@
     {
      "date": "2026-10-26",
      "label": "Incident contained"
+    },
+    {
+     "date": "2026-10-26",
+     "label": "Contained"
     }
    ],
    "knock_on": [],
@@ -26382,6 +26958,10 @@
     {
      "date": "2026-10-15",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-10-15",
+     "label": "Australian Cyber Security Centre notifie"
     }
    ],
    "knock_on": [],
@@ -26413,7 +26993,7 @@
    "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
-   "data_for_sale": false,
+   "data_for_sale": true,
    "asx_listed": false,
    "summary": "An unauthorised party accessed one server holding Mandurah SES historical records from before 2022. The WA Government says no other systems were affected and operations were unaffected.",
    "summary_from_primary": false,
@@ -26560,7 +27140,7 @@
    "parent_organisation": null,
    "related_organisations": [],
    "third_parties": [
-    "Unnamed supplier"
+    "Shopify"
    ],
    "sector": "Retail",
    "government_level": null,
@@ -27191,6 +27771,10 @@
     {
      "date": "2026-12-11",
      "label": "Said client platform databases were not "
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Client platform databases not accessed; "
     }
    ],
    "knock_on": [],
