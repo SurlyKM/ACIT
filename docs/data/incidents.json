@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T23:19:24+00:00",
+  "updated": "2026-12-27T15:07:56+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,18 +8,18 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 259,
-  "source_count": 1866,
+  "incident_count": 268,
+  "source_count": 1922,
   "pipeline": {
-   "articles_processed": 2013,
-   "duplicates_skipped": 11841,
-   "prefilter_skipped": 298,
-   "prefilter_attached": 179
+   "articles_processed": 2048,
+   "duplicates_skipped": 12015,
+   "prefilter_skipped": 311,
+   "prefilter_attached": 184
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 114
+    "items": 145
    },
    "ASX announcements": {
     "ok": true,
@@ -58,6 +58,75 @@
  },
  "incidents": [
   {
+   "id": "beginning-boutique-2026-12-27",
+   "organisation": "Beginning Boutique",
+   "keys": [
+    "beginning boutique"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": "2026-12-13",
+   "disclosed_date": "2026-12-27",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Beginning Boutique said customer names, emails, some phone numbers and order details were downloaded in the Yotpo breach. Payment details and passwords were not involved.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-13",
+     "label": "Detected"
+    },
+    {
+     "date": "2026-12-27",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://www.beginningboutique.com.au/pages/data-security-update",
+     "outlet": "beginningboutique.com.au",
+     "title": "Beginning Boutique: original source",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Beginning Boutique: original source",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-27",
+     "primary": false
+    }
+   ]
+  },
+  {
    "id": "hellofresh-australia-2026-12-26",
    "organisation": "HelloFresh Australia",
    "keys": [
@@ -91,6 +160,10 @@
     {
      "date": "2026-12-21",
      "label": "Detected"
+    },
+    {
+     "date": "2026-12-21",
+     "label": "Discovered"
     },
     {
      "date": "2026-12-26",
@@ -187,17 +260,23 @@
     "Beefeater BBQ",
     "Unilux"
    ],
-   "third_parties": [],
+   "third_parties": [
+    "Unnamed supplier"
+   ],
    "sector": "Retail",
    "government_level": null,
    "state": "National",
    "attack_types": [
-    "Card skimming"
+    "Card skimming",
+    "Third party",
+    "Unauthorised access"
    ],
    "data_types": [
-    "financial"
+    "financial",
+    "name",
+    "contact"
    ],
-   "records_affected": null,
+   "records_affected": 18000,
    "detected_date": null,
    "disclosed_date": "2026-12-25",
    "data_confirmed_taken": null,
@@ -205,8 +284,8 @@
    "ransom_demands": [],
    "data_for_sale": false,
    "asx_listed": false,
-   "summary": "Electrolux Australia stopped payments on its websites while investigating reported card skimming code on five Australian online stores. Whether customer or payment details were taken is unconfirmed.",
-   "summary_from_primary": false,
+   "summary": "Electrolux warned that personal data of about 18,000 customers in Australia may have been compromised in a cyberattack.",
+   "summary_from_primary": true,
    "milestones": [
     {
      "date": "2026-09-01",
@@ -223,12 +302,52 @@
     {
      "date": "2026-12-25",
      "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-27",
+     "label": "About 18,000 customers may be affected"
+    },
+    {
+     "date": "2026-12-27",
+     "label": "Disclosed"
     }
    ],
    "status": "confirmed",
    "knock_on": [],
    "first_seen": "2026-12-25",
    "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXlpNDRud3IyeGp3dXhRRjNKd2s0elJyck9Hb2lDNWVuVmlPNHVFRGpsSEZDeEpQM21lb2FSZUEzVUQwanhwQ2s1b2txaEJFdHpFdGZBbzBIX2t1RzRkU29ZaWhlbXRaS2tKR0JFeFoyWnh2X21UX0s4YmRLOG1YVlkyVWI1YWtWbVpmSWk5U3BNU0RCdFNQX2I5bkJjWU5aTTRGeg?oc=5",
+     "outlet": "Informat.ro",
+     "title": "Electrolux warns that, following a cyberattack, the personal data of approximately 18,000 customers in Australia may have been compromised",
+     "date": "2026-12-27",
+     "primary": true,
+     "note": "Electrolux warns personal data of about 18,000 Australian customers may be compromised"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmNlNVktV0REQ3hYdHlwMEpkdjNDN251Tms1OWE3dy15Z3R5M1AtVzI3X0c1MUtpUXJwSEM0ZFdoaks1Y1NkRlJQVXpSelRrb014MVpFVTRjMVlFSVlFZ0swamRmaXNSX1Vkell5dW9aRFo1bFF4QXozeU1qYmlOWlVwaEI4TDJlQnhEcjJNS1REYWFoN21nYjg2YXQzU2F4UG91TTZHaw?oc=5",
+     "outlet": "The Nation (Pakistan )",
+     "title": "Electrolux says Australian cyberattack may affect 18,000 customers",
+     "date": "2026-12-27",
+     "primary": true,
+     "note": "Company says an Australian cyberattack may affect about 18,000 customers"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5",
+     "outlet": "Reuters",
+     "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+     "date": "2026-12-27",
+     "primary": true,
+     "note": "Cyberattack on Australian online stores; may affect 18,000 customers"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWDFzZVgxM195NTBsUnljUDRPVXBVVnEyZkI1ZEpqX2xTNTIxNG9EZjZRWlhNdm4yVXY5ekxEZW9hWXY3dmJtQnpPN3hCb3JRc1NUaEw1RE1IWUNLcDdYNFI2RVJHclN1SGlIcXBKVWdZM3dTaXBQX2tqUDdVeGdUMENuTHh1U1FYMHRURVh1YmYyejh0?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Electrolux says 18,000 customers' credit card details may be stolen",
+     "date": "2026-12-27",
+     "primary": true,
+     "note": "Electrolux says about 18,000 customers' credit card details may be stolen"
+    },
     {
      "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
      "outlet": "ABC News",
@@ -265,12 +384,81 @@
      "primary": false
     },
     {
+     "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+     "outlet": "ABC News",
+     "title": "Electrolux Australia: original source",
+     "date": "2026-12-25",
+     "primary": false
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNnlEZGhZeml2R0FDTFNxWk5vWDhNMF9SVFhSRnRIbHB6SThWZmszV0ZBTWVzWk9Kc0twM0xCRHgwak54a0dvY3RxYUI3VWlOeGV2QXJzdS1oQS1BSkxYUEtqSjc2TUZxaTBaRG1IUnU1S0gyZW9oQlFoNXJmWGZ2aU8wQUlPdVgxNzFNOGhjX1U2N0xEajRucklGUjQtSE5TYXVkRTRudU02ZkxQZDk5Q2pVNHdnbmxUTllQYjN3bk1iTGpJMmlBelZBRzlZRHE4UDQySEx4RExWLUQwWEdFTXVIaG9qajl5d3FKMUl1VlVBVUZUQ0JNV0hn0gH_AUFVX3lxTE01Rk1HYUZZOEFfd3JfQnlEb1hLNXd6eE0yUWRSSGc1bENnYWRGQ19udWdnRlk4UlZiUDRXcGZfWlFNLUNGcEJGZG1SUzVuQXZNNHF5cjJqNFhOV29QUjE5SzUyc1FFY28zM01GSGR0d1ItY05ub3p0dlBpLUxra2VTZkhRNzN0bFY0LWMtVElZbGxXdmdRVDJJZHM3Mll4Ny04djNWNHhYQTRsQkdxalhwR3hyS1MzTUc4LXZJSnpQeFlJcU5nNmhiaXBLWGlJNFVRMm43SlFYdF9vcFRkYi1kUzB2cWxBY3BJSXpQUjA0RHltMnFoSURzSDRwMUc1WQ?oc=5",
      "outlet": "7NEWS",
      "title": "Electrolux shuts down payment gateways on five Australian retail websites following months-long card-skimming attack",
      "date": "2026-12-26",
      "primary": false,
      "note": "Payment gateways shut on five Australian retail websites after months-long skimming attack."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWG5tU2F0c0hFZFR1eElSWkxtTlp6SDktVEo3WXMtTWd0MURMeHQzNVBlMC04S2NINmJ0TmlaWmxXT2JVckN3bm5MN3haMTF4N1UzWHNLak5nSGh5LUZUdlczaGowNlhVZHBSUkpjQ3NGcU0zSnpJU05JajRRbEtVdDVsb0xsWGNob1MwcmRqRHo4cGZqdkhZVU10ekE1b3A1RmFLNG9VdDRQX0VPZjZtMWlfTFpDMWRtVWVjTEV4ZXRCOXJJRVduVXhhLUpSdERJT0o4REhZRnlqZkh1Rjl3WVNQUlNwc0hZ?oc=5",
+     "outlet": "The Nightly",
+     "title": "Credit cards among data compromised in Electrolux hack",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMXNzc3lvcjhwZ1drXzk5WU14Vzc3RW5BRVc4cUpkcW44T2ozVWs3cXVLV1lNbnQ0ZVdrcmxIRXNPVWcxWVJkZWp3eWt5NUYybjZmWmRGcFEwSEljaDlOWkE1QS1UN1ktcWpmVXgxOW45US1lZzM4ZURzd3M0eGpialRiZ2tRMmJ2bnE2MXd4azQxQ0xOZlE?oc=5",
+     "outlet": "eia.media",
+     "title": "Cyberattack affects five Electrolux online stores · EIA",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODRQY2k3TUlnZjQ1OVB3cGc0LVRzYUFodWVtVDBoTUpFVFlpV1gxUzdLTE1qLS12ZnpLMjB2MkE2LUM2eVc2aG43YVdJS1MzekduVFpmYVpyU2hLaDJzQW03akc5RnprSl9fbDlOUXhaMV9SZDhfMHp4SXpReEVSNFpMaUYtU3drc3UxdFZZWTZWTU9OTkF4TmNDaTAyTWNiajhlSzdMWl9BYTjSAbABQVVfeXFMUGVYUTNYYkFmQmtSdFdJRFJ5NldfYzBNY2RwSE9mYVVnMVR2OVZpV244ZWMtNzcxZzFKYUZFdWJrWEdfREF1OG5BbE9CMDNHcTdJWDNiUThXWGkzN1ktbVBfYURCclZseEhIZkdBNW5id0x2T2pXbXNEdTViUktZWnJiUnBtSkl1MTE4c0hETEc0eWJBTjlzU2VjYmxUSDZPWFo5MklzbFQ5THh0cHVjOEQ?oc=5",
+     "outlet": "Daily Sabah",
+     "title": "Some 18K customers impacted in Electrolux cyberattack in Australia | Daily Sabah",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Reports about 18,000 Australian customers affected by a cyberattack on Electrolux."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9CdnVGOU8xelEtZi1tdHdMTHNRVnFlT2F2TmVhdS0xaWpPZjE1NUtXLWlZbElVcVM5Y2laYXRieGZQR2NmMm1ybldwTHhwV0NMZ1JWV3YzdjhaZnJsb1JuZTNEWWhhcDY4R1RKMjZPa2pQZHRwUGtDWjlLcThvVFBB?oc=5",
+     "outlet": "Yahoo News Australia",
+     "title": "Cards leaked in Electrolux hack, Bunnings buyers warned",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Card details reportedly leaked; Bunnings buyers warned to check accounts"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVYtWnJsQkpKNE9Bd2UtSXZEN1VabVU1dXc5eGhqMHBacUF3YTBzclZZLXNBd1JMWGdHbTNsY0t5VzJIVklvOVItZlEtNWxIcFB2clFLeVJUdU9zVW1zbUNYZEV6aG82Ni1wUnAxR0Mwd2ZpbnZWMko3Z1lERjlGN0RRV0ZURmExTjVYWjZWVHJVTHNLNzNOSHhKVQ?oc=5",
+     "outlet": "shattered.io",
+     "title": "Electrolux Cyberattack May Hit 18,000 Australian Shoppers",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Headline reports possible cyberattack affecting about 18,000 Australian shoppers; details unconfirmed."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdE9lX0l6bWFhc2JuU1I1TTNOQTBEcnlNX2F1VzhTekRqbWpWVXdpVERlMm1waWVlSnhJdGRTNjF3S1NOY3NSRGt5Z212eU9pX3U0S2RzN0FqRDI5eTZxT3V3Sng2S09sWFdwZW93Yzd5SDNkTzU3MzRKc0Nfd0VjMGc4TnZldHJzVXVGVlFEWVUtcndqNGNSaVVGMThLQjh5T0VvZg?oc=5",
+     "outlet": "The 420.in",
+     "title": "​Cyberattack on Electrolux Australian Online Stores May Have Exposed 18,000 Customers",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Cyberattack on Australian online stores may have exposed about 18,000 customers"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdHB3alNMQlBGbDIwXzFnLVhwd3FQYURMLUtldmp1X3c2alA3MnE4cW4tVG1qM0szY29qaXoyUFgzenBsS1B4aGlZN1pxdC14QlIzaGRySlJOTno5OGVtYXAxQmQwUkZPVmQ0Ulk2c2lkcmRtaGc0dGU2RmFtODRQMnFGMEQwS1pWdmI3UlcxSUxYcTJiZUwxQU1ROHR4SGZUaEczWDZHLWE1Ykd1VVdNcUVTeS1mczB0Z3RFb3NxWWFpUk9tMEtrMk9kemlwaE5FQi0xTnB3?oc=5",
+     "outlet": "UrduPoint",
+     "title": "Electrolux Cyberattack May Expose Data of 18,000 Australian Customers",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Cyberattack may have exposed data of about 18,000 Australian customers"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZDVUbmhmVHdwYndHLXlTOUZiMC1SckNDOEkwRGh4Ym9HSENqdTloajgyNUtnR2NkUGRTS2Nkd0JDN3FWZWRzZEhlZlQ1ci1ROGU0bHNLM09yUGtVOURMbzBKeHRFNE8tdG9QeWMzR05hZDZYQW9CcTRqa2Y3X1loZ0hFVXBmUndtdGVWQXZPVzg4MzdWSWNKV0pIU3R1cFU?oc=5",
+     "outlet": "Global Banking & Finance Review",
+     "title": "Electrolux Cyberattack May Affect 18,000 Australian Customers",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Cyberattack reported; may affect about 18,000 Australian customers"
     }
    ]
   },
@@ -518,6 +706,10 @@
     {
      "date": "2026-12-25",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-25",
+     "label": "Customer count stated as over 32,000"
     }
    ],
    "status": "confirmed",
@@ -905,6 +1097,14 @@
     {
      "date": "2026-12-24",
      "label": "Clients contacted"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Written directly to affected clients"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "25,000 clients contacted"
     }
    ],
    "status": "confirmed",
@@ -1036,6 +1236,10 @@
      "label": "Happened"
     },
     {
+     "date": "2026-12-18",
+     "label": "Access began"
+    },
+    {
      "date": "2026-12-19",
      "label": "Detected"
     },
@@ -1046,6 +1250,10 @@
     {
      "date": "2026-12-23",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -1211,6 +1419,10 @@
     {
      "date": "2026-12-23",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Customers and OAIC notified"
     }
    ],
    "status": "confirmed",
@@ -1521,6 +1733,20 @@
      "title": "Listed in breach tracker",
      "date": "2026-12-22",
      "primary": false
+    },
+    {
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+     "outlet": "thenightly.com.au",
+     "title": "Maggie Beer Holdings: original source",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Maggie Beer Holdings: original source",
+     "date": "2026-12-22",
+     "primary": false
     }
    ]
   },
@@ -1656,6 +1882,10 @@
     {
      "date": "2026-12-22",
      "label": "Policyholders being notified"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Customers notified"
     }
    ],
    "status": "confirmed",
@@ -1744,6 +1974,10 @@
     {
      "date": "2026-12-22",
      "label": "Public services shut down"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Disclosed; public services shut down"
     }
    ],
    "status": "confirmed",
@@ -1887,6 +2121,10 @@
      "label": "Began notifying affected individuals and"
     },
     {
+     "date": "2026-12-22",
+     "label": "Notifications began"
+    },
+    {
      "date": "2026-12-23",
      "label": "Disclosed"
     },
@@ -1897,6 +2135,10 @@
     {
      "date": "2026-12-23",
      "label": "Staff notified"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -2043,7 +2285,9 @@
     "act courts and tribunal"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "Epiq Australia"
+   ],
    "third_parties": [
     "Epiq Australia"
    ],
@@ -2054,7 +2298,7 @@
     "Third party"
    ],
    "data_types": [
-    "other"
+    "name"
    ],
    "records_affected": null,
    "detected_date": "2026-12-14",
@@ -2231,6 +2475,14 @@
     {
      "organisation": "Golf clubs using MiClub",
      "impact": "Online bookings lost during outage; systems offline"
+    },
+    {
+     "organisation": "Portsea Golf Club",
+     "impact": "Online bookings disrupted by MiClub systems outage"
+    },
+    {
+     "organisation": "Long Reef Golf Club",
+     "impact": "Online bookings disrupted by MiClub systems outage"
     }
    ],
    "first_seen": "2026-12-24",
@@ -2319,6 +2571,10 @@
     {
      "date": "2026-12-22",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Customers emailed"
     }
    ],
    "status": "confirmed",
@@ -2355,7 +2611,9 @@
     "boldens basketball club"
    ],
    "parent_organisation": null,
-   "related_organisations": [],
+   "related_organisations": [
+    "VentraIP"
+   ],
    "third_parties": [
     "VentraIP"
    ],
@@ -2446,6 +2704,201 @@
      "url": "https://www.insurancenews.com.au/local/urgent-probe-into-possible-agency-hack",
      "outlet": "insurancenews.com.au",
      "title": "High Street Underwriting Agency: original source",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-22",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "ecosa-2026-12-22",
+   "organisation": "Ecosa",
+   "keys": [
+    "ecosa"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Mattress retailer Ecosa told New Zealand customers that names, emails and order details were accessed in the Yotpo breach. No passwords or payment details were involved.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-22",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://www.nzherald.co.nz/nz/cyber-attacks-ecosa-joins-growing-list-of-companies-caught-up-in-hack-of-global-e-commerce-provider-yotpo/NTOPXCJYBVHK3GE7K24JEVX6CY/",
+     "outlet": "nzherald.co.nz",
+     "title": "Ecosa: original source",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Ecosa: original source",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-22",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "city-chic-2026-12-22",
+   "organisation": "City Chic",
+   "keys": [
+    "city chic"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "City Chic said historical customer names, emails and past order details may be affected by unauthorised access at Yotpo. Card details and passwords were not involved and its own systems were not involved.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-22",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Customers contacted"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://www.citychic.com.au/privacy-policy#yotpo-incident",
+     "outlet": "citychic.com.au",
+     "title": "City Chic: original source",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "City Chic: original source",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-22",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "ventraip-2026-12-22",
+   "organisation": "VentraIP",
+   "keys": [
+    "ventraip"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Acronis"
+   ],
+   "sector": "Technology",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "An attacker gained full access to some shared web hosting servers through a flaw in a third-party backup plugin. VentraIP said corporate systems and customer accounts panel were unaffected. Customer data copying is unconfirmed.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-22",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://whrl.pl/RgYK9x",
+     "outlet": "whrl.pl",
+     "title": "VentraIP: original source",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "url": "https://boldensbasketball.com/security-incident-22-12-2026/",
+     "outlet": "boldensbasketball.com",
+     "title": "VentraIP: original source",
      "date": "2026-12-22",
      "primary": false
     },
@@ -2728,6 +3181,10 @@
     {
      "date": "2026-12-19",
      "label": "Attack began"
+    },
+    {
+     "date": "2026-12-19",
+     "label": "Happened (credentials used, 19-20 Dec)"
     },
     {
      "date": "2026-12-20",
@@ -3153,7 +3610,7 @@
    "third_parties": [],
    "sector": "Health",
    "government_level": null,
-   "state": "Unknown",
+   "state": "TAS",
    "attack_types": [
     "Unauthorised access"
    ],
@@ -3188,6 +3645,74 @@
      "url": "https://integratedliving.org.au/cyber-security-incident-update/",
      "outlet": "integratedliving.org.au",
      "title": "integratedliving Australia: original source",
+     "date": "2026-12-21",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-21",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "farmers-pick-2026-12-21",
+   "organisation": "Farmers Pick",
+   "keys": [
+    "farmers pick"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-21",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Farmers Pick said some customers' names, emails and phone numbers were downloaded in a breach at its former referral provider Yotpo. Delivery addresses and payment details were not involved; its own systems were not hacked.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-10",
+     "label": "Happened"
+    },
+    {
+     "date": "2026-12-21",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://support.farmerspick.com.au/hc/en-us/articles/18847955131023-Customer-data-held-by-third-party-Yotpo",
+     "outlet": "support.farmerspick.com.au",
+     "title": "Farmers Pick: original source",
+     "date": "2026-12-21",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Farmers Pick: original source",
      "date": "2026-12-21",
      "primary": false
     },
@@ -3657,6 +4182,10 @@
     {
      "date": "2026-12-22",
      "label": "Preliminary findings confirmed 4,405 gol"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Preliminary findings: details of 4,405 g"
     }
    ],
    "status": "confirmed",
@@ -3883,6 +4412,27 @@
     {
      "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
      "outlet": "thenightly.com.au",
+     "title": "Macro Mike: original source",
+     "date": "2026-12-19",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+     "outlet": "ABC News",
+     "title": "Macro Mike: original source",
+     "date": "2026-12-19",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261220141451/https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+     "outlet": "web.archive.org",
+     "title": "Macro Mike: original source",
+     "date": "2026-12-19",
+     "primary": false
+    },
+    {
+     "url": "https://www.sbs.com.au/news/article/kmart-becomes-latest-retailer-to-be-hit-by-a-cyber-attack/l6viy68w8",
+     "outlet": "SBS",
      "title": "Macro Mike: original source",
      "date": "2026-12-19",
      "primary": false
@@ -4799,6 +5349,10 @@
     {
      "date": "2026-12-19",
      "label": "Access began earlier than first advised"
+    },
+    {
+     "date": "2026-12-19",
+     "label": "Customers emailed"
     }
    ],
    "status": "confirmed",
@@ -5066,7 +5620,8 @@
     "Loop Australia",
     "Bydee",
     "Pace Athletic",
-    "Feather & Noise"
+    "Feather & Noise",
+    "Card.Gift"
    ],
    "third_parties": [
     "Yotpo"
@@ -5107,6 +5662,14 @@
     {
      "date": "2026-12-13",
      "label": "Yotpo notified Archies"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Yotpo notified company of unauthorised a"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Notified by Yotpo"
     },
     {
      "date": "2026-12-18",
@@ -5959,7 +6522,8 @@
     "Pablo & Rusty's",
     "Dr. Dough Donuts",
     "Tiger Mist",
-    "INDUSTRIE"
+    "INDUSTRIE",
+    "Archies Footwear"
    ],
    "third_parties": [
     "Yotpo"
@@ -6151,6 +6715,14 @@
      "label": "Yotpo notified Feather & Noise of data d"
     },
     {
+     "date": "2026-12-13",
+     "label": "Yotpo notified company"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Yotpo notified company of download"
+    },
+    {
      "date": "2026-12-18",
      "label": "Customers notified"
     },
@@ -6247,6 +6819,10 @@
     {
      "date": "2026-12-13",
      "label": "Supplier confirmed data copied"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Yotpo confirmed customer data copied"
     },
     {
      "date": "2026-12-18",
@@ -6356,6 +6932,10 @@
     {
      "date": "2026-12-13",
      "label": "Data downloaded from Yotpo system"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Yotpo said data was downloaded"
     },
     {
      "date": "2026-12-18",
@@ -6697,6 +7277,10 @@
     {
      "date": "2026-12-18",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Disclosed to customers"
     }
    ],
    "status": "confirmed",
@@ -6826,7 +7410,7 @@
    "records_affected": 3000,
    "detected_date": null,
    "disclosed_date": "2026-12-18",
-   "data_confirmed_taken": false,
+   "data_confirmed_taken": true,
    "threat_actors": [
     "Scammer posing as IT helpdesk"
    ],
@@ -7418,6 +8002,10 @@
     {
      "date": "2026-12-11",
      "label": "Happened"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Unauthorised access"
     },
     {
      "date": "2026-12-18",
@@ -8442,6 +9030,13 @@
      "title": "Listed in breach tracker",
      "date": "2026-12-18",
      "primary": false
+    },
+    {
+     "url": "https://drdoughdonuts.com/pages/yotpo-security-incident",
+     "outlet": "drdoughdonuts.com",
+     "title": "Tiger Mist: original source",
+     "date": "2026-12-18",
+     "primary": false
     }
    ]
   },
@@ -8789,6 +9384,189 @@
      "url": "https://www.nteu.au/NTEU/FAQs/Cyber_Incident.aspx",
      "outlet": "nteu.au",
      "title": "National Tertiary Education Union (NTEU): original source",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-18",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "eckersleys-art-and-craft-2026-12-18",
+   "organisation": "Eckersley's Art & Craft",
+   "keys": [
+    "eckersleys art and craft"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-18",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Craft retailer Eckersley's Art & Craft alerted customers to its links to the Yotpo platform breach. The details and number of customers involved were not stated.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-18",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+     "outlet": "The Guardian",
+     "title": "Eckersley's Art & Craft: original source",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Eckersley's Art & Craft: original source",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-18",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "mizuno-australia-2026-12-18",
+   "organisation": "Mizuno Australia",
+   "keys": [
+    "mizuno australia"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-18",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Sportswear brand Mizuno told customers their personal information may have leaked in the Yotpo platform breach. The specific details involved were not stated.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-18",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+     "outlet": "The Guardian",
+     "title": "Mizuno Australia: original source",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Mizuno Australia: original source",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-18",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "nudie-jeans-australia-2026-12-18",
+   "organisation": "Nudie Jeans Australia",
+   "keys": [
+    "nudie jeans australia"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-18",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Denim brand Nudie Jeans told customers their personal information may have leaked in the Yotpo platform breach. The specific details involved were not stated.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-18",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+     "outlet": "The Guardian",
+     "title": "Nudie Jeans Australia: original source",
+     "date": "2026-12-18",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Nudie Jeans Australia: original source",
      "date": "2026-12-18",
      "primary": false
     },
@@ -9205,6 +9983,10 @@
      "label": "Access began"
     },
     {
+     "date": "2026-12-08",
+     "label": "Access window start"
+    },
+    {
      "date": "2026-12-11",
      "label": "Unauthorised access ended"
     },
@@ -9219,6 +10001,10 @@
     {
      "date": "2026-12-11",
      "label": "Unauthorised access window end"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Access window end"
     },
     {
      "date": "2026-12-17",
@@ -9547,7 +10333,9 @@
     "Meshki",
     "LSKD",
     "Loop Australia",
-    "Decjuba"
+    "Decjuba",
+    "Loop Earplugs",
+    "Bargain Chemist"
    ],
    "third_parties": [
     "Yotpo"
@@ -9592,6 +10380,10 @@
     {
      "date": "2026-12-17",
      "label": "CEO emailed customers"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Customers notified by email"
     }
    ],
    "status": "confirmed",
@@ -9779,7 +10571,8 @@
     "Muscle Nation",
     "Bydee",
     "Meshki",
-    "Loop Australia"
+    "Loop Australia",
+    "Loop Earplugs"
    ],
    "third_parties": [
     "Yotpo"
@@ -9859,7 +10652,8 @@
     "Bydee",
     "Meshki",
     "LSKD",
-    "Loop Australia"
+    "Loop Australia",
+    "Loop Earplugs"
    ],
    "third_parties": [
     "Yotpo"
@@ -9956,7 +10750,8 @@
     "Mocka",
     "Billini",
     "Quad Lock",
-    "Pace Athletic"
+    "Pace Athletic",
+    "Loop Earplugs"
    ],
    "third_parties": [
     "Yotpo"
@@ -10048,7 +10843,8 @@
     "Mocka",
     "Billini",
     "Quad Lock",
-    "Loop Australia"
+    "Loop Australia",
+    "Loop Earplugs"
    ],
    "third_parties": [
     "Yotpo"
@@ -10138,7 +10934,8 @@
     "Billini",
     "Quad Lock",
     "David Jones",
-    "Loop Australia"
+    "Loop Australia",
+    "Loop Earplugs"
    ],
    "third_parties": [
     "Yotpo"
@@ -10329,6 +11126,10 @@
     {
      "date": "2026-12-17",
      "label": "Disclosed to customers"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Regulators notified"
     }
    ],
    "status": "confirmed",
@@ -10461,6 +11262,10 @@
      "label": "Detected"
     },
     {
+     "date": "2026-12-12",
+     "label": "Discovered"
+    },
+    {
      "date": "2026-12-17",
      "label": "Disclosed"
     },
@@ -10533,6 +11338,76 @@
      "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740",
      "outlet": "ABC News",
      "title": "Surf Life Saving Australia: original source",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-17",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "loop-earplugs-2026-12-17",
+   "organisation": "Loop Earplugs",
+   "keys": [
+    "loop earplugs"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Bydee",
+    "Meshki",
+    "Muscle Nation",
+    "Orange Sherbet",
+    "endota spa",
+    "Mocka",
+    "Billini"
+   ],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "Loop's Australian site said an unauthorised party accessed data held by reviews provider Yotpo. Customers who ordered since 2022 were told names, emails and order details may be included.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-11",
+     "label": "Yotpo disconnected from other systems"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://au.loopearplugs.com/pages/yotpo-incidents-notice",
+     "outlet": "au.loopearplugs.com",
+     "title": "Loop Earplugs: original source",
      "date": "2026-12-17",
      "primary": false
     },
@@ -12490,6 +13365,14 @@
     {
      "date": "2026-12-16",
      "label": "Regulator notified"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Regulators notified (OAIC and NZ Privacy"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -12620,6 +13503,10 @@
     {
      "date": "2026-12-17",
      "label": "Disclosed to media"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Compromised third-party credentials disa"
     }
    ],
    "status": "confirmed",
@@ -12720,6 +13607,10 @@
     {
      "date": "2026-12-16",
      "label": "Customers contacted as precaution"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Regulators notified"
     }
    ],
    "status": "confirmed",
@@ -13483,6 +14374,10 @@
     {
      "date": "2026-12-15",
      "label": "Disclosed to customers"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -13614,6 +14509,10 @@
     {
      "date": "2026-12-15",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -13938,6 +14837,10 @@
      "label": "Data accessed to"
     },
     {
+     "date": "2026-10-22",
+     "label": "Data accessed (period end)"
+    },
+    {
      "date": "2026-12-15",
      "label": "Customers notified"
     },
@@ -14222,6 +15125,10 @@
     {
      "date": "2026-12-15",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Made public"
     },
     {
      "date": "2026-12-16",
@@ -14704,6 +15611,10 @@
     {
      "date": "2026-12-15",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -15197,6 +16108,10 @@
      "label": "Disclosed to patients"
     },
     {
+     "date": "2026-12-14",
+     "label": "Customers notified"
+    },
+    {
      "date": "2026-12-15",
      "label": "Disclosed"
     }
@@ -15400,6 +16315,10 @@
     {
      "date": "2026-12-14",
      "label": "Customers emailed about breach"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -16748,7 +17667,7 @@
    "keys": [
     "tafe queensland"
    ],
-   "parent_organisation": null,
+   "parent_organisation": "Queensland Government",
    "related_organisations": [],
    "third_parties": [],
    "sector": "Education",
@@ -16776,6 +17695,10 @@
     {
      "date": "2026-12-14",
      "label": "Queensland Government statement"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Disclosed"
     }
    ],
    "status": "confirmed",
@@ -16876,6 +17799,10 @@
     {
      "date": "2026-12-11",
      "label": "Attack occurred"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Attack occurred overnight"
     },
     {
      "date": "2026-12-12",
@@ -17559,6 +18486,10 @@
      "label": "Supplier incident window began"
     },
     {
+     "date": "2026-11-20",
+     "label": "Supplier incident began"
+    },
+    {
      "date": "2026-11-29",
      "label": "Supplier incident window end"
     },
@@ -17577,6 +18508,10 @@
     {
      "date": "2026-11-29",
      "label": "Supplier incident window ended"
+    },
+    {
+     "date": "2026-11-29",
+     "label": "Supplier incident ended"
     },
     {
      "date": "2026-12-11",
@@ -18292,6 +19227,10 @@
      "label": "Breach window start"
     },
     {
+     "date": "2026-10-15",
+     "label": "Breach window opened"
+    },
+    {
      "date": "2026-10-22",
      "label": "Breach window ended"
     },
@@ -18302,6 +19241,10 @@
     {
      "date": "2026-10-22",
      "label": "Breach window end"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "Breach window closed"
     },
     {
      "date": "2026-12-10",
@@ -18342,6 +19285,10 @@
     {
      "date": "2026-12-22",
      "label": "Customer notice reported"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Customers notified"
     }
    ],
    "knock_on": [],
@@ -18987,6 +19934,10 @@
      "label": "Happened"
     },
     {
+     "date": "2026-12-09",
+     "label": "Attack occurred"
+    },
+    {
      "date": "2026-12-10",
      "label": "Disclosed"
     },
@@ -19041,6 +19992,10 @@
     {
      "date": "2026-12-18",
      "label": "More than 11,600 files confirmed accesse"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Department confirmed 11,600+ files acces"
     }
    ],
    "knock_on": [],
@@ -19257,6 +20212,13 @@
     {
      "url": "https://www.bunnings.com.au/data-breach",
      "outlet": "bunnings.com.au",
+     "title": "Bunnings: original source",
+     "date": "2026-12-10",
+     "primary": false
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
+     "outlet": "ABC News",
      "title": "Bunnings: original source",
      "date": "2026-12-10",
      "primary": false
@@ -19487,12 +20449,77 @@
      "date": "2026-12-26",
      "primary": false,
      "note": "Reported breach affecting online orders and about 70,000 accounts; no further details available"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMnhYaXVaY2tSYkxCR2EwaDFyRG5xV0t4XzAtLWR0Y25mUl9OTkM0alo1NEJfNGlaUlViNDE1ZTFMRFJXMTB0TVBPVEJreldhc3drN2JsM3Vac1pIQ1IzcnMxZ0tuRVR6T25oMFk0eWJYZHNrMVF5cVhsZzM3eENlc3VpZEtpdXRNc0tnNkZaVVBrY3doWVotbmpRSEdadkNkdElZWEp6TXU1bGpJbk81ZmlnQWs3eEo1aExMSldBaTlyUUFxMWt6SlNGUTRiVUx3ZTNBamdmYk9XUTVkT0JnM0FLcmFCcUZNRTNGUFRmRTJNZHk4RlE?oc=5",
+     "outlet": "The Guardian",
+     "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+     "date": "2026-12-26",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0dtajBjYWNTcG14WFBncjAxUDNJMkV0WTVxZVFpbVk4ZzFCUnBnZTN3UHhYTWUyTVlzUHNUSm0xZWE0WDREQ3hpX0pSUGVmRlJEbGpFQzdTU1lGY2ZSUlhfb1NzY21zT0FvRzBvUDcwT0NSLVNXVHNOSFA0T2VRZE51VlVYRnowZEpEX1ZxLUM2S0JVZVQxbm04U3ByRVk2U0ZaMUxZdjdCNHds?oc=5",
+     "outlet": "Dosya Haber",
+     "title": "Bunnings Pushes Ahead With Facial Recognition Despite Data Breach",
+     "date": "2026-12-26",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR01BTElaa2NSY3JhZ3QwbklMWWkzaW9ydGNtRXVTYkt3TkF6ODgtYTFESml6Z25NdG5XSEZDeEdXamNaM3JTR0Y1S05sbjZNLTBIX2Y4NnRyU2J1aVBGOHRPbHdZZmVsbEhvM2JpVEMtVFVMU1Bld0tTU3BhYjh1bGhlRjY0OWJEdnpKN25aY0QwT1hrLUtPTk9GVUEtcnEtR1BvTEozOG4ydlA3Um5oUw?oc=5",
+     "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "title": "Bunnings email raises possibility data breach is larger than first thought",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVF8zMnkxeThqazcweERHc3lMVUM1dUtEUXlXSTVZcV9TeWZ5amU2cDh4Y21YX0ExVXhlVmlrdW04c1k1cERkZDJ5eWQ2TXg2aTJMbzYtSjNSRFBjcGRhZ0FkWlkwQ1o0dkc1T0NLMWE3OENlSlM5SUs0V1BRRmtWRDViN3ZGeHFzbGJGSHJUb0d6dU01Ukx1dktuVWp6cm4yVWplQThMOG5yOUU?oc=5",
+     "outlet": "Startup Fortune",
+     "title": "Bunnings can't rule out that more online shoppers were caught in its data breach",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Bunnings cannot rule out that more online shoppers were affected by the breach"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnJHWjJTX2w0d3RDWWxHc3FsUlI1bE1fU2hyNFR0RGVTbVRzQ1FNWm5SbW9KcEFIN2t3Q1dtLXVYck9ody1jOV9zdURmY3U5cS1JQldMelJYU0NNMUJPWXpYZHdqZlhHYUlPa3VPRnRXY2JJQ1VZaWJnQXFaZjRwUDJ4OF8tTVlGWnBfdGJ2dng?oc=5",
+     "outlet": "Traders Union",
+     "title": "Bunnings widens online customer alert over data breach",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Alert widened to more online customers after data breach."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGQxUWt2WDFiQUNIbVRWWUVNN0R1QS1RVXYwaDA5ekxnR09Oa2FsZmpldVV2OC1faDd0LWZMdUdYanczOFoxMjVKSVRjc3VqM2tET1pDeGtaS09oOXphb1g1cDRQUHB0andfY3Jnbnd0dkdQQTRiNVp5dVpxdFgwZnQ1MXY4U2Y1ZXJkaVhkbm1MeFFKT19tOXBsbGtydTBoOGo3U21FeVo5RTlZWmEzRGxB?oc=5",
+     "outlet": "Daily Mail",
+     "title": "Bunnings cyberattack deepens as Electrolux warns of credit card breach",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Headline only: cyberattack on Bunnings reported as worsening; no other details"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFpsTEVkVUtXbjl6al9kQzhibXZ5RGVNMEVSZnRSenN1ZTNMOFR4bWxDTjlwWER2X19EbjBDZFVfbVpkY3gzamY3TXNSZy1NRk9XQW5fZG41UWdaajVpd0RIazVkYUZleUVaSGRaSFY0UlVzNkZiYkQ1eldsX0pCMGU4SHBrTjk4dXVNQW9DRE4wdkZhdGdNSER4LWw4N1NJ?oc=5",
+     "outlet": "Dosya Haber",
+     "title": "Bunnings Warns All Online Shoppers as Data Breach Widens",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Breach reported as widening; all online shoppers warned."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQVF1akdOTkN0cUotb25WX09jamdkQ0FpUy1OSWJiMFdhUnluVHRONU9kdTdTRXF0Y0J2TGlqWUx4QWNsWVRLTVBzVEpGY2F2UDhvYXNMWHIyUkt4a3MwS1d3RXJtTi1oRHZ0TU1DNW5kbFBkdUMwSjV5S1FOdTVITE5DT3hCTTlnTTEwbQ?oc=5",
+     "outlet": "B2B News",
+     "title": "Bunnings data breach: customers emailed 12 days after ASX",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Customers emailed about breach 12 days after ASX announcement."
     }
    ],
    "milestones": [
     {
      "date": "2026-12-09",
      "label": "Detected"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "Discovered"
     },
     {
      "date": "2026-12-10",
@@ -19555,12 +20582,28 @@
      "label": "Second incident: order systems accessed"
     },
     {
+     "date": "2026-12-14",
+     "label": "Online order systems also accessed"
+    },
+    {
      "date": "2026-12-18",
      "label": "Cause confirmed as software vulnerabilit"
     },
     {
      "date": "2026-12-18",
      "label": "Cause identified as system vulnerability"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Cause stated as software vulnerability; "
+    },
+    {
+     "date": "2026-12-26",
+     "label": "Emailed all online customers; Flybuys nu"
+    },
+    {
+     "date": "2026-12-27",
+     "label": "Article published"
     }
    ],
    "knock_on": [],
@@ -19726,9 +20769,10 @@
    "organisation": "My Aged Care (Department of Health, Disability and Ageing)",
    "keys": [
     "my aged care department of health disability and ageing",
-    "department of health disability and ageing"
+    "department of health disability and ageing",
+    "my aged care"
    ],
-   "parent_organisation": null,
+   "parent_organisation": "Department of Health, Disability and Ageing",
    "related_organisations": [],
    "third_parties": [],
    "sector": "Government",
@@ -20026,7 +21070,8 @@
    "id": "st-vincents-hospital-melbourne-2026-12-09",
    "organisation": "St Vincent's Hospital Melbourne",
    "keys": [
-    "st vincents hospital melbourne"
+    "st vincents hospital melbourne",
+    "st vincents health australia"
    ],
    "parent_organisation": "St Vincent's Health Australia",
    "related_organisations": [],
@@ -21348,6 +22393,10 @@
     {
      "date": "2026-12-08",
      "label": "Made public"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Summary corrected"
     }
    ],
    "knock_on": [],
@@ -24204,6 +25253,14 @@
      "date": "2026-12-26",
      "primary": false,
      "note": "Reported offline into 2027 amid Australian cyberattack aftermath; cause not detailed."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORXZZbndqSTgzRGk1dEE5UHk2eGxDWGF3NlE0WXNKTkcyNUVkTVE2SGttNUJNMDZuM1U0U1VNaXRHWnZ4QV9qSURpa3o4NUpVMDkzTGZxQVF1cVFCR0tYSGEwZHI4Rno5Mm5uRUx5ZmRzaU9Ub1ZvM28zNW85cEhUWG9iQWpBX3NsdmtYYzhaTTBuaV9DcUk5VW1ZajJBSi14Um9YVmRUak9zRk1fNVd0amp2NXdhQ01RVUNPX1ZR?oc=5",
+     "outlet": "Yahoo News Australia",
+     "title": "Woolworths shoppers spot 'crazy' discounts as cyber attack fallout lingers: '$5 boxes'",
+     "date": "2026-12-26",
+     "primary": false,
+     "note": "Shoppers report discounts as effects of the cyber attack continue"
     }
    ],
    "milestones": [
@@ -24522,6 +25579,10 @@
     {
      "date": "2026-12-17",
      "label": "Data linked to incident published online"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Data published"
     }
    ],
    "knock_on": [],
@@ -24803,7 +25864,7 @@
    "keys": [
     "crown resorts"
    ],
-   "parent_organisation": null,
+   "parent_organisation": "Melco Resorts & Entertainment",
    "related_organisations": [],
    "third_parties": [
     "Unnamed supplier"
@@ -24964,6 +26025,10 @@
      "label": "Happened"
     },
     {
+     "date": "2026-11-01",
+     "label": "Incident occurred (November 2026)"
+    },
+    {
      "date": "2026-12-03",
      "label": "Disclosed"
     },
@@ -25042,6 +26107,10 @@
      "label": "Data access window began"
     },
     {
+     "date": "2026-10-15",
+     "label": "Unauthorised access (period start)"
+    },
+    {
      "date": "2026-10-22",
      "label": "Breach ended"
     },
@@ -25060,6 +26129,10 @@
     {
      "date": "2026-10-22",
      "label": "Data access window ended"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "Unauthorised access (period end)"
     },
     {
      "date": "2026-11-28",
@@ -25096,6 +26169,10 @@
     {
      "date": "2026-12-09",
      "label": "Data published online by responsible par"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "Data published online by attacker"
     },
     {
      "date": "2026-12-10",
@@ -25173,6 +26250,10 @@
      "label": "Data access window began"
     },
     {
+     "date": "2026-10-15",
+     "label": "Breach (period start)"
+    },
+    {
      "date": "2026-10-22",
      "label": "Access window end"
     },
@@ -25183,6 +26264,10 @@
     {
      "date": "2026-10-22",
      "label": "Data access window ended"
+    },
+    {
+     "date": "2026-10-22",
+     "label": "Breach (period end)"
     },
     {
      "date": "2026-12-02",
@@ -25199,6 +26284,10 @@
     {
      "date": "2026-12-02",
      "label": "Disclosed and customers emailed"
+    },
+    {
+     "date": "2026-12-02",
+     "label": "Disclosed; customers emailed"
     },
     {
      "date": "2026-12-22",
@@ -25265,6 +26354,10 @@
     {
      "date": "2026-11-02",
      "label": "Detected"
+    },
+    {
+     "date": "2026-11-02",
+     "label": "Discovered"
     },
     {
      "date": "2026-12-02",
@@ -25949,13 +27042,12 @@
    ],
    "data_types": [
     "name",
-    "contact",
-    "other"
+    "contact"
    ],
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-27",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": false,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -25966,6 +27058,10 @@
     {
      "date": "2026-11-23",
      "label": "Activity window ends"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "Turnitin attack window ended"
     },
     {
      "date": "2026-11-27",
@@ -26127,6 +27223,10 @@
     {
      "date": "2026-11-27",
      "label": "Legacy product Cited taken offline"
+    },
+    {
+     "date": "2026-11-27",
+     "label": "Disclosed via ASX"
     },
     {
      "date": "2026-12-02",
@@ -26409,6 +27509,10 @@
      "label": "Incident made public"
     },
     {
+     "date": "2026-11-26",
+     "label": "Disclosed via ASX"
+    },
+    {
      "date": "2026-12-11",
      "label": "Customers notified"
     }
@@ -26429,7 +27533,8 @@
    "government_level": null,
    "state": "National",
    "attack_types": [
-    "Unauthorised access"
+    "Unauthorised access",
+    "Card skimming"
    ],
    "data_types": [
     "contact",
@@ -26482,6 +27587,10 @@
     {
      "date": "2026-11-16",
      "label": "Malicious code removed"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "Discovered; malicious code stopped"
     },
     {
      "date": "2026-11-24",
@@ -26589,6 +27698,10 @@
     {
      "date": "2026-11-24",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-11-24",
+     "label": "Disclosed by college and Catholic Educat"
     },
     {
      "date": "2026-11-25",
@@ -26899,6 +28012,10 @@
      "label": "Incident made public"
     },
     {
+     "date": "2026-11-23",
+     "label": "Incident made public; ASX trading halt"
+    },
+    {
      "date": "2026-11-25",
      "label": "ASX update"
     },
@@ -27177,6 +28294,10 @@
      "label": "Incident made public"
     },
     {
+     "date": "2026-11-20",
+     "label": "Incident made public via ASX"
+    },
+    {
      "date": "2026-11-30",
      "label": "Clients told names, addresses, phone num"
     },
@@ -27195,6 +28316,10 @@
     {
      "date": "2026-11-30",
      "label": "Clients told data accessed"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Clients told names, addresses, account n"
     }
    ],
    "knock_on": [],
@@ -27276,6 +28401,10 @@
     {
      "date": "2026-11-18",
      "label": "Incident made public"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "Disclosed in organisation notice"
     }
    ],
    "knock_on": [],
@@ -27323,6 +28452,10 @@
     {
      "date": "2026-11-16",
      "label": "Disclosed to ASX"
+    },
+    {
+     "date": "2026-11-16",
+     "label": "Told the ASX about industry-wide inciden"
     }
    ],
    "status": "confirmed",
@@ -28295,6 +29428,10 @@
      "label": "Unauthorised access window started"
     },
     {
+     "date": "2026-10-28",
+     "label": "Access window began"
+    },
+    {
      "date": "2026-11-01",
      "label": "Unauthorised access window end"
     },
@@ -28305,6 +29442,10 @@
     {
      "date": "2026-11-01",
      "label": "Unauthorised access window ended"
+    },
+    {
+     "date": "2026-11-01",
+     "label": "Access window ended"
     },
     {
      "date": "2026-11-11",
@@ -28512,6 +29653,10 @@
      "label": "Incident made public"
     },
     {
+     "date": "2026-11-11",
+     "label": "Made public"
+    },
+    {
      "date": "2026-11-14",
      "label": "ABC News report on compromised camper da"
     },
@@ -28530,6 +29675,10 @@
     {
      "date": "2026-11-27",
      "label": "Containment complete and validated"
+    },
+    {
+     "date": "2026-11-27",
+     "label": "Containment complete"
     }
    ],
    "knock_on": [
@@ -30024,6 +31173,10 @@
    ],
    "milestones": [
     {
+     "date": "2026-06-30",
+     "label": "Discovered (June 2026, exact day not sta"
+    },
+    {
      "date": "2026-10-16",
      "label": "Disclosed"
     },
@@ -30389,6 +31542,10 @@
     {
      "date": "2026-10-19",
      "label": "Store reopening permitted by Shopify"
+    },
+    {
+     "date": "2026-10-19",
+     "label": "Reopening permitted by Shopify"
     }
    ],
    "status": "confirmed",
@@ -30412,6 +31569,13 @@
     {
      "url": "https://web.archive.org/web/20261105045823/https://www.itnews.com.au/news/shopify-tells-australian-store-to-stay-shut-after-hijacked-extensions-divert-shoppers-629693",
      "outlet": "web.archive.org",
+     "title": "WAGD: original source",
+     "date": "2026-10-13",
+     "primary": false
+    },
+    {
+     "url": "https://www.itnews.com.au/news/shopify-tells-australian-store-to-stay-shut-after-hijacked-ext",
+     "outlet": "iTnews",
      "title": "WAGD: original source",
      "date": "2026-10-13",
      "primary": false
@@ -31006,6 +32170,14 @@
      "label": "Stated client databases not accessed and"
     },
     {
+     "date": "2026-12-11",
+     "label": "OFX says client platform databases were "
+    },
+    {
+     "date": "2026-12-11",
+     "label": "OFX says client databases were not acces"
+    },
+    {
      "date": "2026-12-24",
      "label": "Found more unauthorised access to person"
     },
@@ -31077,7 +32249,8 @@
    "disclosed_date": "2026-10-01",
    "data_confirmed_taken": false,
    "threat_actors": [
-    "OpenAI AI model"
+    "OpenAI AI model",
+    "OpenAI AI agent"
    ],
    "ransom_demands": [],
    "data_for_sale": false,
