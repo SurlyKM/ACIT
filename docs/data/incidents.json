@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T15:07:56+00:00",
+  "updated": "2026-12-27T23:18:47+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -9,17 +9,17 @@
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
   "incident_count": 268,
-  "source_count": 1922,
+  "source_count": 1933,
   "pipeline": {
-   "articles_processed": 2048,
-   "duplicates_skipped": 12015,
-   "prefilter_skipped": 311,
-   "prefilter_attached": 184
+   "articles_processed": 2065,
+   "duplicates_skipped": 12222,
+   "prefilter_skipped": 319,
+   "prefilter_attached": 188
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 145
+    "items": 154
    },
    "ASX announcements": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -269,7 +269,8 @@
    "attack_types": [
     "Card skimming",
     "Third party",
-    "Unauthorised access"
+    "Unauthorised access",
+    "Data breach"
    ],
    "data_types": [
     "financial",
@@ -310,10 +311,19 @@
     {
      "date": "2026-12-27",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-27",
+     "label": "Reported publicly"
     }
    ],
    "status": "confirmed",
-   "knock_on": [],
+   "knock_on": [
+    {
+     "organisation": "Bunnings",
+     "impact": "Bunnings buyers warned after credit card details leaked"
+    }
+   ],
    "first_seen": "2026-12-25",
    "sources": [
     {
@@ -347,6 +357,14 @@
      "date": "2026-12-27",
      "primary": true,
      "note": "Electrolux says about 18,000 customers' credit card details may be stolen"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0p0THFILWdfTzFWeGY1YUV0bWpLTS15SExYSl81ai1VR1dZV3dUaERFSzd0QmR1bV81ZFVwQzA1LWFDcXBSUFl0aXV5RVFWODNKUTFKaUtWVkpHOFQ5LWZ0eUFwRy1uVDhBMjBBeFE2NGdCdGhocDQ5QmhkTmZ3amNPTmlYX0c0XzdrOTRuRXVQdw?oc=5",
+     "outlet": "Crisis Monitor",
+     "title": "Electrolux warns 18,000 customers may be affected by Australian cyberattack",
+     "date": "2026-12-27",
+     "primary": true,
+     "note": "Company warns about 18,000 customers possibly affected by Australian cyberattack"
     },
     {
      "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
@@ -459,6 +477,52 @@
      "date": "2026-12-27",
      "primary": false,
      "note": "Cyberattack reported; may affect about 18,000 Australian customers"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWRiUUNzODVMdjNFQ014ZWdzR0VJSGE0dG8yN1B1cmZDcF83aV93dVJ2Y1I4N1RyS1otRVNhWHJqQWlUSjRvSzNKdjJINVZQUnA4UW5ueGNCTElxSHA0VkFFVWpKbENjczJTd1RJYlZGVGxEcDBGNVBrN1BsX2Q3anBFejJvb09JV2pQbFVVSUFKZURaY28tT3FCZHRYTWZzSW9qeFVSWlIxZw?oc=5",
+     "outlet": "Around Prague",
+     "title": "What the Electrolux Cyberattack Means for Shoppers in Australia",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3JCbnBsTEJxVGlaT3dlNVQtNGRGeW16UFBYOFhubnVhaXJaazZjNEt4OGstSEZWTC1zR1FzNGw1MUdNbUdCelFYbVg4ZjBkWXAwLVlEWnBCcW01eWdKR1JzbWZVUkJKMzhBb2htck5iS1BwekdQZWxWajJ3ZjJ4dENsZzVMVDg?oc=5",
+     "outlet": "1News",
+     "title": "Cards leaked in Electrolux hack in Australia",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnNRV1F0NXhuWExkR1dHX3M5Rmc5SkFDOHZVMS1mdmRhR2hPelBtLUFkNFd5cEpNQ2t6ZTZLNU1SS1ZqZTM3WUJKWTBRUUEtTkNQa2NmNDNDTWN2OE9DT2hLODFpWDRCbnRrdzE0cFBBR1NSdnB6cWxUaWpfdDlpcUlLQXlBWEhWcE5fT0cxNWxHRFNpbzRkUFdtVDVxWnMtTDNTWXNB?oc=5",
+     "outlet": "Gizmo Times",
+     "title": "Electrolux Australia says checkout breach may affect 18,000 shoppers",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Checkout breach reported; may affect about 18,000 shoppers"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZWlCS3llc290bFY5cmlYanBOb2E5bWdkVDNTeHhkR0N4NXdDaTljekVqUzAtMkhWUjhVdWNyWmYtUmc1cDY4YXFjZWlodW4wTGZjNzRQYkl6WGtlMDY1YWlDakcxYjVkOFNhRnFMR041a0tZaFRJbmRoZTBVX1BLbi1kbm00SjZlNURYXzRMX25URDhSb0Vra282Q0pvLWlicmtieC1ZbkZkakxlSWhJQXlfMVBlZFk0UHlBcVhYOGtzNGFmclNiaA?oc=5",
+     "outlet": "SMH.com.au",
+     "title": "Credit card details leaked in Electrolux hack, Bunnings buyers warned",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Credit card details reportedly leaked; Bunnings buyers warned."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTFPNHNPTjNKSmhsR1ZRMF9NZDRrX1F2clBuRjZpT3lDeVJCNW0yb3FPTExiNVJWWlZzc2VhbFRRVThpTHFmWkpYZnVNcEl0V3pWXzNWZ1VFZHRhR3FVMUlySFRaYlBPYmtnVERpNUlPQ0N4cDJoRWR5dzFseG5aMlJ0TlptNy1NcS1OM0F2RGcxM1lDd2NEdUlhQ25ONzRwZXFaUk41WEwzZmM4WU82aEprRjRCQ2s?oc=5",
+     "outlet": "Business Upturn",
+     "title": "Electrolux says card-skimming code may have caught 18,000 Australian shoppers",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Electrolux says card-skimming code may have captured about 18,000 Australian shoppers' card data."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2VVeVlTb1BkTGxjR2JYTXhBbS1Da1EyLURiRzltN2Nyd2NqX0RDQWVKcnBsc3hzNDRjV1dmVDUwcHVReE1Obm45bTlRLUZ3OVZwbG9EVzR6dzl6QU95dE5ZTThudHZVVlpnVlVuUnR0V0FGM3Zoek13eE1XMHhGeVBSOXBGamRPdFhtdQ?oc=5",
+     "outlet": "9Now",
+     "title": "Customer card details leaked as Electrolux becomes latest cyber attack victim",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Customer card details reported leaked; Electrolux named as latest cyber attack victim"
     }
    ]
   },
@@ -20465,6 +20529,14 @@
      "primary": false
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUxpVlQ0bmVrelRwS2MzVThvcTBmT3RKM1RjYUFoWFFxNEZ3SHpVVU9IX2tpVHVpdk9QclBXYm1FU1piN3J3a09VRWNVQ056ZnNWRmUtUTkxTF93TXppZVZxWXlESXZUSjhRQjB1VlBGVldrVzBxeEwzMVNGcFVBRmJteElleTBvNXlwYkoxVHR0QVBIZ0NGUF9qd3dHcTZ3TzI1Wg?oc=5",
+     "outlet": "7NEWS",
+     "title": "Bunnings cyber attack widens to hundreds of thousands",
+     "date": "2026-12-26",
+     "primary": false,
+     "note": "Reported impact has grown to hundreds of thousands of people."
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR01BTElaa2NSY3JhZ3QwbklMWWkzaW9ydGNtRXVTYkt3TkF6ODgtYTFESml6Z25NdG5XSEZDeEdXamNaM3JTR0Y1S05sbjZNLTBIX2Y4NnRyU2J1aVBGOHRPbHdZZmVsbEhvM2JpVEMtVFVMU1Bld0tTU3BhYjh1bGhlRjY0OWJEdnpKN25aY0QwT1hrLUtPTk9GVUEtcnEtR1BvTEozOG4ydlA3Um5oUw?oc=5",
      "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
      "title": "Bunnings email raises possibility data breach is larger than first thought",
@@ -20510,6 +20582,28 @@
      "date": "2026-12-27",
      "primary": false,
      "note": "Customers emailed about breach 12 days after ASX announcement."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdFJvNENsLTRLdmI3cWZrUVU2NXFrSmNsSmRIN3VsbkoxR1FfbklXUTlrUEF0TkdXVjVuQWZQamJDUnRnbVRHTkhPc2tzcDc1VmFjQWFncElWLUFQYjAxYVFCMnJfYVJEaDdHeUFWQmhha2ptNkhSU0xsUkhieTBHR3NNdW1MOEhtZENUZ2VhXzBSZ05lMV9OcWlYVldlVGhMQW5UUHgyRW5UVnloX3ZoaVlPbHRucEd4UGczSkNvLWlPTnVOc2NkUjZrTUdzNWo3RkdRWVNWXzBzdUFpckxhbnc4N2UyQWtWNVFJQS0xU25DTzFROXozUDRSMEI2SFJlUVJXR0V6WQ?oc=5",
+     "outlet": "The Weekly Times",
+     "title": "Bunnings warns shoppers personal info ‘may have been illegally accessed’ in December breach",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjRpUjNaYVd2U29IYm1rLV9uNnlyNTNJSTdHdEYtanZwWkdBU3Vpc2NmbnFLaTNlcC1ydWF2QWVLdWVxWnNQdnV0Qy1Ramk4X25FR2ZCS3NLQ0llWlJHWXNzOVg1REJBT1ZOS1pBUHpVcnJKZGpFZGFTa1VyUnoxLTZjNE5KMmZ3d3M4cm1OdlI0aFhTeGc0RDlyakI?oc=5",
+     "outlet": "2GB",
+     "title": "‘Invasive’ – Bunnings continues facial recognition rollout despite cyber attack",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS18yTTY2aDhEV2pOc0d0MmY0WjA0cHdsQUo0MVk5enBGRU5maVprdDNHWFBOT3BlZk9zX1NrdjdJNkNvNko5MjBWbXZDZlpQMXZwdGQtQkxrRXZ3MEZldzlEeVg5ejU5eUY1QnJ5clZ0YS1wM2RWVDk1Yy1HR1U1TVdBNDd0V0dPY1dKX19JSDllbV9iWkdvcGs5Zw?oc=5",
+     "outlet": "Gizmo Times",
+     "title": "Bunnings widens data breach warning to online shoppers in Australia and New Zealand",
+     "date": "2026-12-27",
+     "primary": false,
+     "note": "Data breach warning extended to online shoppers in Australia and New Zealand."
     }
    ],
    "milestones": [
