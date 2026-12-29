@@ -3218,5 +3218,54 @@
   "rule": "no incident word",
   "title": "Companies give AI agents human-level access, often without a key security control",
   "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/"
+ },
+ {
+  "date": "2026-12-29",
+  "decision": "attach",
+  "rule": "repeat coverage of 1Bill",
+  "title": "Origin Energy (ASX:ORG) Investigates Cyber Incident on Customer Portal",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlpXNnU3ZlF1ODdod2d3b29LWk82ODhaem1sWmVrUEl0ZlN2eWhWbUlNZk1CTHZ0ZTNCQ3A5NzFaWHQ0MEhHRDJQdG4yX0hLMy1ybGhLcXBKMVhyQ1ROS1d0V2Y5Q0JfcmJSb3o0WE1YLXFXeVFQc19BWmpOMUIwa09rQ1dLTW9mUk5iYS15VHBRU01BWVdHOV94YWdCN0trMDk0RWNfZndnR2NoaXc?oc=5"
+ },
+ {
+  "date": "2026-12-28",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Australian tech expert predicts evolution of AI use by big retailers and how shoppers can remain safe",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOelZTZWM1NVloMWpYX1phYkFzWEF0eW13bldHWkZtUTZjcU5IZzVOUzJhTWJYbEtaRzRXajhaTi1rZnpILTRoQS04VTVZUzJDYm5vTzNQc1YybWZkSncyOGxoaVBBb1EtdTNJUkFLUm9NX3lQc0hkQWtzRlJJdXo3OHlpVTIzc3NsNEM2RkRJaURRMmtEM2NYWXNCeHhMcmNGaTJkNGEzTXhjcEg1RkhyWGVRWXpreGhRVG54bFN1WHpEbXdfbzJadnpvSlp5QTE0RkxWUmtLWl9odzlRWXYtbHdHZG9KU2dJ0gHuAUFVX3lxTE9INGFkN3B4SmUzM1gyWjlxQzB0QW9XNDlleHo0bkZnLXFfVVllblZhdEdKSWhNajVsNHoySHh6RkVDOEN0bzBpeGk2UVBuR2JyRVNFcHpwMHdMWGw0NFhNNVVJNlgxLXdlOVp0VFBQcWs1eXhQX0pyM2hCV2N0YzlRLWdoeUVUVVVFTHJtR2h3cU12NzlUdWJjS3M2Nk40U0lPWFdCY2FLUmVxRGtEZUh1dGlsLUFKaUtSbFJCOU16OHR1Y3pyeTVVMWRuRkl2MFZwcmJRbzRDS0R0RDVza0t1aTZWZWFwS0xYU3cwcEE?oc=5"
+ },
+ {
+  "date": "2026-12-28",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Watch 9News Latest Stories - Season 2026 - Victoria braces for 'catastrophic' bushfire conditions",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHpJaldmREdUOVlkUUFMVVJoUjlVZUVQV1pTRDB2cW1oMFlUbmE3Y1daWldwWEJiSjNKek4tdVV0V0I3d0hpRDRIakFTQXhreXpQSGZiLTBzY2t4MU5kQWtlQnVNdEd2Q3o4SElBajF0cVg3NHRQcTBlWGZ5b2JqZVZvMC10OWpNT1lfaA?oc=5"
+ },
+ {
+  "date": "2026-12-28",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Australia weather alerts 4 regions 300mm",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHprZEdnWkE2MklSdW9HRDFBcUVrUy1qZDViQU03V2FINWFIdTNJTTJkbWQwSGRkeDh0YzBxQkc0V2xPelpnYWNNVlctMnRyeXVidVJEX2FnZmNQVWlXMWZLVW5KTGJOSUZKblNKN3ViLVRzSmJjdHk5dGNuUzFoMFJn?oc=5"
+ },
+ {
+  "date": "2026-12-27",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Truth and accountability: 15 Guardian Australia stories that made a difference in 2026",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRXExYmJuNUZHM2VIZTFqTjlOY3pRdTVHc1FnUXZsNzBKZFlQZ1V1cmhsNVZwZFhLakdYTUpyOHoweFpMdnIxQWtWVnNEaXJpWjVQcWFBeVBBdlFyd0ZhUmMwZEtCcUtFbmN3NE5EVjRQUzZMemVQYThkbzJkRkhRUHRlUG5BOHlremE0TThuemtzdUdGb29memduQk55RXA5cXFfZlozWHdiamlDblFINQ?oc=5"
+ },
+ {
+  "date": "2026-12-29",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Faulty Christmas Tech Gift?: Your Refund, Repair and Return Rights in Australia",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDFSZHlKNzVnYWZmMGtiMkhYM1RQYUV2WEdianRHNmhNSEdQeHYyeDZwQm1BSGRwSDVCVHducGp6WF91MVg0MXhMSXRKalpVNzMwNW1hSlk5ZnFNOFZYNTQ5Z1BMNXhNaWVBS0JieUFXODlkOFRWbjJlRl9Qb0NpVHh6VkJ1RU9TVnY5Xw?oc=5"
+ },
+ {
+  "date": "2026-12-29",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "NBN Full Fibre for Apartments and Townhouses: What the $690 Million Upgrade Means for You",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94cXVwclZzNGk3R0hkSkp1eFB5RTVZcVVVWGx5MHE4dnZtN0I3bmxLTTh0VVVsTTFMSlJFQTZXR0tHTDVIMzA1cEpjOS1LbXFVbXBFS1BPa1lmOFl3RXpxY1JwYTdFcnNrbTAzOFc4bUhxTGxXR1h2YjNlUQ?oc=5"
  }
 ]
