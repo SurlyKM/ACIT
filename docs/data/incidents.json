@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T01:16:21+00:00",
+  "updated": "2026-12-30T15:54:12+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -8,13 +8,13 @@
    "label": "Australian population, about 27.5 million (2025 Population Statement)",
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
-  "incident_count": 278,
-  "source_count": 2007,
+  "incident_count": 288,
+  "source_count": 2050,
   "pipeline": {
-   "articles_processed": 2167,
-   "duplicates_skipped": 13046,
-   "prefilter_skipped": 375,
-   "prefilter_attached": 201
+   "articles_processed": 2198,
+   "duplicates_skipped": 13251,
+   "prefilter_skipped": 396,
+   "prefilter_attached": 204
   },
   "source_health": {
    "Google News": {
@@ -35,7 +35,7 @@
    },
    "Help Net Security": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "iTnews": {
     "ok": true,
@@ -98,6 +98,10 @@
     {
      "date": "2026-12-29",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-29",
+     "label": "Disclosed to customers"
     }
    ],
    "status": "confirmed",
@@ -121,6 +125,66 @@
    ]
   },
   {
+   "id": "synnex-australia-2026-12-29",
+   "organisation": "Synnex Australia",
+   "keys": [
+    "synnex australia"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Technology",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Unauthorised access"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": "2026-12-28",
+   "disclosed_date": "2026-12-29",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Synnex Australia's sign-in used to administer partners' Microsoft services was accessed without authority, reaching some customer tenants including Azure Key Vault. Number affected and data taken not stated.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-27",
+     "label": "Unauthorised access to admin sign-in"
+    },
+    {
+     "date": "2026-12-28",
+     "label": "Detected"
+    },
+    {
+     "date": "2026-12-29",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security/",
+     "outlet": "synnex.com.au",
+     "title": "Synnex Australia: original source",
+     "date": "2026-12-29",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-29",
+     "primary": false
+    }
+   ]
+  },
+  {
    "id": "beginning-boutique-2026-12-27",
    "organisation": "Beginning Boutique",
    "keys": [
@@ -129,7 +193,8 @@
    "parent_organisation": null,
    "related_organisations": [
     "Ecosa",
-    "City Chic"
+    "City Chic",
+    "Yotpo"
    ],
    "third_parties": [
     "Yotpo"
@@ -166,6 +231,10 @@
     {
      "date": "2026-12-27",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-27",
+     "label": "Incident made public"
     }
    ],
    "status": "confirmed",
@@ -183,6 +252,67 @@
      "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
      "outlet": "yotpo.com",
      "title": "Beginning Boutique: original source",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-27",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "bond-university-2026-12-27",
+   "organisation": "Bond University",
+   "keys": [
+    "bond university"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Blackboard"
+   ],
+   "sector": "Education",
+   "government_level": null,
+   "state": "QLD",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-27",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Bond University said its iLearn teaching platform, run on Blackboard, went offline while its service provider investigated a security matter. The university said no Bond data was affected.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-27",
+     "label": "Incident made public; iLearn unavailable"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://bond.edu.au/ilearn-learning-management-system-temporarily-unavailable",
+     "outlet": "bond.edu.au",
+     "title": "Bond University: original source",
+     "date": "2026-12-27",
+     "primary": false
+    },
+    {
+     "url": "https://www.blackboard.com/outage-updates",
+     "outlet": "blackboard.com",
+     "title": "Bond University: original source",
      "date": "2026-12-27",
      "primary": false
     },
@@ -390,6 +520,10 @@
      "label": "Malicious script began affecting five we"
     },
     {
+     "date": "2026-09-01",
+     "label": "Malicious script began redirecting shopp"
+    },
+    {
      "date": "2026-12-25",
      "label": "Disclosed"
     },
@@ -402,6 +536,10 @@
      "label": "Payment gateways access stopped"
     },
     {
+     "date": "2026-12-25",
+     "label": "Script removed"
+    },
+    {
      "date": "2026-12-26",
      "label": "Sites fixed; no evidence core systems co"
     },
@@ -412,6 +550,10 @@
     {
      "date": "2026-12-26",
      "label": "Five sites fixed, checkout restored"
+    },
+    {
+     "date": "2026-12-26",
+     "label": "Five websites fixed; no core systems com"
     },
     {
      "date": "2026-12-27",
@@ -428,6 +570,10 @@
     {
      "date": "2026-12-27",
      "label": "About 18,000 consumers may be affected"
+    },
+    {
+     "date": "2026-12-27",
+     "label": "Customer numbers and data types disclose"
     },
     {
      "date": "2026-12-28",
@@ -770,6 +916,10 @@
     {
      "date": "2026-12-24",
      "label": "Publicly disclosed"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Public notice issued"
     }
    ],
    "status": "confirmed",
@@ -835,6 +985,10 @@
     {
      "date": "2026-12-24",
      "label": "ASX disclosure"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "ASX announcement and OAIC report"
     }
    ],
    "status": "confirmed",
@@ -933,6 +1087,10 @@
      "label": "Malicious code added to online store"
     },
     {
+     "date": "2026-11-10",
+     "label": "Skimming attack began"
+    },
+    {
      "date": "2026-12-24",
      "label": "Skimming ended"
     },
@@ -1007,6 +1165,10 @@
     {
      "date": "2026-12-25",
      "label": "Said more than 32,000 customers may be a"
+    },
+    {
+     "date": "2026-12-25",
+     "label": "Customers may have had credit card detai"
     },
     {
      "date": "2026-12-29",
@@ -1244,7 +1406,8 @@
    "parent_organisation": null,
    "related_organisations": [
     "Hello Molly",
-    "Scanlan Theodore"
+    "Scanlan Theodore",
+    "Triple Whale"
    ],
    "third_parties": [
     "Triple Whale"
@@ -1612,6 +1775,10 @@
     {
      "date": "2026-12-23",
      "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Disclosed to customers"
     }
    ],
    "status": "confirmed",
@@ -1759,7 +1926,7 @@
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-12-23",
-   "data_confirmed_taken": null,
+   "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
    "data_for_sale": false,
@@ -1782,6 +1949,10 @@
     {
      "date": "2026-12-17",
      "label": "Unauthorised access to Pulse Rewards"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Incident occurred"
     },
     {
      "date": "2026-12-23",
@@ -1953,6 +2124,10 @@
      "label": "Blackboard system taken offline"
     },
     {
+     "date": "2026-12-26",
+     "label": "Blackboard took Learn.UQ offline as prec"
+    },
+    {
      "date": "2026-12-27",
      "label": "Disclosed"
     },
@@ -1967,6 +2142,10 @@
     {
      "date": "2026-12-28",
      "label": "Learn.UQ restored"
+    },
+    {
+     "date": "2026-12-28",
+     "label": "Learn.UQ restored at 6.22pm"
     }
    ],
    "status": "confirmed",
@@ -2203,6 +2382,206 @@
      "title": "IAG (infrastructure advisory service): original source",
      "date": "2026-12-23",
      "primary": true
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-23",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "culture-kings-2026-12-23",
+   "organisation": "Culture Kings",
+   "keys": [
+    "culture kings"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Yotpo"
+   ],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-23",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Retailer Culture Kings told customers that names, email addresses, phone numbers and products ordered were copied in the breach at its product reviews supplier Yotpo. Payment details, passwords and addresses were not accessed, it said.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-23",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://gcmag.com.au/culture-kings-warns-shoppers-after-data-incident/",
+     "outlet": "gcmag.com.au",
+     "title": "Culture Kings: original source",
+     "date": "2026-12-23",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Culture Kings: original source",
+     "date": "2026-12-23",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-23",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "frankie4-2026-12-23",
+   "organisation": "FRANKIE4",
+   "keys": [
+    "frankie4"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Yotpo"
+   ],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "other"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-23",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Footwear retailer FRANKIE4 told customers that names, email addresses, phone numbers, order numbers and purchased products were exposed in the breach at supplier Yotpo. Its own website and payment systems were not affected.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-23",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.nine.com.au/australia-news/cyberattack-live-updates-expert-says-hacks-will-get-worse-in-the-new-year-woolworths-tries-to-entice-shoppers-20261223-p61oda.html",
+     "outlet": "nine.com.au",
+     "title": "FRANKIE4: original source",
+     "date": "2026-12-23",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "FRANKIE4: original source",
+     "date": "2026-12-23",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-23",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "billy-j-2026-12-23",
+   "organisation": "Billy J",
+   "keys": [
+    "billy j"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Yotpo"
+   ],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-23",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Online fashion boutique Billy J told customers their names, email addresses and phone numbers may be included in the data breach at supplier Yotpo. It said passwords, payment details and government ID were not involved.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-23",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.nine.com.au/australia-news/cyberattack-live-updates-expert-says-hacks-will-get-worse-in-the-new-year-woolworths-tries-to-entice-shoppers-20261223-p61oda.html",
+     "outlet": "nine.com.au",
+     "title": "Billy J: original source",
+     "date": "2026-12-23",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Billy J: original source",
+     "date": "2026-12-23",
+     "primary": false
     },
     {
      "url": "https://assured.au/insights/australian-breach-tracker/",
@@ -2612,7 +2991,10 @@
     "Gold Coast Hospital and Health Service",
     "Mackay Hospital and Health Service",
     "Townsville Hospital and Health Service",
-    "Darling Downs Hospital and Health Service"
+    "Darling Downs Hospital and Health Service",
+    "Mackay health service",
+    "Townsville health service",
+    "Darling Downs health service"
    ],
    "third_parties": [
     "Everlight Radiology",
@@ -2627,7 +3009,8 @@
    "attack_types": [
     "Unauthorised access",
     "Data breach",
-    "Third party"
+    "Third party",
+    "Social engineering"
    ],
    "data_types": [
     "name",
@@ -2698,6 +3081,10 @@
      "label": "Told of provider incident"
     },
     {
+     "date": "2026-12-18",
+     "label": "Vendor incident reported to Queensland H"
+    },
+    {
      "date": "2026-12-21",
      "label": "Detected"
     },
@@ -2758,8 +3145,16 @@
      "label": "Hospitals found no notifiable breaches; "
     },
     {
+     "date": "2026-12-24",
+     "label": "Hospitals found no breaches requiring no"
+    },
+    {
      "date": "2026-12-29",
      "label": "Additional health services added"
+    },
+    {
+     "date": "2026-12-29",
+     "label": "Three more health services added"
     }
    ],
    "status": "confirmed",
@@ -2896,6 +3291,14 @@
      "date": "2026-12-23",
      "primary": false,
      "note": "Reports new hacks affecting patients and staff, with about 60,000 people caught up"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OdVRlNHI2R1BqLTBtVzhXRkRwX05yYXppUFliOG9UYXY3bVV6QlpOcS1GZ1BRQUZndkN5MmpBYjRaT0U5RnV0a24wVHNORmpNSVJTSnlBSnUyRVlEcVdRS1FQb0pYaDNNc3Z1dktkR3hEY2lBX093eg?oc=5",
+     "outlet": "Silicon UK",
+     "title": "Queensland Health Data Accessed In Latest Breach",
+     "date": "2026-12-30",
+     "primary": false,
+     "note": "Reported access to Queensland Health data; only the headline was available"
     }
    ]
   },
@@ -3111,6 +3514,10 @@
     },
     {
      "organisation": "Golf clubs using MiClub websites and membership services",
+     "impact": "Club websites and membership services offline until at least 30 December"
+    },
+    {
+     "organisation": "Golf clubs using MiClub websites and memberships",
      "impact": "Club websites and membership services offline until at least 30 December"
     }
    ],
@@ -3380,7 +3787,8 @@
    "parent_organisation": null,
    "related_organisations": [
     "Beginning Boutique",
-    "City Chic"
+    "City Chic",
+    "Yotpo"
    ],
    "third_parties": [
     "Yotpo"
@@ -3413,6 +3821,10 @@
     {
      "date": "2026-12-22",
      "label": "Disclosed to New Zealand customers"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Regulator notified"
     }
    ],
    "status": "confirmed",
@@ -3457,7 +3869,8 @@
     "Sheridan Outlet",
     "IKEA Australia",
     "Beginning Boutique",
-    "Ecosa"
+    "Ecosa",
+    "Yotpo"
    ],
    "third_parties": [
     "Yotpo"
@@ -3562,6 +3975,10 @@
     {
      "date": "2026-12-22",
      "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Disclosed to customers"
     }
    ],
    "status": "confirmed",
@@ -3807,6 +4224,10 @@
     {
      "date": "2026-12-21",
      "label": "Breach disclosed to customers; reported "
+    },
+    {
+     "date": "2026-12-21",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -4034,6 +4455,14 @@
      "date": "2026-12-25",
      "primary": false,
      "note": "Company confirmed a cyberattack on its Microsoft cloud environments."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMlZRZkRIV1NJVGpMVE5zTGx4cU1PQkF2dG9WMEpSQi1keDJ0NmZ3dWExbS00empheHFwX2M0dHh4V0FseEl3VTk1amdybHFlSE91dkZheXFmYlQ3MV96VHZYWnplOEVGanZoeU45eXpPUlIxV3ZXLVpQUWZsLXR0dXZvT2pkNzg3VjlSNGJxMXMyU3hjVmVGdUZnRHlhbjd5NTloTW9UcUtxdW1KbmtqSmltR3VhdnFqS01pRVR5RThHUDVqMFFkYlR5WEFwcVE1QXRJRWNkeEtjbzRjS1R3?oc=5",
+     "outlet": "Kalkine",
+     "title": "Dicker Data (ASX:DDR) Strengthens Cloud Security Controls Following Contained Cybersecurity Incident",
+     "date": "2026-12-30",
+     "primary": false,
+     "note": "Company reports a contained cybersecurity incident and is strengthening cloud security controls."
     }
    ]
   },
@@ -4116,6 +4545,13 @@
      "title": "Listed in breach tracker",
      "date": "2026-12-21",
      "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "IKEA Australia: original source",
+     "date": "2026-12-21",
+     "primary": false
     }
    ]
   },
@@ -4166,6 +4602,10 @@
     {
      "date": "2026-12-21",
      "label": "Search Manager access suspended"
+    },
+    {
+     "date": "2026-12-21",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -4173,6 +4613,10 @@
     {
      "organisation": "Banks using Search Manager settlement tools",
      "impact": "Could not use settlement tools while access was suspended"
+    },
+    {
+     "organisation": "Banking clients",
+     "impact": "Could not use Search Manager settlement tools after access suspended"
     }
    ],
    "first_seen": "2026-12-22",
@@ -4624,6 +5068,10 @@
     {
      "date": "2026-12-21",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-21",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -6200,7 +6648,8 @@
     "Princess Polly",
     "Showpo",
     "Pablo & Rusty's",
-    "Pace Athletic"
+    "Pace Athletic",
+    "Crop Shop Boutique (CSB)"
    ],
    "third_parties": [
     "Yotpo"
@@ -6319,7 +6768,8 @@
     "Feather & Noise",
     "Loop Australia",
     "Bydee",
-    "Pace Athletic"
+    "Pace Athletic",
+    "Crop Shop Boutique (CSB)"
    ],
    "third_parties": [
     "Yotpo"
@@ -6428,7 +6878,8 @@
     "Bydee",
     "Pace Athletic",
     "Feather & Noise",
-    "Card.Gift"
+    "Card.Gift",
+    "Crop Shop Boutique (CSB)"
    ],
    "third_parties": [
     "Yotpo"
@@ -6548,7 +6999,8 @@
     "Meshki",
     "Muscle Nation",
     "Loop Australia",
-    "Pace Athletic"
+    "Pace Athletic",
+    "Crop Shop Boutique (CSB)"
    ],
    "third_parties": [
     "Yotpo"
@@ -6665,7 +7117,8 @@
     "Meshki",
     "Muscle Nation",
     "Loop Australia",
-    "Pace Athletic"
+    "Pace Athletic",
+    "Crop Shop Boutique (CSB)"
    ],
    "third_parties": [
     "Yotpo"
@@ -10802,6 +11255,10 @@
     {
      "date": "2026-12-24",
      "label": "Platform back online"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Platform restored (reported)"
     }
    ],
    "status": "confirmed",
@@ -11337,6 +11794,13 @@
      "title": "San Churro: original source",
      "date": "2026-12-17",
      "primary": false
+    },
+    {
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hack",
+     "outlet": "thenightly.com.au",
+     "title": "San Churro: original source",
+     "date": "2026-12-17",
+     "primary": false
     }
    ]
   },
@@ -11430,7 +11894,8 @@
     "Meshki",
     "Loop Australia",
     "Loop Earplugs",
-    "Pace Athletic"
+    "Pace Athletic",
+    "Crop Shop Boutique"
    ],
    "third_parties": [
     "Yotpo"
@@ -11486,6 +11951,13 @@
     {
      "url": "https://web.archive.org/web/20261219015830/https://www.orangesherbet.com.au/pages/security-notice",
      "outlet": "web.archive.org",
+     "title": "Orange Sherbet: original source",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://www.news24.com.au/business/tech-and-innovation/popular-fashion-brands-meshki-and-lskd-hit-by-cyberattacks-via-major-tech-platform-yotpo/news-story/d88ed2dfbc07c983a8600c02ea6bf0cf",
+     "outlet": "news24.com.au",
      "title": "Orange Sherbet: original source",
      "date": "2026-12-17",
      "primary": false
@@ -11625,7 +12097,8 @@
     "Billini",
     "Quad Lock",
     "Pace Athletic",
-    "Loop Earplugs"
+    "Loop Earplugs",
+    "Crop Shop Boutique"
    ],
    "third_parties": [
     "Yotpo"
@@ -11720,7 +12193,8 @@
     "Loop Australia",
     "Loop Earplugs",
     "Pace Athletic",
-    "LSKD"
+    "LSKD",
+    "Crop Shop Boutique"
    ],
    "third_parties": [
     "Yotpo"
@@ -11812,7 +12286,8 @@
     "David Jones",
     "Loop Australia",
     "Loop Earplugs",
-    "Pace Athletic"
+    "Pace Athletic",
+    "Crop Shop Boutique"
    ],
    "third_parties": [
     "Yotpo"
@@ -11821,7 +12296,8 @@
    "government_level": null,
    "state": "National",
    "attack_types": [
-    "Third party"
+    "Third party",
+    "Data breach"
    ],
    "data_types": [
     "name",
@@ -11961,7 +12437,8 @@
     "Orange Sherbet",
     "endota spa",
     "Mocka",
-    "Billini"
+    "Billini",
+    "Crop Shop Boutique"
    ],
    "third_parties": [
     "Yotpo"
@@ -12129,7 +12606,8 @@
     "Orange Sherbet",
     "endota spa",
     "Go-To Skincare",
-    "INDUSTRIE"
+    "INDUSTRIE",
+    "Crop Shop Boutique"
    ],
    "third_parties": [
     "Yotpo"
@@ -12232,6 +12710,10 @@
      "label": "Irregular login activity occurred"
     },
     {
+     "date": "2026-12-15",
+     "label": "Irregular login activity"
+    },
+    {
      "date": "2026-12-17",
      "label": "Disclosed"
     }
@@ -12314,6 +12796,145 @@
      "url": "https://au.loopearplugs.com/pages/yotpo-incidents-notice",
      "outlet": "au.loopearplugs.com",
      "title": "Loop Earplugs: original source",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-17",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "crop-shop-boutique-csb-2026-12-17",
+   "organisation": "Crop Shop Boutique (CSB)",
+   "keys": [
+    "crop shop boutique csb",
+    "crop shop boutique"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [
+    "Go-To Skincare",
+    "INDUSTRIE",
+    "Archies Footwear",
+    "Beacon Lighting",
+    "Bonds",
+    "Pushys",
+    "Pace Athletic",
+    "Loop Australia",
+    "Bydee",
+    "Meshki",
+    "Muscle Nation",
+    "Orange Sherbet"
+   ],
+   "third_parties": [
+    "Yotpo"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Activewear retailer said its customers were affected by the incident at Yotpo, a product ratings and reviews service.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-17",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb?page=with%3Ablock-6b2346f38f082b838b704071",
+     "outlet": "The Guardian",
+     "title": "Crop Shop Boutique: original source",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "Crop Shop Boutique: original source",
+     "date": "2026-12-17",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "csgi-2026-12-17",
+   "organisation": "CSGi",
+   "keys": [
+    "csgi"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [],
+   "sector": "Technology",
+   "government_level": null,
+   "state": "Unknown",
+   "attack_types": [
+    "Other"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": null,
+   "summary": "CSGi, which runs the SMILE billing system, took its systems offline after a cyber attack. Its client Real World Technology Solutions lost billing access. Whether customer information was accessed has not been confirmed.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-17",
+     "label": "Disclosed"
+    }
+   ],
+   "status": "claimed",
+   "knock_on": [
+    {
+     "organisation": "Real World Technology Solutions",
+     "impact": "Lost access to SMILE billing system; systems taken offline"
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://status.rwts.com.au/incidents/tyql4c2fhb6y",
+     "outlet": "status.rwts.com.au",
+     "title": "CSGi: original source",
+     "date": "2026-12-17",
+     "primary": false
+    },
+    {
+     "url": "https://www.csgi.com/csg-service-update",
+     "outlet": "csgi.com",
+     "title": "CSGi: original source",
      "date": "2026-12-17",
      "primary": false
     },
@@ -12467,7 +13088,8 @@
     "Muscle Nation",
     "Loop Australia",
     "Pace Athletic",
-    "endota spa"
+    "endota spa",
+    "Crop Shop Boutique (CSB)"
    ],
    "third_parties": [
     "Yotpo"
@@ -13218,7 +13840,8 @@
     "Quiksilver",
     "Roxy",
     "Surf Dive 'n Ski",
-    "Volcom"
+    "Volcom",
+    "Rip Curl"
    ],
    "third_parties": [
     "Yotpo"
@@ -14295,6 +14918,10 @@
     {
      "date": "2026-12-16",
      "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Disclosed to media"
     }
    ],
    "status": "confirmed",
@@ -14322,6 +14949,128 @@
      "date": "2026-12-16",
      "primary": false,
      "note": "Suspected data breach reported; no confirmed details yet."
+    }
+   ]
+  },
+  {
+   "id": "spaceships-rentals-australia-2026-12-16",
+   "organisation": "Spaceships Rentals Australia",
+   "keys": [
+    "spaceships rentals australia"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Rental Car Manager"
+   ],
+   "sector": "Travel and hospitality",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "data_confirmed_taken": false,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Campervan hire company's online booking connections went offline after its supplier Rental Car Manager found unauthorised API access. No evidence so far that bookings or hirer details were accessed.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-16",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Services restored"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://faq.spaceshipsrentals.com.au/content/scheduled-maintenance-on-website-s",
+     "outlet": "faq.spaceshipsrentals.com.au",
+     "title": "Spaceships Rentals Australia: original source",
+     "date": "2026-12-16",
+     "primary": false
+    },
+    {
+     "url": "https://www.rentalcarmanager.com/update-on-a-security-incident-at-rcm/",
+     "outlet": "rentalcarmanager.com",
+     "title": "Spaceships Rentals Australia: original source",
+     "date": "2026-12-16",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-16",
+     "primary": false
+    }
+   ]
+  },
+  {
+   "id": "sheet-society-2026-12-16",
+   "organisation": "Sheet Society",
+   "keys": [
+    "sheet society"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "Unnamed supplier"
+   ],
+   "sector": "Retail",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact"
+   ],
+   "records_affected": null,
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Bedding brand confirmed someone accessed an internal system at its review-collection platform provider. Some personal details were involved, reportedly names, phone numbers and emails, but no payment details or passwords.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-12-16",
+     "label": "Disclosed to media"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.nine.com.au/australia-news/live-updates-the-latest-on-the-cyberattack-hacking-crisis-hitting-australia-20261216-p61mrq.html",
+     "outlet": "nine.com.au",
+     "title": "Sheet Society: original source",
+     "date": "2026-12-16",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-16",
+     "primary": false
     }
    ]
   },
@@ -14546,6 +15295,10 @@
      "label": "Bazaarvoice breach window started"
     },
     {
+     "date": "2026-10-15",
+     "label": "Supplier breach window began"
+    },
+    {
      "date": "2026-10-22",
      "label": "Breach window end"
     },
@@ -14580,6 +15333,10 @@
     {
      "date": "2026-12-17",
      "label": "Disclosed to media and customers"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Disclosed to customers"
     }
    ],
    "status": "confirmed",
@@ -15660,6 +16417,20 @@
      "title": "Alpha-H: original source",
      "date": "2026-12-15",
      "primary": false
+    },
+    {
+     "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+     "outlet": "smartcompany.com.au",
+     "title": "Alpha-H: original source",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261217050934/https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+     "outlet": "web.archive.org",
+     "title": "Alpha-H: original source",
+     "date": "2026-12-15",
+     "primary": false
     }
    ]
   },
@@ -16073,6 +16844,10 @@
     {
      "date": "2026-12-15",
      "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Made public"
     }
    ],
    "status": "confirmed",
@@ -16446,6 +17221,10 @@
      "label": "Incident window start"
     },
     {
+     "date": "2026-11-20",
+     "label": "Incident period starts"
+    },
+    {
      "date": "2026-12-05",
      "label": "Incident period end"
     },
@@ -16468,6 +17247,10 @@
     {
      "date": "2026-12-05",
      "label": "Incident window end"
+    },
+    {
+     "date": "2026-12-05",
+     "label": "Incident period ends"
     },
     {
      "date": "2026-12-15",
@@ -16686,6 +17469,13 @@
      "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
      "date": "2026-12-21",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTF9KQWVvaVg4VWItRjZSRDU5MVRuNXM4MnR1ZGRDMUlXYWtWV1NuUGJMZldGbEFHY2t1UTg2S19ESEt4em43TmpxRUlGN0lRdjhobmFLZGwyQ1RxNkRiQXFkUWhiQm9BdkZ6c3ZPVHZWejN4bGpyTlRidHc3RUVpbS1pajgyd0ZFWjhYUHBhOHE3VU5Bbm5RVUtvVnpuY0V6d3ZWUjdaTVkyUzBsQTNMRER3ZTAzM3dtbGVmTzk3SWdPeTZjQlFaMtIBzgFBVV95cUxQZ2MxcGtwNWx5OGtEc3lRbVgwZldUOThTRjBwTVR5d0M0UFB6YlFRV0l3ZkJRU0w2V24tTHV4M0FpbFpnUVNXRWxSa3RIX3JFWXZjaVlDckRlMHp2dWt5S3JFNDhnYTdMU2FjRTdYR1FrVGpYTHJwN3BkeGZtaDRjZHQ5UFJ3QmplTmh0WlBZMTZscXJCcXVJVnN1WnVMNmNrOEgyM1NxaXB3OWNfanBlcEZ3OHlVd3BTRjVjd0ZCbDhabi1oMUItbWh2VkpKdw?oc=5",
+     "outlet": "7NEWS",
+     "title": "Culture Kings warns customers personal information exposed in Yotpo cyberattack",
+     "date": "2026-12-30",
+     "primary": false
     }
    ]
   },
@@ -16777,6 +17567,10 @@
     {
      "date": "2026-12-13",
      "label": "Yotpo confirmed data was downloaded"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Supplier confirmed data downloaded"
     },
     {
      "date": "2026-12-14",
@@ -17182,6 +17976,10 @@
     {
      "date": "2026-12-05",
      "label": "Unauthorised access period ended"
+    },
+    {
+     "date": "2026-12-05",
+     "label": "Unauthorised access window ended"
     },
     {
      "date": "2026-12-14",
@@ -17630,7 +18428,8 @@
     "IKEA Australia",
     "Minimax",
     "GUESS Australia",
-    "Papinelle"
+    "Papinelle",
+    "Triple Whale"
    ],
    "third_parties": [
     "Triple Whale",
@@ -17724,6 +18523,10 @@
     {
      "date": "2026-12-14",
      "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Customers notified"
     },
     {
      "date": "2026-12-15",
@@ -18403,6 +19206,14 @@
      "title": "Origin Energy (ASX:ORG) Investigates Cyber Incident on Customer Portal",
      "date": "2026-12-29",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUJpZVgwNTRVZll1S3daQXlsOGxtZHpZTlRfMkRJTlg5bHloa1d6OUFmaXF0TklZN0F1UnlLQkVaU3lSWU01MWVpOFpGam5fNS1STDNrWUZrY0phR2paOGx5Q3RYbndjby02RDYzYjMxRm5UMHh2YlU0dFlVSTlJYldJTkRpQ1hETF9WeC0wTjBCeTNHX2diQVhQYjRQX25IUDJoQ1lVUjlFVEtPanJnMWpR?oc=5",
+     "outlet": "Kalkine",
+     "title": "Origin Energy (ASX:ORG): Customer Data Incident Under Investigation After FY26",
+     "date": "2026-12-30",
+     "primary": false,
+     "note": "Customer data incident under investigation; no further details in headline"
     }
    ],
    "knock_on": [],
@@ -18519,6 +19330,10 @@
      "label": "Queensland Government update on phishing"
     },
     {
+     "date": "2026-12-12",
+     "label": "Queensland Government update"
+    },
+    {
      "date": "2026-12-14",
      "label": "eLodge online lodgement system taken off"
     },
@@ -18567,6 +19382,10 @@
      "label": "Investigation ongoing update"
     },
     {
+     "date": "2026-12-15",
+     "label": "Legal Aid still investigating"
+    },
+    {
      "date": "2026-12-16",
      "label": "CEO public statement"
     },
@@ -18585,6 +19404,10 @@
     {
      "date": "2026-12-17",
      "label": "Early findings: accessed documents inclu"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Early investigation found personal infor"
     }
    ],
    "status": "confirmed",
@@ -19076,6 +19899,10 @@
     {
      "date": "2026-12-14",
      "label": "Queensland Government confirmed investig"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Queensland Government update"
     }
    ],
    "status": "confirmed",
@@ -19097,6 +19924,341 @@
      "primary": false
     }
    ]
+  },
+  {
+   "id": "australian-finance-group-2026-12-11",
+   "organisation": "Australian Finance Group",
+   "keys": [
+    "australian finance",
+    "australian finance afg",
+    "afg",
+    "afg crm"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "BrokerEngine Platform",
+    "BrokerEngine"
+   ],
+   "sector": "Finance",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Data breach",
+    "Unauthorised access",
+    "Third party"
+   ],
+   "data_types": [
+    "other"
+   ],
+   "records_affected": 13,
+   "detected_date": "2026-12-12",
+   "disclosed_date": "2026-12-12",
+   "data_confirmed_taken": true,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": true,
+   "summary": "Australian Finance Group issued a cyber security update to the ASX about its BrokerEngine platform. The available text gives no further details on the nature or scope of any incident.",
+   "summary_from_primary": true,
+   "milestones": [
+    {
+     "date": "2026-12-11",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Broker data breach disclosed"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Broker data accessed confirmed"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Broker data access confirmed"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Incident made public"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Suspicious activity on BrokerEngine"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Suspicious activity"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Platform taken offline"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Suspicious activity on BrokerEngine plat"
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Suspicious activity detected"
+    },
+    {
+     "date": "2026-12-13",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine taken offline (ASX notice)"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "ASX notified; BrokerEngine taken offline"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine platform taken offline"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "ASX announcement issued"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine taken offline"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine platform taken offline, ASX"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine platform taken offline (ASX"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine platform taken offline; ASX"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Disclosed via ASX announcement"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine taken offline and ASX notic"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Told ASX BrokerEngine taken offline"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Took BrokerEngine platform offline"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "ASX announcement on BrokerEngine inciden"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Told ASX; BrokerEngine taken offline"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "ASX told BrokerEngine platform taken off"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Took BrokerEngine platform offline; told"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine platform taken offline; tol"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "ASX announcement"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Took BrokerEngine platform offline and t"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Told ASX it took BrokerEngine platform o"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Told ASX"
+    },
+    {
+     "date": "2026-12-14",
+     "label": "BrokerEngine platform taken offline (tol"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Update disclosed"
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Disclosed"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "sources": [
+    {
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03174067-6A1360306",
+     "outlet": "ASX announcement",
+     "title": "Afg (AFG): Cyber Security Incident - BrokerEngine Platform",
+     "date": "2026-12-13",
+     "primary": true,
+     "note": "Cyber incident involving BrokerEngine platform disclosed via ASX announcement; no further details."
+    },
+    {
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03178159-6A1361956",
+     "outlet": "ASX announcement",
+     "title": "Australian Finance Group Ltd (AFG): Cyber Security Update BrokerEngine Platform",
+     "date": "2026-12-22",
+     "primary": true,
+     "note": "ASX cyber security update on BrokerEngine platform; no incident details given"
+    },
+    {
+     "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach",
+     "outlet": "theadviser.com.au",
+     "title": "Australian Finance Group: original source",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://www.brokerdaily.au/broker/22361-afg-confirms-broker-data-accessed-in-cyber-breach",
+     "outlet": "brokerdaily.au",
+     "title": "Australian Finance Group: original source",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/",
+     "outlet": "stockwirex.com",
+     "title": "Australian Finance Group: original source",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2cyQ004WHJTdG1lNG1va0FFXzFteDJtcUNyaFFOZXFaQXdaMDRWUU9UdGNwT0dSUnNqemc4Tl9lQVpFUkxyeEtLVTBKVXI4Vi1fbXpiT2NVaEpSdTdzdlJWUU5fdFp5NXgxQkt3bG5YZ1V5eHhudEtQeGJpZi1BeTdMMXYtQkRqUjRMZkRmNGNWQ1k?oc=5",
+     "outlet": "Broker Daily",
+     "title": "AFG confirms broker data accessed in cyber breach",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXJvY3l4dko3QXA1Y2JFQU1PaGpCRGlHR1FJNlZvajljN1JmLWFlVjNHUjFHRDU3TUNvWWJNNG1TdVg4MlctYlNBVXJpc083RFV3MzM3ejFmaTBxRExEQzBVQUw3OUZLVUVTUldLcDVsSjgtWDA2NmtSWGwxQ0NFQ2JucHZKU3hFMmZ6MXVBZENvN21KNmwybEtOUWtodENqZWROMQ?oc=5",
+     "outlet": "The Adviser",
+     "title": "AFG takes two websites offline after broker data breach",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261217050937/https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach",
+     "outlet": "web.archive.org",
+     "title": "Australian Finance Group: original source",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261217050937/https://www.brokerdaily.au/broker/22361-afg-confirms-broker-data-accessed-in-cyber-breach",
+     "outlet": "web.archive.org",
+     "title": "Australian Finance Group: original source",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://web.archive.org/web/20261217050937/https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/",
+     "outlet": "web.archive.org",
+     "title": "Australian Finance Group: original source",
+     "date": "2026-12-11",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTlHaTVYMHlmS1YzSzl3Q1ZWWnE5OGFoSW5XOEN5R3lRZFVFaDJvRVh5YW4zN0RLNUp2dDNPMTA5b3kzTUtySkxSUUpsQXRTM01FbGtrU1Q1UDVXQllNSWJMbkNhZldHNU8tbDVmUWZvZzJiRk1SRFhrR3hqdzVMazFxal9iM1AtN2ozX0k2XzMzTFhXOVFoLVdRMUZXdw?oc=5",
+     "outlet": "grafa.com",
+     "title": "Australian Finance Group contains BrokerEngine cyber incident",
+     "date": "2026-12-13",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTVQweVFuOEZOTTdLYWxrOGlBcEhZN01UV1l3SXZ0U3U1X016bUoweGRSRHJValBmdWpvd1BVc3ZhY0JQX0VFbFFfSnJxS185RGFfb0JNU2VFaHUwdml3SmxQVXFJYVVJczEwdkNVb0FhYngyTlZmWVY4UWR2NE1zQjRWOF8yVFh6UldXVnJ1d05WUmY1djBaY08wQ2pNY1JjazdUS0RCWkFRU3kwam1pNWw0Vk8xek0xR1BUSEVBbDVOTDdzeUttQ1dGWWs?oc=5",
+     "outlet": "Kalkine",
+     "title": "Australian Finance Group Discloses Cyber Security Incident Affecting BrokerEngine Platform",
+     "date": "2026-12-13",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb2RPZmp4VFZReU9zNHc4TmswYmFvakJVWHRGby1KYkwxbXVTQ3V2bjhlWlJ6Y3pEall1LW9STGlJX3pneVJ3bmgydnBoa0EtQmUzcmg1TEFwR1hua2w0Sy1aMHN0S2dDcGhqckQxYXlFSGo4YmlMV2xmVzNEMUlHOEZOMDVBWUdtcUpDVDQ5RkViYktTMFh5X0pQTVRodmdKakJHODA2UEpPQzhySUNtRklHZVdCRnQ2WU5jcEgyNjM3b0pXRkJzRWNObHF3enRFbkhQOFJ3?oc=5",
+     "outlet": "Australian Broker",
+     "title": "AFG cyber breach hits mortgage broker data as industry warned to lift defences",
+     "date": "2026-12-14",
+     "primary": false,
+     "note": "Cyber breach reported to have hit mortgage broker data; no further details"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1lRRVNkMDNteVdIWUEwczNIZ0hLaVFiV25RVlBkTGMwTThSSjh3X1JzS1pQTFplOXRXLVBRMElxWWVRSFJGOFE1RzJsLXdDOXVRQ0w5MnhlSVY4b3cxanJubnUwb2JxU3IxRkRMaVQ4elZaZEU5WE9SSlBLWXhrQ0ZIYjNqREZiS1I4X0FFYWRCUmpHQWlsMDJsZFZ2UHBLZ0VJc2NPMUxNZFA2Wnc?oc=5",
+     "outlet": "The Adviser",
+     "title": "AFG CRM to remain offline this week after major cyber incident",
+     "date": "2026-12-14",
+     "primary": false,
+     "note": "CRM system offline for the week after a major cyber incident; details not available."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObEg3TjE5REM1R0l3NjJkYXhpMEF1dEdURW8ySU5SNjBnTEM3T1BxT2dsMlp0V3VJbUlRUk8taEpXblZRcUdzOElGYXM3VGZkOFptSmFJWld4elNYQTBmckxOQWNQUGJJZDB4NUhjV0hvXzJwQlJ2azNZdzNnbWZscjlHMHBSTG9HN29kM2NyQ1I5aC1wUXFWSWF6NEEtcURTWm5WRFMwMTZsckozVVZPRjZqdTVqOWFWU2RIekoxc293ZlBnVlVxNUl3TE5CUFFCMDhv?oc=5",
+     "outlet": "Kalkine",
+     "title": "Australian Finance Group (ASX:AFG) Investigates BrokerEngine Incident as Loan Platform Remains Offline",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzRMM1dWS1RkcGJuMEF1TWpGSXNYSUJVSXJNZlI1cGpXM19USld3Z3U2c0xUdDlPMWdTSzN6MGJmUmpMeEFzU20zMGprSGlkREsyaTYyRjdmSXk4bkI0Y1duNGJJekV3dm5URFFTUmZmUkVIYlFWS21nUWlVVFVsR1FTaU9vTGpZWVlSRFJfNWtaeFZaYnhuUVYxdWpfTXVfY2Y4cmdBelhzVW1tMkg0?oc=5",
+     "outlet": "Cyber Daily",
+     "title": "Australian Finance Group’s CRM taken offline following cyber incident",
+     "date": "2026-12-16",
+     "primary": false,
+     "note": "Customer relationship management system taken offline after cyber incident."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEdDc09uOVhyQzFDOEx5N2Y0X0xxYjN5MENfV0x5UGVZWVE5UURNUkpLRi14ZXFtbUFtczhvazNucHJWRHFyT0FleE80RFBKN0NCQU9fblEyTWJNaWxuNjhobDM3emtiM3VwTHJzd0NqRXlwYTFrbnJ0Vk9xS1NESG9rUDFyejFJSm11NnBweFdGODEwTGdkUGR2NG1LRmtwYmg4TDl6d0pfYVZSTHNpTVFfU1V2dXA3dG1zTnUwY0U?oc=5",
+     "outlet": "Kalkine Media",
+     "title": "Australian Finance Group (ASX:AFG) Takes BrokerEngine Offline After a Cyber Alert",
+     "date": "2026-12-17",
+     "primary": false,
+     "note": "Takes BrokerEngine platform offline after a cyber alert; scope unclear"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS0xCZ1dNaElzLWlJWFZWSTNkUkpBYXZSa0Rmb3RSUXFTQmpOTXlPaEx5aGs4cUtjekkyZHNEN3BaQlpQNThjREtKZURYekV1UGZzTGRKZUJwR2hwODdGekZfYWZYOWlJcTRTelp3V3BDSkgwZDVhd3ZpbVpOdmR1Z3RNQkdUaE0xN1JzSXFDcU9CMHcwaHZFQVgwMk9pVWRqVDNNV2NaQjBSVHNPQ0dlUjdGbUJnVjhnbjhudDNCT2V0cjNUUVJwWHNleVpTQmwxOHc?oc=5",
+     "outlet": "Kalkine",
+     "title": "Australian Finance Group Updates BrokerEngine Cyber Security Incident, Platform Remains Offline",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUJpMExyOXNhUHJweURxU1MxUWQ2TkdrMHlUbXZtR3NzVnU5NTJjdzBqd2pkSUU2V19nWU9MNnh5V01UTFBqYmFYUzNZT2NKcFJtTUxZZHFFZDVja3QzcDl3di1VUnQxUVFaT3llM0dtSlFvWE9zbW1tdmR1eDJMS2pPMjA4ODlCUmtKUlhPenRIT1VTOXNtdmNxdW5fc1Rab0RtbWMwSXNiTENqcktZanU0c0tLSHBNWnhGMW1HT1FJMXNCY29KYU1tZjAwOTAt?oc=5",
+     "outlet": "Kalkine Media",
+     "title": "Australian Finance Group (ASX:AFG), an ASX 200 Stock, Responds to a BrokerEngine Cyber Incident",
+     "date": "2026-12-24",
+     "primary": false,
+     "note": "Responding to a cyber incident involving third-party platform BrokerEngine; details limited."
+    }
+   ],
+   "knock_on": [],
+   "status": "confirmed"
   },
   {
    "id": "tasmanian-government-2026-12-12",
@@ -19415,341 +20577,6 @@
     {
      "date": "2026-12-11",
      "label": "Disclosed"
-    }
-   ],
-   "knock_on": [],
-   "status": "confirmed"
-  },
-  {
-   "id": "australian-finance-group-2026-12-11",
-   "organisation": "Australian Finance Group",
-   "keys": [
-    "australian finance",
-    "australian finance afg",
-    "afg",
-    "afg crm"
-   ],
-   "parent_organisation": null,
-   "related_organisations": [],
-   "third_parties": [
-    "BrokerEngine Platform",
-    "BrokerEngine"
-   ],
-   "sector": "Finance",
-   "government_level": null,
-   "state": "National",
-   "attack_types": [
-    "Data breach",
-    "Unauthorised access",
-    "Third party"
-   ],
-   "data_types": [
-    "other"
-   ],
-   "records_affected": 13,
-   "detected_date": null,
-   "disclosed_date": "2026-12-11",
-   "data_confirmed_taken": true,
-   "threat_actors": [],
-   "ransom_demands": [],
-   "data_for_sale": false,
-   "asx_listed": true,
-   "summary": "Australian Finance Group issued a cyber security update to the ASX about its BrokerEngine platform. The available text gives no further details on the nature or scope of any incident.",
-   "summary_from_primary": true,
-   "milestones": [
-    {
-     "date": "2026-12-11",
-     "label": "Disclosed"
-    },
-    {
-     "date": "2026-12-11",
-     "label": "Broker data breach disclosed"
-    },
-    {
-     "date": "2026-12-11",
-     "label": "Broker data accessed confirmed"
-    },
-    {
-     "date": "2026-12-11",
-     "label": "Broker data access confirmed"
-    },
-    {
-     "date": "2026-12-11",
-     "label": "Incident made public"
-    },
-    {
-     "date": "2026-12-12",
-     "label": "Suspicious activity on BrokerEngine"
-    },
-    {
-     "date": "2026-12-12",
-     "label": "Suspicious activity"
-    },
-    {
-     "date": "2026-12-12",
-     "label": "Platform taken offline"
-    },
-    {
-     "date": "2026-12-12",
-     "label": "Suspicious activity on BrokerEngine plat"
-    },
-    {
-     "date": "2026-12-12",
-     "label": "Suspicious activity detected"
-    },
-    {
-     "date": "2026-12-13",
-     "label": "Disclosed"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine taken offline (ASX notice)"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "ASX notified; BrokerEngine taken offline"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine platform taken offline"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "ASX announcement issued"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine taken offline"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine platform taken offline, ASX"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine platform taken offline (ASX"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine platform taken offline; ASX"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "Disclosed via ASX announcement"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine taken offline and ASX notic"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "Told ASX BrokerEngine taken offline"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "Took BrokerEngine platform offline"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "ASX announcement on BrokerEngine inciden"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "Told ASX; BrokerEngine taken offline"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "ASX told BrokerEngine platform taken off"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "Took BrokerEngine platform offline; told"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine platform taken offline; tol"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "ASX announcement"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "Took BrokerEngine platform offline and t"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "Told ASX it took BrokerEngine platform o"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "Told ASX"
-    },
-    {
-     "date": "2026-12-14",
-     "label": "BrokerEngine platform taken offline (tol"
-    },
-    {
-     "date": "2026-12-17",
-     "label": "Disclosed"
-    },
-    {
-     "date": "2026-12-22",
-     "label": "Update disclosed"
-    },
-    {
-     "date": "2026-12-24",
-     "label": "Disclosed"
-    }
-   ],
-   "first_seen": "2026-12-14",
-   "sources": [
-    {
-     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03174067-6A1360306",
-     "outlet": "ASX announcement",
-     "title": "Afg (AFG): Cyber Security Incident - BrokerEngine Platform",
-     "date": "2026-12-13",
-     "primary": true,
-     "note": "Cyber incident involving BrokerEngine platform disclosed via ASX announcement; no further details."
-    },
-    {
-     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03178159-6A1361956",
-     "outlet": "ASX announcement",
-     "title": "Australian Finance Group Ltd (AFG): Cyber Security Update BrokerEngine Platform",
-     "date": "2026-12-22",
-     "primary": true,
-     "note": "ASX cyber security update on BrokerEngine platform; no incident details given"
-    },
-    {
-     "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach",
-     "outlet": "theadviser.com.au",
-     "title": "Australian Finance Group: original source",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://www.brokerdaily.au/broker/22361-afg-confirms-broker-data-accessed-in-cyber-breach",
-     "outlet": "brokerdaily.au",
-     "title": "Australian Finance Group: original source",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/",
-     "outlet": "stockwirex.com",
-     "title": "Australian Finance Group: original source",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://assured.au/insights/australian-breach-tracker/",
-     "outlet": "Assured breach tracker",
-     "title": "Listed in breach tracker",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2cyQ004WHJTdG1lNG1va0FFXzFteDJtcUNyaFFOZXFaQXdaMDRWUU9UdGNwT0dSUnNqemc4Tl9lQVpFUkxyeEtLVTBKVXI4Vi1fbXpiT2NVaEpSdTdzdlJWUU5fdFp5NXgxQkt3bG5YZ1V5eHhudEtQeGJpZi1BeTdMMXYtQkRqUjRMZkRmNGNWQ1k?oc=5",
-     "outlet": "Broker Daily",
-     "title": "AFG confirms broker data accessed in cyber breach",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXJvY3l4dko3QXA1Y2JFQU1PaGpCRGlHR1FJNlZvajljN1JmLWFlVjNHUjFHRDU3TUNvWWJNNG1TdVg4MlctYlNBVXJpc083RFV3MzM3ejFmaTBxRExEQzBVQUw3OUZLVUVTUldLcDVsSjgtWDA2NmtSWGwxQ0NFQ2JucHZKU3hFMmZ6MXVBZENvN21KNmwybEtOUWtodENqZWROMQ?oc=5",
-     "outlet": "The Adviser",
-     "title": "AFG takes two websites offline after broker data breach",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://web.archive.org/web/20261217050937/https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach",
-     "outlet": "web.archive.org",
-     "title": "Australian Finance Group: original source",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://web.archive.org/web/20261217050937/https://www.brokerdaily.au/broker/22361-afg-confirms-broker-data-accessed-in-cyber-breach",
-     "outlet": "web.archive.org",
-     "title": "Australian Finance Group: original source",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://web.archive.org/web/20261217050937/https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/",
-     "outlet": "web.archive.org",
-     "title": "Australian Finance Group: original source",
-     "date": "2026-12-11",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTlHaTVYMHlmS1YzSzl3Q1ZWWnE5OGFoSW5XOEN5R3lRZFVFaDJvRVh5YW4zN0RLNUp2dDNPMTA5b3kzTUtySkxSUUpsQXRTM01FbGtrU1Q1UDVXQllNSWJMbkNhZldHNU8tbDVmUWZvZzJiRk1SRFhrR3hqdzVMazFxal9iM1AtN2ozX0k2XzMzTFhXOVFoLVdRMUZXdw?oc=5",
-     "outlet": "grafa.com",
-     "title": "Australian Finance Group contains BrokerEngine cyber incident",
-     "date": "2026-12-13",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTVQweVFuOEZOTTdLYWxrOGlBcEhZN01UV1l3SXZ0U3U1X016bUoweGRSRHJValBmdWpvd1BVc3ZhY0JQX0VFbFFfSnJxS185RGFfb0JNU2VFaHUwdml3SmxQVXFJYVVJczEwdkNVb0FhYngyTlZmWVY4UWR2NE1zQjRWOF8yVFh6UldXVnJ1d05WUmY1djBaY08wQ2pNY1JjazdUS0RCWkFRU3kwam1pNWw0Vk8xek0xR1BUSEVBbDVOTDdzeUttQ1dGWWs?oc=5",
-     "outlet": "Kalkine",
-     "title": "Australian Finance Group Discloses Cyber Security Incident Affecting BrokerEngine Platform",
-     "date": "2026-12-13",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb2RPZmp4VFZReU9zNHc4TmswYmFvakJVWHRGby1KYkwxbXVTQ3V2bjhlWlJ6Y3pEall1LW9STGlJX3pneVJ3bmgydnBoa0EtQmUzcmg1TEFwR1hua2w0Sy1aMHN0S2dDcGhqckQxYXlFSGo4YmlMV2xmVzNEMUlHOEZOMDVBWUdtcUpDVDQ5RkViYktTMFh5X0pQTVRodmdKakJHODA2UEpPQzhySUNtRklHZVdCRnQ2WU5jcEgyNjM3b0pXRkJzRWNObHF3enRFbkhQOFJ3?oc=5",
-     "outlet": "Australian Broker",
-     "title": "AFG cyber breach hits mortgage broker data as industry warned to lift defences",
-     "date": "2026-12-14",
-     "primary": false,
-     "note": "Cyber breach reported to have hit mortgage broker data; no further details"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1lRRVNkMDNteVdIWUEwczNIZ0hLaVFiV25RVlBkTGMwTThSSjh3X1JzS1pQTFplOXRXLVBRMElxWWVRSFJGOFE1RzJsLXdDOXVRQ0w5MnhlSVY4b3cxanJubnUwb2JxU3IxRkRMaVQ4elZaZEU5WE9SSlBLWXhrQ0ZIYjNqREZiS1I4X0FFYWRCUmpHQWlsMDJsZFZ2UHBLZ0VJc2NPMUxNZFA2Wnc?oc=5",
-     "outlet": "The Adviser",
-     "title": "AFG CRM to remain offline this week after major cyber incident",
-     "date": "2026-12-14",
-     "primary": false,
-     "note": "CRM system offline for the week after a major cyber incident; details not available."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObEg3TjE5REM1R0l3NjJkYXhpMEF1dEdURW8ySU5SNjBnTEM3T1BxT2dsMlp0V3VJbUlRUk8taEpXblZRcUdzOElGYXM3VGZkOFptSmFJWld4elNYQTBmckxOQWNQUGJJZDB4NUhjV0hvXzJwQlJ2azNZdzNnbWZscjlHMHBSTG9HN29kM2NyQ1I5aC1wUXFWSWF6NEEtcURTWm5WRFMwMTZsckozVVZPRjZqdTVqOWFWU2RIekoxc293ZlBnVlVxNUl3TE5CUFFCMDhv?oc=5",
-     "outlet": "Kalkine",
-     "title": "Australian Finance Group (ASX:AFG) Investigates BrokerEngine Incident as Loan Platform Remains Offline",
-     "date": "2026-12-15",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzRMM1dWS1RkcGJuMEF1TWpGSXNYSUJVSXJNZlI1cGpXM19USld3Z3U2c0xUdDlPMWdTSzN6MGJmUmpMeEFzU20zMGprSGlkREsyaTYyRjdmSXk4bkI0Y1duNGJJekV3dm5URFFTUmZmUkVIYlFWS21nUWlVVFVsR1FTaU9vTGpZWVlSRFJfNWtaeFZaYnhuUVYxdWpfTXVfY2Y4cmdBelhzVW1tMkg0?oc=5",
-     "outlet": "Cyber Daily",
-     "title": "Australian Finance Group’s CRM taken offline following cyber incident",
-     "date": "2026-12-16",
-     "primary": false,
-     "note": "Customer relationship management system taken offline after cyber incident."
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEdDc09uOVhyQzFDOEx5N2Y0X0xxYjN5MENfV0x5UGVZWVE5UURNUkpLRi14ZXFtbUFtczhvazNucHJWRHFyT0FleE80RFBKN0NCQU9fblEyTWJNaWxuNjhobDM3emtiM3VwTHJzd0NqRXlwYTFrbnJ0Vk9xS1NESG9rUDFyejFJSm11NnBweFdGODEwTGdkUGR2NG1LRmtwYmg4TDl6d0pfYVZSTHNpTVFfU1V2dXA3dG1zTnUwY0U?oc=5",
-     "outlet": "Kalkine Media",
-     "title": "Australian Finance Group (ASX:AFG) Takes BrokerEngine Offline After a Cyber Alert",
-     "date": "2026-12-17",
-     "primary": false,
-     "note": "Takes BrokerEngine platform offline after a cyber alert; scope unclear"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS0xCZ1dNaElzLWlJWFZWSTNkUkpBYXZSa0Rmb3RSUXFTQmpOTXlPaEx5aGs4cUtjekkyZHNEN3BaQlpQNThjREtKZURYekV1UGZzTGRKZUJwR2hwODdGekZfYWZYOWlJcTRTelp3V3BDSkgwZDVhd3ZpbVpOdmR1Z3RNQkdUaE0xN1JzSXFDcU9CMHcwaHZFQVgwMk9pVWRqVDNNV2NaQjBSVHNPQ0dlUjdGbUJnVjhnbjhudDNCT2V0cjNUUVJwWHNleVpTQmwxOHc?oc=5",
-     "outlet": "Kalkine",
-     "title": "Australian Finance Group Updates BrokerEngine Cyber Security Incident, Platform Remains Offline",
-     "date": "2026-12-22",
-     "primary": false
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUJpMExyOXNhUHJweURxU1MxUWQ2TkdrMHlUbXZtR3NzVnU5NTJjdzBqd2pkSUU2V19nWU9MNnh5V01UTFBqYmFYUzNZT2NKcFJtTUxZZHFFZDVja3QzcDl3di1VUnQxUVFaT3llM0dtSlFvWE9zbW1tdmR1eDJMS2pPMjA4ODlCUmtKUlhPenRIT1VTOXNtdmNxdW5fc1Rab0RtbWMwSXNiTENqcktZanU0c0tLSHBNWnhGMW1HT1FJMXNCY29KYU1tZjAwOTAt?oc=5",
-     "outlet": "Kalkine Media",
-     "title": "Australian Finance Group (ASX:AFG), an ASX 200 Stock, Responds to a BrokerEngine Cyber Incident",
-     "date": "2026-12-24",
-     "primary": false,
-     "note": "Responding to a cyber incident involving third-party platform BrokerEngine; details limited."
     }
    ],
    "knock_on": [],
@@ -20259,6 +21086,13 @@
      "primary": false
     },
     {
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "outlet": "yotpo.com",
+     "title": "David Jones: original source",
+     "date": "2026-12-16",
+     "primary": false
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE90RUhBZnVEQmZoTkVrQnFjWWZvWGpsY3V5WlU2eGxGMzM5LU1PLS1QQVBNZ2xjN1VYT2NUY0NNdlpuWEg1LWZuRURKdWZwYXdWSlNzVEdtWGJPSFluR2k3TEZ3THdPOUI4UVBTcmpkcFBEcVk1SFhhbDk0dFdEeXdETXlOaGQwOHlLRExwWXlRVU1V?oc=5",
      "outlet": "Daily Voice Of Asia",
      "title": "Yotpo Data Breach Hits David Jones and Other Retailers",
@@ -20681,6 +21515,10 @@
      "label": "Bazaarvoice breach window started"
     },
     {
+     "date": "2026-10-15",
+     "label": "Supplier breach window began"
+    },
+    {
      "date": "2026-10-22",
      "label": "Breach window ended"
     },
@@ -20941,6 +21779,10 @@
      "label": "Cyber incident discovered"
     },
     {
+     "date": "2026-12-08",
+     "label": "Discovered"
+    },
+    {
      "date": "2026-12-10",
      "label": "Disclosed"
     },
@@ -20967,6 +21809,10 @@
     {
      "date": "2026-12-18",
      "label": "Single internal account accessed; person"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Update: health information involved, no "
     }
    ],
    "knock_on": [],
@@ -21287,7 +22133,8 @@
    "state": "QLD",
    "attack_types": [
     "Social engineering",
-    "Unauthorised access"
+    "Unauthorised access",
+    "Data breach"
    ],
    "data_types": [
     "name",
@@ -21301,7 +22148,7 @@
     "Scammer posing as IT staff"
    ],
    "ransom_demands": [],
-   "data_for_sale": false,
+   "data_for_sale": true,
    "asx_listed": false,
    "summary": "A phishing attacker impersonating an IT worker on Microsoft Teams obtained a staff member's login and exposed 11,300 documents. Exposed material included court, tribunal and Legal Aid files, plus information on crime victims and witnesses.",
    "summary_from_primary": true,
@@ -21455,6 +22302,10 @@
      "label": "Victims' and witnesses' information conf"
     },
     {
+     "date": "2026-12-12",
+     "label": "Disclosed"
+    },
+    {
      "date": "2026-12-18",
      "label": "Over 11,600 files confirmed accessed"
     },
@@ -21489,6 +22340,10 @@
     {
      "date": "2026-12-18",
      "label": "Department confirmed more than 11,600 fi"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Court details leaked; 199 victims of cri"
     }
    ],
    "knock_on": [],
@@ -22147,6 +23002,20 @@
      "date": "2026-12-29",
      "primary": false,
      "note": "Customers warned again after earlier reassurance about a data breach"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnpERWxNaGVlMl9FUUp2NkRoeDhQdEpNdWc5aHhHM1JDSVFKeHF3Tmh5RTF2Qi1xcW9YaUhHLUZVRklVaDdBVTMtaG4wRzFTRTBUMURqc0hJWEM1ZW9Ia0cyQTRfOTdDeDZ6eUhNZFVEQ2xucU5hcEpfUDBMOTFfalZlUi1QR19xbVpyRkE0ampzZ3lpYTV3a0JwYzhKQnJK?oc=5",
+     "outlet": "Kalkine",
+     "title": "What Does the Bunnings Cyber Incident Mean for Wesfarmers (ASX:WES)?",
+     "date": "2026-12-30",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOHB0aGFvZFY2TlI4bmhIcDQyNy04Qm5oeDJ3cGROR3BLSTRUdlk2LW0tZG14d0JYVXE2cGxXWl81S3VBSng3b1YybjdXV1JZMGNWRUVXWkpQb29sNVdPdzdNbGozVkpBOFhJc0c1U0NaLVFEb1FlUmg2MXlxeTFhZTBVOFkzRFJLS2xmX3JOLWxzMnZOaHlvekxWWE1pQ1RaRzhJNWRPZTdoc1ZPRVNDVkRzT2xWTEJPSnc1Z0xyVVpMYUFQeHVUSWtrVEo4aXlEN3ZyYzhNeDBGX2VQSENENGgtN0tSNjNmaXFZ?oc=5",
+     "outlet": "The Australian",
+     "title": "Bunnings still can’t explain its own hack but plans facial recognition rollout in February",
+     "date": "2026-12-30",
+     "primary": false
     }
    ],
    "milestones": [
@@ -22265,6 +23134,10 @@
     {
      "date": "2026-12-18",
      "label": "Cause identified as software vulnerabili"
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Software vulnerability identified as cau"
     },
     {
      "date": "2026-12-26",
@@ -22477,6 +23350,14 @@
    "summary": "An aged care provider used its My Aged Care portal access to view client records after referrals had closed, from August 2025 to June 2026. The department called it a data breach but not a hack. Affected people are being sent letters.",
    "summary_from_primary": true,
    "milestones": [
+    {
+     "date": "2025-08-01",
+     "label": "Provider access began (August 2025)"
+    },
+    {
+     "date": "2026-06-30",
+     "label": "Provider access ended (June 2026)"
+    },
     {
      "date": "2026-12-10",
      "label": "Disclosed"
@@ -23405,6 +24286,10 @@
     {
      "date": "2026-12-09",
      "label": "Internet and app banking went down; made"
+    },
+    {
+     "date": "2026-12-09",
+     "label": "Online banking outage"
     }
    ],
    "knock_on": [],
@@ -23988,6 +24873,10 @@
      "label": "Incident made public; customers and staf"
     },
     {
+     "date": "2026-12-08",
+     "label": "Customers and staff notified"
+    },
+    {
      "date": "2026-12-13",
      "label": "Data reported for sale on dark web"
     },
@@ -24014,6 +24903,10 @@
     {
      "date": "2026-12-17",
      "label": "Obtained interim NSW Supreme Court order"
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Interim NSW Supreme Court orders first m"
     },
     {
      "date": "2026-12-23",
@@ -24282,6 +25175,10 @@
      "label": "Trading halt requested; incident made pu"
     },
     {
+     "date": "2026-12-08",
+     "label": "Incident made public and ASX trading hal"
+    },
+    {
      "date": "2026-12-09",
      "label": "ASX announcement"
     },
@@ -24430,7 +25327,8 @@
    "parent_organisation": null,
    "related_organisations": [
     "Hello Molly",
-    "Papinelle"
+    "Papinelle",
+    "Triple Whale"
    ],
    "third_parties": [
     "Triple Whale"
@@ -24517,6 +25415,10 @@
     {
      "date": "2026-10-30",
      "label": "Incident occurred"
+    },
+    {
+     "date": "2026-10-30",
+     "label": "Attack on supplier occurred"
     },
     {
      "date": "2026-12-05",
@@ -25117,6 +26019,10 @@
     {
      "date": "2026-12-23",
      "label": "Review completed; NSW Supreme Court inju"
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Review completed, notifications started,"
     }
    ],
    "knock_on": [],
@@ -27145,6 +28051,22 @@
      "date": "2026-12-29",
      "primary": false,
      "note": "Share price recovering after cyberattack-linked sell-off; no attack details given."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVi0tTUZGaVRYbVF5NEk1Y1JqVVBEcGJkTWFPVllJQk52X0phTFhMMl9hUnE0T3FZNFJxT3Niem1WVnV1Yk9oVkI3ZFc0Y3I2YWRHYThvbFQyaUJFS3NVcEtDcGp0TjE5TXlzcHhrSTAzX3BNNHV3LWJHdnBBc2JxaDV0SzBXR0ktN19EZTN5aE9Cd2VSN2o2Y0dTNWdWYXRwVG1idU8waFJ1WVo5YzVQRjJGNmFxZjhqRmhGM3NUSmVWbVBpTjNiWjc5cUlnOGpTWldwR0dOR0JiUHJkVXUyejBkYktZM2l3R0taVGg5ZDJtWkF0NVU3Rm5kLVhPbFVka1dFRk5LZ2ljMlBjU2FOeExCaw?oc=5",
+     "outlet": "The Australian",
+     "title": "Woolworths revives Milkrun app after $1bn cyber attack",
+     "date": "2026-12-30",
+     "primary": false,
+     "note": "Milkrun app being revived; attack linked to a reported $1bn cost"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNElDaWozSzJCVHNUdVJoYmhDM2FZLV9wdl9QeExkN0tsSnJIVlJZSG56Nl9iSEw4V2NXSjZ5aWk5TTlRWUo4N2ZBMzNKSGNnZWFjdEJYTEliRFZPMTMxd0k5M0ZXYW1nWlNjcXpPQWY3UlFINmhkWU40U3RYaUlGb3NUXzhhSW1vN1JzSHNNR242MEtKQUNnTHpPZw?oc=5",
+     "outlet": "Kalkine",
+     "title": "How Is Woolworths Group (ASX:WOW) Managing Its Cyber Disruption?",
+     "date": "2026-12-30",
+     "primary": false,
+     "note": "Cyber disruption at Woolworths Group reported; scope and timing not specified."
     }
    ],
    "milestones": [
@@ -28122,6 +29044,10 @@
      "label": "Data published online by attacker"
     },
     {
+     "date": "2026-12-09",
+     "label": "Party published data online; claims data"
+    },
+    {
      "date": "2026-12-10",
      "label": "Update: data published"
     },
@@ -28161,7 +29087,7 @@
    "third_parties": [],
    "sector": "Technology",
    "government_level": null,
-   "state": "Unknown",
+   "state": "National",
    "attack_types": [
     "Unauthorised access"
    ],
@@ -28217,12 +29143,20 @@
      "label": "Customers notified"
     },
     {
+     "date": "2026-12-07",
+     "label": "All customers notified"
+    },
+    {
      "date": "2026-12-10",
      "label": "Incident closed"
     },
     {
      "date": "2026-12-10",
      "label": "Closed"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "Incident stage closed"
     }
    ],
    "status": "confirmed",
@@ -28354,6 +29288,10 @@
      "label": "Breach window closed"
     },
     {
+     "date": "2026-10-22",
+     "label": "Breach window ended"
+    },
+    {
      "date": "2026-12-02",
      "label": "Customers emailed and disclosed"
     },
@@ -28384,6 +29322,10 @@
     {
      "date": "2026-12-02",
      "label": "Customers notified"
+    },
+    {
+     "date": "2026-12-02",
+     "label": "Incident made public; customers emailed"
     },
     {
      "date": "2026-12-22",
@@ -28878,6 +29820,10 @@
     {
      "date": "2026-12-01",
      "label": "Incident began"
+    },
+    {
+     "date": "2026-12-01",
+     "label": "Happened"
     },
     {
      "date": "2026-12-03",
@@ -29683,7 +30629,8 @@
    "state": "National",
    "attack_types": [
     "Unauthorised access",
-    "Card skimming"
+    "Card skimming",
+    "Data breach"
    ],
    "data_types": [
     "contact",
@@ -29724,6 +30671,10 @@
     {
      "date": "2026-10-05",
      "label": "Malicious code began"
+    },
+    {
+     "date": "2026-10-05",
+     "label": "Malicious code started"
     },
     {
      "date": "2026-11-16",
@@ -30033,6 +30984,10 @@
     {
      "date": "2026-11-23",
      "label": "Disclosed; patients, OAIC and ACSC notif"
+    },
+    {
+     "date": "2026-11-23",
+     "label": "Disclosed; patients notified"
     }
    ],
    "status": "confirmed",
@@ -30194,6 +31149,14 @@
      "title": "How Is Peninsula Energy (ASX:PEN) Restarting Lance After Its Cyber Incident?",
      "date": "2026-12-11",
      "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM0pjcjhtT3prWGRYcWEwM1pNUkpkOWo0SFBmOFlKVms3NFZkQUVvNmd5eklseUxxYlhTb0VuV05scjlnREFFWVltTmpuRXVLaThDT0RzVm9GenhsQ01iQW9od0xoQS1mX3EtQjhOSmRhdVZOLTdiU0s4UVJkelZsd0lzeWF2d2JEbkREeWFDcFktVXhBcVhmRWxIU18xYTZIemdz?oc=5",
+     "outlet": "Kalkine",
+     "title": "Peninsula Energy (ASX:PEN) Recommissions Lance After a Cyber Incident",
+     "date": "2026-12-30",
+     "primary": false,
+     "note": "Lance project restarted operations following a cyber incident; no further details given."
     }
    ],
    "milestones": [
@@ -30433,7 +31396,8 @@
    "government_level": null,
    "state": "NSW",
    "attack_types": [
-    "Unauthorised access"
+    "Unauthorised access",
+    "Data breach"
    ],
    "data_types": [
     "id_documents",
@@ -30576,6 +31540,10 @@
      "label": "Incident made public via ASX"
     },
     {
+     "date": "2026-11-20",
+     "label": "Incident made public; ACSC and AFP notif"
+    },
+    {
      "date": "2026-11-30",
      "label": "Clients told names, addresses, phone num"
     },
@@ -30602,6 +31570,10 @@
     {
      "date": "2026-11-30",
      "label": "Clients told some personal and account d"
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Clients told personal and account data a"
     }
    ],
    "knock_on": [],
@@ -31448,7 +32420,7 @@
    ],
    "records_affected": null,
    "detected_date": "2026-11-10",
-   "disclosed_date": "2026-11-14",
+   "disclosed_date": "2026-11-12",
    "data_confirmed_taken": true,
    "threat_actors": [],
    "ransom_demands": [],
@@ -31464,6 +32436,10 @@
     {
      "date": "2026-11-10",
      "label": "Discovered"
+    },
+    {
+     "date": "2026-11-12",
+     "label": "Disclosed"
     },
     {
      "date": "2026-11-14",
@@ -32359,6 +33335,10 @@
      "label": "Incident made public"
     },
     {
+     "date": "2026-11-07",
+     "label": "Customers emailed about the incident"
+    },
+    {
      "date": "2026-11-08",
      "label": "Disclosed"
     },
@@ -32385,7 +33365,9 @@
    "attack_types": [
     "Unauthorised access"
    ],
-   "data_types": [],
+   "data_types": [
+    "other"
+   ],
    "records_affected": null,
    "detected_date": null,
    "disclosed_date": "2026-11-05",
@@ -33184,6 +34166,10 @@
      "label": "Made public"
     },
     {
+     "date": "2026-10-29",
+     "label": "Guests targeted with phishing messages"
+    },
+    {
      "date": "2026-11-20",
      "label": "Second incident contained"
     }
@@ -33203,6 +34189,79 @@
     }
    ],
    "status": "confirmed"
+  },
+  {
+   "id": "quest-apartment-hotels-2026-10-27",
+   "organisation": "Quest Apartment Hotels",
+   "keys": [
+    "quest apartment hotels"
+   ],
+   "parent_organisation": null,
+   "related_organisations": [],
+   "third_parties": [
+    "RMS Cloud"
+   ],
+   "sector": "Travel and hospitality",
+   "government_level": null,
+   "state": "National",
+   "attack_types": [
+    "Third party"
+   ],
+   "data_types": [
+    "name",
+    "contact",
+    "id_documents"
+   ],
+   "records_affected": null,
+   "detected_date": "2026-10-27",
+   "disclosed_date": "2026-10-27",
+   "data_confirmed_taken": null,
+   "threat_actors": [],
+   "ransom_demands": [],
+   "data_for_sale": false,
+   "asx_listed": false,
+   "summary": "Quest Apartment Hotels was told by its booking provider RMS of unauthorised access to guest reservations, including names, contact details and some passport information. It notified the OAIC and ACSC.",
+   "summary_from_primary": false,
+   "milestones": [
+    {
+     "date": "2026-10-27",
+     "label": "Detected"
+    },
+    {
+     "date": "2026-10-27",
+     "label": "Disclosed"
+    },
+    {
+     "date": "2026-11-18",
+     "label": "Second RMS incident notified"
+    }
+   ],
+   "status": "confirmed",
+   "knock_on": [],
+   "first_seen": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-27th-october-2026",
+     "outlet": "questapartments.com.au",
+     "title": "Quest Apartment Hotels: original source",
+     "date": "2026-10-27",
+     "primary": false
+    },
+    {
+     "url": "https://www.questapartments.com.au/about-quest/news/article/rms-data-breach-update",
+     "outlet": "questapartments.com.au",
+     "title": "Quest Apartment Hotels: original source",
+     "date": "2026-10-27",
+     "primary": false
+    },
+    {
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "outlet": "Assured breach tracker",
+     "title": "Listed in breach tracker",
+     "date": "2026-10-27",
+     "primary": false
+    }
+   ]
   },
   {
    "id": "bathurst-rsl-club-2026-10-26",
@@ -34111,6 +35170,10 @@
     {
      "date": "2026-10-19",
      "label": "Reopening permitted"
+    },
+    {
+     "date": "2026-10-19",
+     "label": "Reopening allowed"
     }
    ],
    "status": "confirmed",
@@ -34773,6 +35836,10 @@
     {
      "date": "2026-12-11",
      "label": "Client platform databases reported not a"
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Client databases not accessed; no accoun"
     },
     {
      "date": "2026-12-24",
