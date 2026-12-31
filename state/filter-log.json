@@ -1,48 +1,6 @@
 [
  {
   "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Today's news",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51WHNhY00zNnJ6R21XMkxleUxBblU1dGdDckVqajFKbE0zLVp5VHU5b2FFLWpMbF96eWp5OXdsY25FRmoycjVTT0g5a2Zqb3V1?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "attach",
-  "rule": "repeat coverage of Woolworths Group",
-  "title": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHlLQkthUkRyeDhja05GVjhELXNDRjczXzdNM0pXTXF5UDdyQUNtdVVuelVId3Bna0pabGtDSS04d25XUTUtSXdQOWVGUHFNQ0JncGtUTXlhd19KZ25UUUo0Vmt4LXVZanNfOFRBOGpYOGV3NG0yaEJvOTFOeXdicHY2UVhkWHB0MjlJLS1LR0xmZXhPOEx5Y2NBSWRkbmNQVWRlcFV1aw?oc=5"
- },
- {
-  "date": "2026-12-13",
-  "decision": "attach",
-  "rule": "repeat coverage of Australian Finance Group",
-  "title": "Australian Finance Group contains BrokerEngine cyber incident",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTlHaTVYMHlmS1YzSzl3Q1ZWWnE5OGFoSW5XOEN5R3lRZFVFaDJvRVh5YW4zN0RLNUp2dDNPMTA5b3kzTUtySkxSUUpsQXRTM01FbGtrU1Q1UDVXQllNSWJMbkNhZldHNU8tbDVmUWZvZzJiRk1SRFhrR3hqdzVMazFxal9iM1AtN2ozX0k2XzMzTFhXOVFoLVdRMUZXdw?oc=5"
- },
- {
-  "date": "2026-12-13",
-  "decision": "attach",
-  "rule": "repeat coverage of Australian Finance Group",
-  "title": "Australian Finance Group Discloses Cyber Security Incident Affecting BrokerEngine Platform",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTVQweVFuOEZOTTdLYWxrOGlBcEhZN01UV1l3SXZ0U3U1X016bUoweGRSRHJValBmdWpvd1BVc3ZhY0JQX0VFbFFfSnJxS185RGFfb0JNU2VFaHUwdml3SmxQVXFJYVVJczEwdkNVb0FhYngyTlZmWVY4UWR2NE1zQjRWOF8yVFh6UldXVnJ1d05WUmY1djBaY08wQ2pNY1JjazdUS0RCWkFRU3kwam1pNWw0Vk8xek0xR1BUSEVBbDVOTDdzeUttQ1dGWWs?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "attach",
-  "rule": "repeat coverage of Australia Post",
-  "title": "Australia Post data breach raises concerns for retailers",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1h2c09Bc0psbi1tRTBRaFBjOUFqclZGblZIMU9XTTVkRVhYWU9CVzlscklOamNXdTEtU19qWFJ0aldIQXUzMTl5VjktNV9ud0ZxdWsxeElYSjFXQ0dSOXlzYjVzSXFWUHNJUGhPYmFFVlc4M0lNazZFazhINXFFSW91ZmJDelJaOXdYSTlGanpzN1Rydjg0MEZmdWNNUjlLaUc4Sjl3?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "attach",
-  "rule": "repeat coverage of Woolworths Group",
-  "title": "Cyberattacks Disrupt Woolworths and Expose Australian Data",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92aVJvVDBESnVzLUFzbHlfTXFnYzlsVEhReVROdm5QZEg3UU1KeE5pZjhKNlJ6dVRtLUJ4TTJuS25qcFhqcFMtQlAzZWdUaUNhOGViaXkxcEV2M25kX1NjNlJDQjQ2QTR4V0F1T3VJc1JKOVBkUnFBbW9XRmhIdw?oc=5"
- },
- {
-  "date": "2026-12-14",
   "decision": "attach",
   "rule": "repeat coverage of Woolworths Group",
   "title": "Australia Cyberattacks Disrupt Woolworths and Expose Customer Data",
@@ -3498,5 +3456,47 @@
   "rule": "no incident word",
   "title": "New Year’s Eve Tech Survival Guide: Tickets, Phones and Finding Each Other at Midnight",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pd0RoTTUxWWdkalBhdzdUZ2hMOU1tUmg4TDZXazdvZGhtUzVGelZvalM0MkZic0E1LXNpa3piYnRJNG9JaThPTVkteGlFUUxFTzU0SmM4WkN1WU1mb2hlSHZETklMSVZ0RzNINFZhVFVwTGl5R2Y1UDNR?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Woolies reveals massive $1bn toll; Gallagher rejects calls to recall federal parliament",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWjEzNmJBWlVBVk9vZ01nSXotUzVfYWtPTWlFT3NrSmx0ZV9RNDdOUk1qbHRjRXJTVXhYaXlWTXhaYlQ5ZnJqRlVpc1JKbk92S3BTa0ItUHJuWEZvRHV0NkJlekZJUGwxTW0yM1JxVEhKWFFUdTJ3Z0hORlg5OEFQMG13TEhsTnBfZGxTZXE3bnFTSzFYam5uZkxsYnI1MHIwS1NOZmlFT1otcENNM1BVTk5fZnc5cTJtM19pV3RjQXZRVVBNWFgyWThTanJwcTY2bm1HdlZIeHZRVUpTS2ptQ2RNejVQdW5aZ2VOaXJDcnRNY0x0?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "attach",
+  "rule": "repeat coverage of Equifax Australia",
+  "title": "Was my credit file accessed in the Equifax breach? What we know about the fake Pepper Money loan checks",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTEczMExQOWRSR0FEbjE4QzJmN3ctb2tjS2t2VlF5LUltZnB6ZjliVWJEa0hYZURqNXV6RHpUQ2lEM2lHZjVEWnlMbE9XTkRSMHp0bVp1ZDNjZWNQVWZpeGJKWmZTX3c3S0VBVDFQVExyMVB4WHhJSWJvSXpRT0p2Y0ZGSVVwR0QxR3dKRHRQcHdONkNSREVPeDJfcVcxZW5nSV9hcXVMNmZ6NDdvaE12WndCZEpxdDhWOWN6WA?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "skip pattern 'how to'",
+  "title": "Will the fake Pepper Money enquiry hurt my credit score? How to get it taken off your Equifax file",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODdEUGl5dWtpTXBBYV9uem5vVGxhNGtCa1lyZER0UkVMdDZlTFh4SjB6a0cyUWNaMmxUZllZYmk3SndIa2FzTi1KT0pZZHptd1FzUWR1dXZ4U2k5ZXlYay1ZYUZQamwtYjM5M29pa0JheGZOSzhlVzZtUFB3cURhQlJZLU45aExjbWdfc1VHTHdVNlVaNVlGUnpkS1R5WjJKQzNQNndUM0xva1pZ?oc=5"
+ },
+ {
+  "date": "2026-12-30",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Camera Captures Moment of Fiery Plane Crash in Cuenca",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZjFWSm1VemNVZUhkWkJaSjRTQ3cyQjl4SF84M1A4TXhvd3UwZXZ2bDRMUFBRZkx2T2lORTBKUy10ZUtfemVkYzVSRW1WT0FfY1ZzbnBiakhhRXFBZ1RqZmhHY3FQV2V4cnhCb1ExX3EzNjZEWUdLSHd3T3E2b1p0VWNCZFEtN2Z3b1VzZi14OUNFMzJCOWl6UldmNTllYktSdTc1LUdmbVRlLURuUVBOTmxMMHBsdEl0Q2E2WXF1X1BvSGl3TG9ZY2wwdERJc0cyQnJiNHFuaw?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "ChatGDP: AI models flunk Chalmers on the economy",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVV9ndXZmV3c2b05kc1VFNUF0SW9fLVRnM284WU5DbWswZmdrVERuWlozVlVNa3piT2M3UmtudlduVHpaS2RERTlMeXFUd2xpeXJFZzJPZExxY3JwV1JDVmp0ZWpJcFhURzh6MGw0eEZKa3pHN1BvZlJpUGVOUXpRaUJBd2VEeXRPMTFKX001RnpvZU5MQ3I1QmxDMFZfUENpbEdmZG9kU1JMYmxzRjZwanF4OG0ybnhrM05ZNF94Z2RlZnNUNUpZQ0tZN1A3X2hiY0dvbkI2WldxWFVHa2xQRmduZll4eXRlT3JtN3huckY2TDczZXYwTndxc2RzcW1LanA4LQ?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Nullset Targets Origin Cranes Group in Australia",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LS09PQnRMdFdZZzNCSEJTN3VoYUpLc3dQejJyZDYtUDlxQ0wzYWxodmxmbFZfZm1EVUdycGhaSjVPbjNEYlBtaElvSTlmQ2IwZ2JrSHJrdm1zUWlGWV9YVkdrSkNqTy1SSHlMZnFFWmVrV3R0YW41Sl9uMTc?oc=5"
  }
 ]
