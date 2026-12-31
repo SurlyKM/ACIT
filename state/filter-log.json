@@ -3,76 +3,6 @@
   "date": "2026-12-14",
   "decision": "skip",
   "rule": "no incident word",
-  "title": "Huntress: Cybercrime thriving as AI makes online scams difficult to detect",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1VyTjF6VndDYXd5UTlOOXBud0lKbzVTMVA1R1BDV2Y1LW1YUm9fR014X29OOW01QkpRUzJkV1ZDWEVVb0dJTzFSS3ZwX2JDQlNtQmtsR2lXSVJjTS1FbGVJVk5Rc3hLWHVXcTBOQzZRT1JxUjcyZjBCYnN1ZXJYSUZnbDc0REpQTVN5aE1kSm1KRXc0ZWY3YzlSZ1FvNFpmM2pWbw?oc=5"
- },
- {
-  "date": "2026-12-13",
-  "decision": "skip",
-  "rule": "skip pattern 'explained'",
-  "title": "Global companies hit by cyberattacks: AI effect, third-party risks explained",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWWMzOGdzQVhidjdFd2VWLTNNeUVJVVMzQUs1cW5nSmtRbXpVVmFpSXhUNmNDc1ZXOVJlUnZFVUFlMjVvRU9QY2JILWpFb0Z3NzNpSVIxQVRpTmF6VXJsenpvbmVIRGxHdVR2UXVMSEMtaHVEeXRTRkE5Ty1pYjdjdWtPQWRpZVJNWnh3cmZ0WnZDMllrdk82dEc0OUNhTnU0OXfSAaoBQVVfeXFMTWNhejdXanVkb0IyQXU0UUFicnJHM3BiZURvT1J5NHE2Qk5ISkg0M254aFdYNEdSa2c5Ul9BcUlPRGlMSGxBTmFDd2VHLUxuQnRycEMyZEtiR2JpbnAyblAtRVRlNjdBSERicDBVNGo5R2JjQUlrcXFtOFdIVERYcl9RSWVzVnk0N0lZVFl2enpsbVAxSW0xX0JYc2lUcU1xdGNZa0VfT2RZcFE?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Albanese Vows AI Law by 2027: Humans Stay in Control",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3ZVRjJiLXJUQm9vb0gyV0FEcVVteWNrRTZ2RWJqR1dNSjAyMXFIR2RGLVJSeW5aUDJxU1VKZHE0cUpfZFA0Y1Ffd25fbi14UEx0N0NteENaVlJoU0Q2b1Uza0h5SkdmNEVtVThhZmJhb3FqelVTN3UyRktQWlJRTlNNREtEQUtqUklQM0c1enE4Q0dU?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "NDIA's CRM replacement hasn't realised 'intended benefits'",
-  "url": "https://www.itnews.com.au/news/ndias-crm-replacement-hasnt-realised-intended-benefits-631097?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Join iTnews in Melbourne for the Cloud Covered Roadshow",
-  "url": "https://www.itnews.com.au/feature/join-itnews-in-melbourne-for-the-cloud-covered-roadshow-631092?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
- },
- {
-  "date": "2026-12-13",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Defence taps SailPoint, Salesforce for data program",
-  "url": "https://www.itnews.com.au/news/defence-taps-sailpoint-salesforce-for-data-program-630973?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "skip pattern 'how to'",
-  "title": "Cyber attacks in Australia: What to do today, and how to keep operating",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWmFGaTZQdmxKTDhEakVnUTRVSTNFaTBCOTVwMWtoX1BLSmJmOVc3ZUw5TWlKQ1o5RG9CSkJ0dTVsRW8tUFJTb2MzUWJqSnBHVVp1RXdFeVhxeGwtR3RCeUh6ZFdtUWZtdlNSMkFoY2cxVWp4bHJuS1d4WjY2cGFNaVBQQ0xpTG03ZW4yWnpvUmJuX3hKLXFndC1DTHAyUlczY20xSGJKMzR3UQ?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "attach",
-  "rule": "repeat coverage of Woolworths Group",
-  "title": "Why the Woolworths cyberattack is dragging on – and what tech expert say is happening behind closed doors",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzM3d3dLNk1IbU1tWHZpdHFJbG9EekN1bEVOQVctS1V2dm10WHVUaEoxa1RUOVZ4NmFMVE1iWWdSbi1zbDJUMTliNnl6aldIWWJ0eTFkNTNXNG5sQWRyZ1R5R3dkdTRadEk3VGpCNUc3N2plelEwWl9XSGYtTzlCVG5FWWJvQ0Q2SzB6ckhraDM0VnlNd1I4TTB5ZjBWeTBrM0xxd3otVjBBdWZrU0MtRlduUQ?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "attach",
-  "rule": "repeat coverage of Woolworths Group",
-  "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ2FfTWFCanVTTlVlR2hUT3lJRm1GU1RIeGJ5dlJzOEhTcHFQWTNueF80cmd6MThjTEt5blpNQWZpVzFJRWk2VTV0YjdKMmJFOU12NGlBYzdZTko1cDFmMGx6dEVCbVFha1BQWUtDRHA1UmF4alc1UDVwN05JWENZOXhOWS1CMnpBeVY3eFRaUW55ejFZRVR5U28zUFNUbzVOWG1jYkd3OHItcXpIT05rZDJ6aFoxTjluS3Q1OU04Tk1zbkU5NTlSVWJpeThaX01oRWc?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "attach",
-  "rule": "repeat coverage of Woolworths Group",
-  "title": "Australia’s Woolworths investigating cyber attack incident",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmJKVmVfR2RrQUx4dkdJSE1aY19XZkpwdmF2dDFfT0V1TXd5OWRUdHNrSmFNQml1N2x0OVNWT1lvbVd2b08tVVQwLVE4TDcxdExfMHJieUdXUzFURFRLYjRNU2x4Qmdubnl1N2t1RGRtajJ6ZTBqSjN6T0d3bWRacjN3TEtJZVhwUnA2cnZDQjR2TElyWkZfQmR5QnUwZFJYeVJxdkZvaw?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
   "title": "Today's news",
   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51WHNhY00zNnJ6R21XMkxleUxBblU1dGdDckVqajFKbE0zLVp5VHU5b2FFLWpMbF96eWp5OXdsY25FRmoycjVTT0g5a2Zqb3V1?oc=5"
  },
@@ -3498,5 +3428,75 @@
   "rule": "no incident word",
   "title": "Disaster assistance activated for Port Stephens following Christmas storms",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYVhkY2l5ZTBxWlY4T3B6bEprc0tEdGdzUXc2WHVra1R2XzRuRThaN2sydlhvQ2xXUThWb3VKaWxzaDh2ZWNWb2NjZDBmYUlmS0hPSkVXbFU0dmtZWHpRd2hNdXh5dGc3SnJ1MFBSR3htYlM4dlhmc3hRdnAwSzA1QXEzQ2FvYjJpMUw4S2VRLVpWallod3FvSXpDYlhlZmtVdkJFQXU1WGtzMG1BRUFQN1F3?oc=5"
+ },
+ {
+  "date": "2026-12-30",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Your website could be your weakest link in the AI era",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV21oRzFSeWgyR3RlODhidW1VMXl6dWZqa2RqV2N3TVBxd0I5ZWlweXItQWhRV190VmJnTWxuYTZQcUk4cW1EWUdEMkZOR3l0ektVRERUa3JxTXdFbkJKQWYzTXV6S1ptUndITHAySFdUU1JhNkdQYVF0eUNEZUxKNVFxRmJLNUY5UlFJdFN3QzhraFhlNkRnXzU5ZWlPQQ?oc=5"
+ },
+ {
+  "date": "2026-12-29",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Australian Aviation’s top 5 reads for 2026",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcDJUQmNhUURBNWtkaVQyMVZ0cXZyZnQ1M2J1eGd6WkxmdEV2UFZJY25GQW03dXlDaE5oaXFkMkJzRWZLNlhwMk9QbXRFOTVDWGI4UzVmVWZCNkJTcDY3R2RKMHFIdkdlNlFhQjdrbGRLcEdFUS1jQ3dibHhvOW9ycjh3QXViR3JFcVNIQg?oc=5"
+ },
+ {
+  "date": "2026-12-30",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Thompson most popular Croatia Records artist in 2026",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTJRY0xEZDllSzloRFRlWGR3SjdWZVhaQXpnYllUVVZIMVBlYVdVT2VwSXltTjFSUjlzZXBxYlJ1ZVo5VWh2VDEydXR1bDNiYmRTVEwxbDRZTXZfMXBWQV9EblNCWkVZcVFINWJ0RW9OWkhkMHdzUmpkZDhuam1kVWduVzZFMzFGVmd5Vg?oc=5"
+ },
+ {
+  "date": "2026-12-30",
+  "decision": "skip",
+  "rule": "skip pattern 'what to do if'",
+  "title": "Bunnings and Electrolux Data Breaches: What to Do If You Shopped Online This December",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yUVV2b0VjdDBpN0RwekdZY2dMUEY3X1JkZ2lxYUh1MTM4d0JmZmJfLVJlZVUwVjN4a0lmQ3hRVGNBeS03SkxZTkd5T29ITEl3YVBRV1BiLXZBOWE0UjVnVlpRWVV3WUFnRjItbGsxeF9hdkEtbHdPUA?oc=5"
+ },
+ {
+  "date": "2026-12-30",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Woolworths reveals brutal 10-figure hit as online shoppers switch to Coles",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPalRTbU9RZThCQkhkankzNHRZMlh0Vy1GY2VNVjdRUDNfcnBsUnZkR3J2V21ReWR6eFJ6T1dXSlJadWVSem9Bb2NZNGdpUFRMNW42dTBnR0plTkpEU3FUVDRGZFI2Z1lGUmxxTzJqbnNkUnowbjVfYjM1ZHRLUDU0N2JCMnVBbUV0NWVET3lEZmlNUFk5U2tFT0JhXzlldk5JSl9JdHpMSGxyTHpxRmpxaFI4N2tib2c?oc=5"
+ },
+ {
+  "date": "2026-12-30",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "2026 in pictures: The moments Australia and the world will never forget",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcUNNWk9sVlpsTVJWSGtMMEpvODk3Z1h0UFZjLTNzdHQ0ejQ2MDNqbHBWeXhfOGJCcThTcVVSOGF5QVRYX0FkWU1OUGFtZmw4RTRwM25QQnpkb2N5RGkweDhtcTVSbFlYXzNmZnNINUZXc1hGNW1fTE9OXzNfdEY1LXNrbzdpQUpwRUZTYnFFd3NXVXpPbzYyVEpKRTItYTFEaEtyN0t1Y3A5SHYwOC1BdmdZem5xank3eHE5aUhtcWExU0JoeGhiYmRUYVc3d0JTanBWc0NwLVZyRHFBZVdpWXAxQ2lCUFEtM3Fz0gHwAUFVX3lxTE1wajNkLUFUNXRSSE94Z3M0RUl6b3I5OUxrNWE4dXFHU2lhcjVkaUZyRUdTbDFRdnZrMmxTdExlY2sxZnp6VHY0MUtuRlFGZWJCMXp3dldPSHNZb2FvWjNhb3kwRW5HVXhQY1hRc1ZfMmhzYnB6X1B4MVNOYkRvWUJIMlItTkxIa2EtckNjdEtrWms4NmNkMjRVOFhubmdDSGJTN3NhNmZHeXhVUEFiTzZUVWdwSHZYYlMwUnRTMkF5MFIwWEFiQWtuWFozYkhHWDFlQmpaN3lyOEdhcmZlbVVxVFB0NVFGaHIzMFpRWnNDOQ?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Woolworths reveals when online shopping will return amid $1b sales hit",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFVvQ1ZsRFZtWXB3UDJsUHJGUnl3dlJDQ1hnM3RqcVdPT3hYZHJaRXF1RENtODZIMmxPbUkyZHZIOWZvMlE4cngyZDNwYkdSZFdBVUlRb0FDbVFEenlYOUVNS3ByWU9faGV4Uk1FUnI4R2ZjYi15QVplZHVCTVMyV21jS245bVR5Y2dmajItQ3ppczFlNDdNRjZvVWRyNzFvQXRaTDB5ejFqODlBOVpaR1lXZ0IyLU55YURwR0QtRnBsUQ?oc=5"
+ },
+ {
+  "date": "2026-12-29",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Australia condemns US military escalation in Cuba, Albanese calls for dialogue and diplomacy",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ1BUazE3ZzRwQTVQZHphX3BLbTJXZXBabjNUU3JEMVlTckdPbWhXWEtXOG1NNDlTZ2ZkSFl5UUpWbkZCOWJFT3ZYRldOQlNjdUN5bjhYeFZJcF9rYVBlU2tGQWlObmx3YldTdWJQYjFpTlN4Vkc2RnJVNTdNLWhWLWljT05JbWdISzFYMFRiWjVWYmdheE1ya2hqZHgzc2RiN2RhV3huTHJuelE5ck9SUllfenB0U2k1aGxsbmlWM2l2cnJBVlk1cFhOd0U0SzBQQWMtWXJ0Q3B1MnPSAeABQVVfeXFMUEdtR3BrT1NkU3hwcHVzYV9Vb21wUHVRNUVGclljaEFmOEhVeU9pNXROck5ONXRCSXVDekJKTHBZWDdZU0Z5NnRTcEM2bnFIcVNUSHA2djBRckdFMzhlZ3NTM0J5U25aM1hYVFlrb3JwZ29FNlEwNlU1Ni05ZjdoVTdNbHFWOUs3MTRQZEkxa3hIZ0NlYkdWSWZfbGgyLWR4ZngzanBlc0xGU2hKSjVLd3RVeXhkWGdVUFhNOXFtZ251emd6S2dHOEZYV1g0Wm1RXy13S1lRWHlMNE1rc3NxRmw?oc=5"
+ },
+ {
+  "date": "2026-12-29",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Steve Smith Surpasses Ricky Ponting at MCG After Digging Deep for Under-Pressure Australia",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVTZNX1Q1ZlI0S3JjeEtCNHZrNkwxVmxUVzFENGU4VnhVdnpxbDNwenAwU2ZsdlotNG9SSWJpRmJlUllwd0RzX0VBcV9QdklCU2Z3WnJyZDNHVFlLRWFZbjZRdkJLSGc1N21MT3NaVkxPVDMxSUcyeDNJaVY1RWZjaWtFMFZqNzd0UXVpRW1CVjBrUE9PbVprajVyc2dpbWU2RkMzY2JtWE95Tnp2SVFBbTVPUXdTTXB0bHBrV0NCWGtqcllCQ1hzRzFGWGhPMWExcExzTzVmbC3SAd4BQVVfeXFMT3RmVUNCcFRNWVh4RS02ZDBLZmNwQnVRdHo0aTBwYS1YcjdiaFRTSG1aTXU1T1VBcnNKNFplYkFWaTVnOXlvdWZDTGd3ZlRmdXI1dEpna1BuMGdKNVNxQm5UXzZiY2RxWEFjcERValBKSEFGSFE0N1JPdmVaOXdjQmRNS1gwTXFFNm9TMUxXQUctbHNOcnVyTGZUbUg0VlU0NzNSSVRVaWdfczczQUQtQldPSTZ0Tko1M1RCal9JU1JzaUpQd0I2U2ZYcGVicWdfcFVIV21NR2dNMkhtWVZB?oc=5"
+ },
+ {
+  "date": "2026-12-30",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "New Year’s Eve Tech Survival Guide: Tickets, Phones and Finding Each Other at Midnight",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pd0RoTTUxWWdkalBhdzdUZ2hMOU1tUmg4TDZXazdvZGhtUzVGelZvalM0MkZic0E1LXNpa3piYnRJNG9JaThPTVkteGlFUUxFTzU0SmM4WkN1WU1mb2hlSHZETklMSVZ0RzNINFZhVFVwTGl5R2Y1UDNR?oc=5"
  }
 ]
