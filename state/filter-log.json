@@ -1,48 +1,6 @@
 [
  {
   "date": "2026-12-14",
-  "decision": "attach",
-  "rule": "repeat coverage of Woolworths Group",
-  "title": "Australia Cyberattacks Disrupt Woolworths and Expose Customer Data",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkMmlPUHpNYVlNSFZNaHlUdEZTb0xOaWxnVmZNYnk1MVFuYkRWNUNuYjk0NTFtZU4yeFFUWjgwNDJmOHdmRXp6Q1VGbGJKT0FIYjBzaXlYa3B3cEkyTVlZU2JUSUM3MjFadkkxdXBnUmNtZjVpR05MTmM3SQ?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "skip pattern 'should you'",
-  "title": "Cyber-attacks are disrupting Australian businesses. Should you be stockpiling food and withdrawing cash?",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWw1WFc0dDl4VzFvRkR5Rk5sUVJVX2d2MXRDZWFEM0YxRVZkNWppYlFZN3kxblFFZUluX09NVGxyLTF2RC1KTjRqdFdmaXBPbHBDamVEbjhrT3ZLamNKZXVqQTdJRVV6ckw0OEdCN3cwR2RVb0VDa0t5RUlTeGFuX21jaERNa1lhY2FiSkN1MkFZSkxSM28xOWpVT3FrSVRGMVQzSHV0d1NzT1g5SDRfSUtHcHQxS1RldVBEdXo2ZXZYdw?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "attach",
-  "rule": "repeat coverage of Woolworths Group",
-  "title": "Fresh produce returned to Tasmanian farm in wake of Woolworths hack",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRVV0MkVKUy1Cc2dOMzlHVnlBT2NFZWVCanZqTHZkUUE3Tm8zNjdVRXNrMG55MlUyQ0ZoN2tCRkNmei1hNkJvR2hET054NnIteWZLOU9sRWZWWWpNbUJwWEE4Z3NuSXlTempQNzdheHFEd1BRXzdkNlBodnRLWlhyNHUtcWtqTGg4Qk1DdGZoaWFUZkpSTF83T3RpY1AwNkZP?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Should Australians have a second bank account? The case for spreading your money",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUhHTkNGcDk1czhRWEdzMURXc0lLblNXOG9rU1BISThMN2U4ZlpxbTZGWG9NZGpRb3c0dGJlOFpZRU9oMndKdFZ1VlhZUzFONzJkLTI1NW9KMEZEbXVBamIwSmRCd0ZoMUFDR3Z4dWROTm81LWZlRkI0ZXhid1c1ZFJlTktvcFRtQW5Lcm5vd1haZk03OVhBQ2hXcjhnUQ?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "ASX 200 Edges Lower as All Ords Looks for Golden Cross: Today’s Moves",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUN5TEZEcjhVT2RWbUxaNlBHaEllM016dkRNOGY5bFc4cW12c0loRHlyd09saHk1RXVZTnBTblVUc3RpM0xLMTZBWEdJRUFnRC1UM0Y0V0MzSWQyT01id2RKcmFjT2ZNOTNXS1J4VFJacWhEZGh4WjZCdmlmcnVtLWxUUmxydy1Ba201TmFsTXdvM01aRVBUMGNieHA?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Two weeks before Christmas Kiama Council flags job cuts",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcFBOYkNONWJzRnc5QUVXeERxTVN0LUlFcG94eVd4NDk0SGhvOTZFMjFCT2phNWw1ODRwakl6dUxtUnJkUlQ5enBhdnBkc1BKZVZ3VnhsUjVia3hRd0NyVTh1cVdsdEhMVlEtU2plM1hhRWRRS1BCX0d0VVFxdENfVEtQaVcxOVh5NmtjYVBNYjQyWjVOdzc4YlBxekJMTGZQR2pPNkdRQXBhT1BSTDBFUw?oc=5"
- },
- {
-  "date": "2026-12-14",
   "decision": "skip",
   "rule": "skip pattern 'heres how'",
   "title": "Cyber attacks aren’t slowing down – here’s how Jess Wilson plans to fight back",
@@ -3498,5 +3456,47 @@
   "rule": "no incident word",
   "title": "Nullset Targets Origin Cranes Group in Australia",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LS09PQnRMdFdZZzNCSEJTN3VoYUpLc3dQejJyZDYtUDlxQ0wzYWxodmxmbFZfZm1EVUdycGhaSjVPbjNEYlBtaElvSTlmQ2IwZ2JrSHJrdm1zUWlGWV9YVkdrSkNqTy1SSHlMZnFFWmVrV3R0YW41Sl9uMTc?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "World told to prepare for ‘digital Pearl Harbor’",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQc1ZRM2Q2NHR5akJGUTdsc1RrdWhUWkZZaUZLZkNmMzFsYkdmRXFZSGRybUpmd0V4RHEtUTB4ZXdJRnZpYkt0cUw3ZjZFNkJQZHJJcHM3OXBqTTdXcUlHM0ZhdjUyU3pEejlLVDRSRjh2SFFsOUNLMEpJb3lxaXljcl9zdkVWWGZXVnBrOTN0WE9HS3FBT2F2R1hBd2pRWU9xbVFLX3FTWnVNeFRJSkZieF9fOVVsR19hcEVhRkpVT1ZhZlRaS2dSWkNvYmthUjN6dEFGWjZIMjg1b3F5dDl4SnpzSmx3dndrWXFZbUxKU0Jwa2RFRFJuVGRHM0hXVGZQNHJTQ1pLbUEzd3dmNWs5Qlh1aHlJa0lJUzNxVUptNNIBpAJBVV95cUxPckZXTFZ6VE04Z19CejBHZlptWmVhUEdIZTJKZVgwSmpid3lmeUNNNHVRR1E0MFZXRTVpc1hwd1FUdkc1M0RVeVluTkxtVVdQazFBb25DVkxQbmNBd3N1OFNlZmViTXp2YzJIOVhOaG9uREFGMjlMSWQ3NHh6enZXbi1Kd0gwU3FVMEM1SF9uMlJkM2hYSDVFbmgta0w1M2kwQ0VidEVGc3lINkFMbEFQWEhPTFMtU0c3LUZBV0ZRRlJlZHBSLXJwYkNoTnU4cy1Zak45Zmk2MmJQUTRqVnJIMzFxTUxzSDYwZlUxeFp2eENVa0Z1MkN6SHBLZHJlNjVLNTFuTDJPbXBvcEgwTVBKZHJLT1ZXVFdkcnVmVHJFdHVDd2hM?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Latest Trending News",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2liaGdmekpPbU5kWVcyY1ZQc3lNeEttYktqRVJ2S0x1dXR3VDl6V0s2WmhGNjQ2YWpXbFNscTA5SG9YV0puRDQyajk3NmR5N2VYal9URjZ5VzJuTll1cGpCS2tTd2sxakZLelpZN0owYkc2OFVPYUtoUk8xUW1rUUJ2MnZaVmY1QTRj?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "attach",
+  "rule": "repeat coverage of Peter Alexander",
+  "title": "Popular sleepwear brand Peter Alexander hit by cyber attack",
+  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeDYxZHpHdVhlWlpzTzV1TmVJMDdscGR1ZE54MEVVX2k5aTltNFlyWnd1TE1YNWw2RldaVlhFdWphcVJBN2pBMUdwWjNGeDIzXzRRX01LbWl0cV8tcEZlWEJKaFNPTjBtRzY4cmZfQ3hyaWJhMnVMOEc1cWV4U2ljZ3gtbXhTRlZiV3B1VTFfNV9YVVAybDNubUdfR2g1QkN0SUF0c2dpUHR2V1Uxc0NMc1V2MXYtakw5WmN6eGpWSmlRcnlvU2FlWDBrbzZodjZxMWZ0bEI0aEYwZ0lmdDVwa3hOV2JLYnY2eGtjUUMtY2gxWTRyV1VpdXJCTURGM1VnLTlWQktOZVBsdUNIblhrSklVQnBFUTjSAZwCQVVfeXFMTVNNUWxNZm5RSERtNGoxYTh0ZWM2NDgxeXpfNzhveW9BYk9DdFRiendmUnlvUUdsSUNJejdpV1ZHYlppLWpZTkttcTdIWFJ6T1FLVUtQamY5M0xhcHRLcWU3V2ZmUG1SWFNpb19vT0k3eFFjeU1GODZqcElKZzRNaDZLbTNMQkdBQU40U0FDcldJUjgtQ19hRWp2MmM2WFdOcFFTblIxdmtHSHN0WXBEcXdTbWR6d09uMUJNTS01WlpiUnlNVzM4M3VLTUthWFZ6bmx5aTk2SERKNDdNWXA3NHB1UTFtQlZDZVQtLTBSb2l6R19hU3dqRUVpZVJVUlFudl9uZjhZQWdfaFNVYzkyVFYzTzZYMGJXVW5UZE0?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "REVEALED: Australia’s most looked up things in 2026",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkZkc05pQ0xoMzZNOFZzV3BHLXdZWThtNWR2WllIcFBGM2h0ZnJ2RzZua0pYdHcxaFpnQkFRWkJpbmRFeXl0SkdwNTdRYlJBVXNlcFBnclJSNnZrRnJhOFpnWWUzYXk4N3VxclFPYTBBR1ZIYXVsV2NRaWpCUFJYUHRSbmJJM2xUY0kzdlE4RFZQOHdTMGd6NEhSMlB6N2x6RjRWWTE5S2VIUWRXY0FaQzF1Tk9pTDlTTzMwWG5MMGVKWWI0TjA1eDlReWd6Z2FXeGc?oc=5"
+ },
+ {
+  "date": "2026-12-30",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Coles (ASX:COL) Gains 14% in a Month: What Does the Guidance Change Signal for 2027 Watchers?",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdGRrTkhVbE9uN1RxSU1DeW8zbWdGRlNiQ1EtOGx3ZEhmeXVlVS00RzdhN1ZtSnhobW8xNFE3S0QxeXlRSmxSNWpzN1Z4ZDRSMmZHb3R5SmtaWl95bnVUdWxlREhBZDM3R3I2NVFzbFhEVEF5eVlDN2JTQm1OZ3M0LU5IZllnWUFyRFltUzBJWGRnYnZpTFVkS1daZTZZYTBlQXRmVzJELU5XdUFYZWJ3S2ZMVmVRMFVjbUdFUzNhSG52N3Myc3dyY2JtSHRTQlk?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "skip pattern 'how to'",
+  "title": "One Fake IT Call, Thousands of Files Gone: How to Spot the \"Helpful Technician\" Scam at Home and at Work",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zOVNBZV85VGtMd29yVl83akpDZjFRdHVMYk81alhKckQ5UmxnMVVIZHUtLW1TVEt1REpyTElLZzhJUGxjRUhjdkY0b2pVV1NwMy1HbHJ6YVRPVzEzMTg4cFIxWTlQY1IwZUpNOF9sQjNXZw?oc=5"
  }
 ]
