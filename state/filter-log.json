@@ -1,82 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "skip pattern 'heres how'",
-  "title": "Cyber attacks aren’t slowing down – here’s how Jess Wilson plans to fight back",
-  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTThpV3I5MXRHdFVvWmkyalNUVm54cUpreW1JZXpuVHdxU2dzOTJFY1VpMkZIeDlXOEtKMDRhQjRLeFM0ellJcXctYmQ2RjBUeURmaGVOZGpEcDd0UnphSFdWc0txRTBOcENVNDNzeWFURWxNc0hYTzZfTllhRmxOcERSSDVlUFVqdHJTdEdackJobmVLY3UzalQxak42MUgxdVdaLXE5d09WbnlvekZrWWlEcGdsQlZPY2M2R1pzNExrVGRoUDEwWTFya0RCcVdkQ2lRa3dVOE5NdG1TanFaNHhJWEJlN2RWT3pRX2ppRjM5bncyUWxLd1JnZEhKX2d2RnQzd0tqMkNuaDRWR1E?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Orange offered hosting rights for 2027 Koori Knockout, but council staff recommend offer be rejected",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEhnQUMzUXRTaXdLeVRJTWFfTHR6M2VhekpGUlgyZFZ2ZVVMSFlWeEFzekktalBrQjFidGhxQ3JzVXdOVVNTWWtXazFHa1kyM1h6VWRzWnVoWGYyOHdCVzRSWHJTYlBpX0xmUUIyM3JuM2FnUUFFa3R5elJnb3BreGQxUDBIeEo4eEdlXy1RZTh2b1ltYWN6aElBT2E0VFBndVN3Rw?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "skip pattern 'sponsored'",
-  "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1ZnMjk5OFV6Ni1WUHF4bmpxWVYyLUFqTEluV2lPUElZdEswcmx4TEloUGJ1VGRHRmlTMWFLaW1pMHJjd19XNzN0dno1TjAzaklSYlF1elJrdHlDbWtIXzZxdTJ1ZEhHVUpsU0szMXdNVlBRalk4SHAtSlNpQjljcjZ2ZFJkWnl0aTQ5VzBzODZ6Tzl2SnZraHVKX21RZ245alU1cUk1RWpMTXB2MGc?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "AI scams target Australian Christmas shoppers & firms",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaUVRb2J2UkkxZUNwcDZZNFVweXpGSER2VXMySHp0cXZxMWlYOVdydWM2RW5sRVUtS3VyaGtsWV9CcG1fWDRjRVZpVXd1ODlnV1Blb3l1X0VYQ0h6UWczdE9zdlZOWTgtMlU5a0NKSlVHd3Q4U1lKRy1lTHhya1pZMkNBdVVKcHNDQXFfbThLTQ?oc=5"
- },
- {
-  "date": "2026-12-13",
-  "decision": "attach",
-  "rule": "repeat coverage of Monash IVF",
-  "title": "Monash IVF treatment records published to dark web",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2FKVkFXQ0FfRVpRUkN6S2dJQV9MOFRmVy1ScjN5MHF6MWhBbjhwSWg5UHMtcy1USWdjYkdvYzZ3S0ZDR2g3N180amRSYjdDS09IZEtmazdkY3dHVnRNQWx1aEtaUzA0TG1kVk1HVEhSV2dBTE1NUFhEQjNieUo1RVBQZ3Q4Zlc5WUxxVUZsbXBDbFUz?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Australia marks anniversary of deadly Bondi shooting as lifeguards raise their oars in tribute",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORmhTcGE3SjdreVY1RTdWWXJRTmp1WWdJVzlUMXUwUjR4QmtqZEZHcDJPaXBSR0VOUFBqNEdMSmZSNEwwb0VzSzBjS2lkSF9VZHBUZ3BkV205a0NkdlhGeTVTWXI5d05DTXM5aHBnbi1RZnU2aW5HWGpRYVVxZXBHVldrZlowcnNidzRIdjg4YUMteDQ?oc=5"
- },
- {
-  "date": "2026-12-13",
-  "decision": "skip",
-  "rule": "skip pattern 'explained'",
-  "title": "Global companies hit by cyberattacks: AI effect, third-party risks explained | Khaleej Times - newspaper",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTzVmY0RRVk83aUJWcERaR3lfLTVZX0g5U3ZCbkc4RXlXUnFRd01KTlV3RWM0SGxXVkRGX3dIZzRvQThwbFcwYVR0RmIweWVFQ1dKSXlDeTJTbTRDTTJ4Wmh2S0FmcGNlN0xtbnZYektIYkptNDhicmlFeVpaVU9MeWd5cU9iUjluckUtY1lyNGhFTDFVT0JhQkpDZk92X09aU0F5UTcwVmc4bnAwd2xwbkFnM0YzUVdBclNmaTlvOEY4aXJkdWw1Tg?oc=5"
- },
- {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "skip pattern 'how to'",
-  "title": "WhatsApp Is Locking Out Old iPhones: How to Check Yours (and Your Parents') Before Christmas",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3BqR0ZGWi0tVVhSTHBtNndrNUxYelNjT3d0YnNhQ01RYUtBZ0FUakNvTEUtalUwQlhpdXVMdXM5eVZKcXJzSzVidnFFVWNDOTdTZWc3MmRZT3N5dTROaFgzXzZ4Yng5TXZXMURhMmhsZlpMU1BLZ3dSTnhEcjV6dlJR?oc=5"
- },
- {
-  "date": "2026-12-15",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Russian Crypto-Mixer Operators Fight U.S. Extradition in Australia",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ld2g1ZlhzOV8zNVFKUnJjRnIwSmV6SHZTUnZqVjhCZ0Q2al9jRkpIcHRxUkU2cmRJX21SYWJ2cmVmem9iS1BVaXVBSE1fblZkMENmQWluVGRFVGs?oc=5"
- },
- {
-  "date": "2026-12-15",
-  "decision": "skip",
-  "rule": "skip pattern 'should you'",
-  "title": "Cyberattacks Are Rising. Should You Keep Cash at Home?",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDRVVEh1amJQMEVqemVZSXEzYmJpMDJFWWE0R19JdzlVeXVFTlRSeWROODluZTA1NmVrSG1Qdzc0T09QbnpGTkJmZ1JabjRnQUxjem1odlBIQXNydjQwOERXaGU3RG81RjBHS3J4U3NTaTlQVDlrN3lZWjVLSTUybE1kQXF6UG1tY3RN?oc=5"
- },
- {
-  "date": "2026-12-15",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Operators Fight Extradition in Australian Crypto Case",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXpyTGJISFZLVVZYTTlRNV9BSnA4MW5Kd3ZMLU9lbjlGRmo5dVhRTVFldzV6cjJJalB3bXNBdHpSc3JoNnVlRFMtT1N1SXlsU1dlYjhoNWVoZTl0dzlLcmtoNS1XUmZ5SWl4TDBQTTlkUjBhdXRkSkNUXzRMYmstb3l3?oc=5"
- },
- {
   "date": "2026-10-21",
   "decision": "skip",
   "rule": "no incident word",
@@ -3498,5 +3421,82 @@
   "rule": "skip pattern 'how to'",
   "title": "One Fake IT Call, Thousands of Files Gone: How to Spot the \"Helpful Technician\" Scam at Home and at Work",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zOVNBZV85VGtMd29yVl83akpDZjFRdHVMYk81alhKckQ5UmxnMVVIZHUtLW1TVEt1REpyTElLZzhJUGxjRUhjdkY0b2pVV1NwMy1HbHJ6YVRPVzEzMTg4cFIxWTlQY1IwZUpNOF9sQjNXZw?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "attach",
+  "rule": "repeat coverage of mycar Tyre & Auto",
+  "title": "Mycar Tyre And Auto Hit By Cyber Attack With Customer Names And Partial Payment Details Accessed",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWZfYjVjbTJXaGVNQVpWUUM4YTYzQTZBNnIxRDVhU0lGQXRGNEpveDRZZjhVeUZ3bDlTanY4ejJpV0pXaGNheGxpODB5TThlTGtqZWlVM1Rqd0xPdW9JbXFIT25fdTUxT2h2V0xxVlhuSmZqMXJrcVVZbWMzLTFTSEZsaDY0Qm8ySkcyOTZ4SmVZM28ySnRvc0E1bUZ1a2dnbzBFeTdzaVJNQlppRkFHUzN1NVZ3R2R2VzBuQ1JR?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "The Southern Cross Diary: Australia, New Zealand and the Pacific (Part VII)",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFVWNmVjSHBTeVlQSTcwaXN0UDFERUFuemJvUzl3bFZOT3h4RDdXTi1YdjlReFdtQ0pwSkFXNDV3NnQySG9ZWUFXU0I0YmNrQU41WklLOXJyS09BSFdZdS05LVdvb0d2Qm50UTJ2UmI5UWZZYTBpbG1BcXB0NmNaOGZWVXEzaVpWVG11c2NUQjU0Rmh6bkx3NzR4ZEQ0eVM5a0NaVmotZ19jUQ?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "attach",
+  "rule": "repeat coverage of mycar Tyre & Auto",
+  "title": "‘Quite scary’: Details stolen in mycar hack",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUThJRnBEVlFzVWREY2xfLW5XSER1RktIbWdFbk1yYVhobjI1MDhlRkQybW1vRTV4aFUtQktBdE5SbENSNUZLTG9QLXRmbG5NWi1PaWdZTE9oQm1uZ0dGNndKcWVfeG9YM0hGZjUzNzR6b2NBMWNxR3N4VkZXYkRraFJ5emNROEk5d2tMX0RoYXJtcEFYMko4Ym1KSm5KaG5HZWNnRElGN29QS1NlajNGM05yenNlNWFCOUYwN3lMSXREdFlUYUZqZ3gtOWdFdnRFYURONU55Z01ldXh3NU1pWElkMFhBTHJ6bkhsby16UjZBT2w5YVdnSEN2T0t0ZFVRM2xHNUZ6Y9IBjAJBVV95cUxNaUh4V3BVcXZ2d2pCek1COGV2VHNrR09QMTU0dmE1aHkyclotYzI5Y29IQnpSU01DaWpMM042dkhZdWVBSlFWNHczazNnN0tYbWl3eWYxMjN2Zlh0UFBlMGdSdHFMdXFuV29oZjBjWEdFMGRDem9PdnlRVHZURklwTDR2VFBpS0xNZmdIak9fdThjS2F5d0V4MUVSMDFaX2plTnZRSDlLSXFFNlFiRHZsdXlWMzJpNDV5d2w5ZUZIVUZaV1ZOdnlPQnplMFZVOWZmaXhvQXQtNTVhM1VJTmljUkpVajhjMDJkWGRxejJlX1UxMTVSMDdIanhycGNzY25IVFc1a3lsMGpvMDdD?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "attach",
+  "rule": "repeat coverage of CommSec",
+  "title": "CommSec international clients’ IDs stolen in third-party vendor hack",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWTlGZkFNUXNSRDhic3hSNXJSNkdJN0huVmhyQTUzZGcwLXdTQVNfUkJCVENidE1PYmhiV3B1Zk1JX0Y0RnRYeEFFOGNha2QtcnFVanJqeThETFlGRHB2Y01jTFNtTlIzQVpZcWtVWHc2YUozeDZUM1V4T0FQUV9pQUxTSW1JQWlDcmxSN3dFLWF5VWtLSUhKVTBxOTNkUGt5STJJQ00zTlRMRjdqblR0bFNjMXpXVlZNcDQtbHhZV2NEZlVEWGxQRFFYVm4?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "attach",
+  "rule": "repeat coverage of mycar Tyre & Auto",
+  "title": "Were my card details stolen in the mycar data breach? Partial numbers and expiry dates, not full cards",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORndDazlEcnd3aXRqNmFSQUZ6cmNaWXRBOTJjVVZYUzk4TDh3M0lFRF9fdVZzZGdVX1dGVTVNMEpxa1owc3dIOGpUdGV2SGE3RmtZS3NMdVN3UnJzWmNIR3cwTFkzUDVOQThiaXh4QXZOZVJGR2JHa1FNWENKeVRvRnp4XzBndnBZWTRDMi1mWEkxUUNzMFExdmxrY2psYktmMmlZ?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Are you hoarding too much data? Regulator warns big business",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV1hSNmN6SV84VUxLRzI1ZV8xTUhPc1VZNV9sdVViOVpDT2p0a1NXTVpUeVJ2eDVLTUJfWElwVVVyTlE1Mmo4ZjZwVEFtd2cxMHh6MVB2ZFVKeGFDMGp4N3NYUU5aSWxnSWZEeVV5ejM5X0RXNmx2Z2JIRW1uSFUzdjBhTk1PdmYxcDhmY1hiSXREcXZGbTB4RnJPQ0dnT3VZZWtfaHF4MHNZTnFqMEtTTlFrLUhwUVFVVkNLdlZiX29DeGctQnhQME41TnJfMXJZMzk2NnFmOU54MUR1bm03R1lYdGc2UQ?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Commonwealth Bank warning after tradie sent $100,000 property payment to scammer",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeGJfaXp0d2lOank2OG9oLUQ3Rl9jb3c0aThvZ3hqUkNLSkNvbF93a2c5ODVlek5oS1FWMUZaVzItdEUzbXA2SHZwWUtzU0g0TEpIWE12bWRNdXFDcHFTMUhRT0gtUlE4VUYyZnJicEtlOTV4RG1MSTdjd25xWGtNR2syN0FELV9yN1k0QjdNSnA3SHE2ak5pc3RWdVFLSlEzWER1aW9RcEVDOEN5bk41Y3pxSkJLNEcyb3BDTGRBOEYtOVh3VEE?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "attach",
+  "rule": "repeat coverage of Peter Alexander",
+  "title": "Peter Alexander suffers cyber attack with customer data breached",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjdQQ25jVG1leDA4LWp1c2FuMFBrb1BzUmJNUXBhWHd3akRkM24wN1FpRjNCVlZNOE5iRXlZX0FEUkxWS09pRmNWOVJTNDhXODhlcEZBSkpGc3NPdjZGV3REanc1X0xfZ0o5d2h6R3h4SXl4endMaVZNbjh4WXk4TkNVWkhZMGk4aG5mVzYzQndPcVhuaFlkVkxKZ3BVT2R2OGc2QU1SSXJNSEJ3cEFRLTRudENiaUpUeXJ3WEZZcFprLUJXYTU0QVRNMVc4blNfUElZSVpBMWcwVF9s0gHiAUFVX3lxTE1CMzItTHJYZVhzcW1Va2VQTXhCbURjbERQVk5lRWxxTWFDZ1JrNHh6dFFlT2Y4TVVVY0oyZFQ2UWpFbWI0T1p2T0p2SkZ6ZW9BMW5HN1NjQnRvOW01T1l1bG5GY0ZpUkdGZEFWQXU3Mld6WXdaS1VoMF92T1BJOUJGSi1GWWwxVTE2WlhyS1Yxb2hPdlI3R19ZSldEcDg2US1DempkSGFRYUY4T2UzS0g3MFFtUjdiZEsyWE5jemR4c2RxSWJ0ZmVCQURpeW9ycjJ6YWtyNEZwb0pyVXlVY013b0E?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "‘Screws loose’: Ex-senator’s shock 9/11 claim",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeGM4RDE1Ym5Hb0tSSkhjR2FjV3ZadzJjVXhlcC1pbTBhUlhSazRiSWYyRzNZUF92TzMyUnp1aWd0TWZ1SGpDRTYtbzE2ZGVfcWppRnFvcG5YOENuOTVBNlp1R2hleUNoWkwwcUJuOWQyUC1wcHJ5VEhxQ2JqOGdxQ2pSOEJFcWlYVk5ZaUd4ZjNpYllLVHcwNzM1TXhtX09EekhJYU5icmsxY0QzM1YwUlp0endSTmxudl9Bb1gxaVd4b1pEbE5ad3kyME9qOWp5VXl5RHY3d3FHYjMxbENJ0gHkAUFVX3lxTE95YnBSYmZnbUZEUEc2RWVZX1J3WEhzYk5kQnAxejdEejY0MmVjRFBUa3hfbzlWcjR5WHA4RXkxT01VX0U4cV9HWmtpNzd6Rnp6S19HTUhHUUlUdGxBWS1DTjFHMHM1eUI1d2ZwYTNZRnJrSDZTemJoWTNFX2pZeTRFbUd1ZzJReDNSam11WFhxeG4wQzlhVlZnS1hzVW9PYS1IMjc1Vlh4RjdaNlBjZnZlclJPWmVONFJwN3hTUzlkMnNPRC13cGpGNXF6WXVHdDh4dHJfT1A5M0lZekNjb1ZONS1meg?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "skip",
+  "rule": "skip pattern 'should you'",
+  "title": "Your bank reports a cyberattack: Should you withdraw all your money? Know these 3 threats before you panic",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONVF3eTg0RmNKSGhLWHBUQW1TZ2c1Y0U4TDBxMXhiXzJoWTJDZkRkTlJXQTRWQTdZVHYtNkJJcUFobkMtaGNFbEdFOHlmWm1FMWY1WjdwR0dCc3pob0I0eC1KS1ZiQWFaUktNM21TQlhLb1dhVmpJT255R2ctWVNmNXN2c0lxM1B6MnZQOWFFem9ZRGtWSTBhS1ROalFreVFlR0ExODN5R1ZPSzJkallWUVYySEVjX3pyNVZjT1VwUWVyR3JmcWFLVU1RRmExY0x3cEZHVEpXU2RHZnJ0X3NmMlJCY2VBU1JMRktyVNIB8gFBVV95cUxPX2hjN0o3MXBncE9LOFNKWVZ4b2tKVVFzbVNYUXVGWWFIZG0tZm1oZjA2czloa1M4eGdKMjR3R2ZGVTVXYlIzR0RkbnZSRXBZWkpXcklxMEFRdldUZnNSNDBGVDA5UmcyOE1BUko0TUlGYVBUemM4Y1VydUNkNDM5ZW0ydEhFLVc4ckVVb0NRTXd3WExfa2U2Q3pTenBBS1pkeVRfa0ViOFluZEVhd1o3Q0N3YTNxWWJtZ0NIdEFyekEzQzlvNDlWZnkyUERIbTlocVRrUFJqQVhvb241eVNfWHV5ZzJjMnlZT3pKVXlzSXlOQQ?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "NSA identifies vulnerable&#160;cryptographic algorithms",
+  "url": "https://www.itnews.com.au/news/nsa-identifies-vulnerablecryptographic-algorithms-631301?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
  }
 ]
