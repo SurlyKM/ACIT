@@ -1,33 +1,5 @@
 [
  {
-  "date": "2026-10-21",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Next Steps to improve Australia’s settlement and integration of refugees",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1VhNk5JT0VCVlFHejVHLWV5WmNzb2xJZzZSUDMzRjZOVVllYV90NWpDa0hyOGVqdkp2SThFMjJaWTBIRVlYMDBDUjYwOHBqdVVTczM1T0FPZnhpZXBMcWlaNk9IQmktY09ySEJjb2RKMzEtcVdlLWhXMU1Fdjh5cjB0Mno5YjMzcUxWaTBUMXZGb19hdTFDNjVsdlNBMUxtQ0E?oc=5"
- },
- {
-  "date": "2026-10-22",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Australian Signals Directorate hit by critical software security flaw",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjFReS00endFUm9mdkNVYjl5SVBaU0owbzdNMEdud0FMM3lGNlNrSUVwQjFIc2pSSmlDMy1oMnV3clRtRTNrc3NNaWY4QjlWajRieFh6NUxHa1Q5aWdzNlNGSmtFbzBiTl9EVDBxTGF6ZTBrTmJPMmpkcHNVOGhrZ1VyNGRWVENQX0s4N2NodlRfNk5WT0JKbmo5Tkw5TEo1SWc?oc=5"
- },
- {
-  "date": "2026-10-22",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "PHP update: Why are so many websites down and when will they return?",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTk5UUEpJZnBzamkxTW1EX2tmQTRUc1VCYUczSE9SYzBSdm0xd2dwbENGVnplMFg0RHhyMGZfc3ZHTjV6clRXTFRGU1VGLW93UXF6TmVDTUhqMkp0dGZ6YnlLZ085SHpRNnd1T2I4bldrSnFtYTFGMElRMGdKRlZqTTZoUWoxV3lKTk9JSlZzMDE3eHlFTy1QbW56UFNieTQ3ZGpIOG9NeEI4TzU1SjUyeGlXVmhLeUJIS2VhTQ?oc=5"
- },
- {
-  "date": "2026-12-08",
-  "decision": "attach",
-  "rule": "repeat coverage of Australia Post",
-  "title": "Australia Post discloses cyber attack, employee and customer data compromised",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZy1rODBpVGlsMmtKbkExTXhFNWlLQmZLbGd4RzBOdXF5TnFKTFJzU19rUXUtUE5DbUpZQVhDUzk5OWh0NUJoNlE5UUNicGQzLURsUThFbmhBUWhFQnpxQWhrak1ydHR2TE1Ub1A5bnZiLXNhODVUTnlfWnVWWGxPa1FZdU9oaUJWRUdqRmRydnVJdlZGd3RQUEFRMzR5NkpoTkFyLXN5bGhWanU5Yy1JM2NIVU1Yb195UG5IWVBSQQ?oc=5"
- },
- {
   "date": "2026-12-14",
   "decision": "skip",
   "rule": "skip pattern 'how to'",
@@ -3498,5 +3470,33 @@
   "rule": "no incident word",
   "title": "NSA identifies vulnerable&#160;cryptographic algorithms",
   "url": "https://www.itnews.com.au/news/nsa-identifies-vulnerablecryptographic-algorithms-631301?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "attach",
+  "rule": "repeat coverage of Chemist Warehouse",
+  "title": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZLWQxNmYyUE44UFRTWE9ReE1MZWNEaERXZTdsbkljTUpibUkzQTFmclJBbHlJdVNQOU4wRml3TnFCUTdjMkdyTjJ1b2JXenAxU0pqVXpCZlRGR2lTMWZDOHdjMWEtaWFVT2FtMA?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "attach",
+  "rule": "repeat coverage of Chemist Warehouse",
+  "title": "Chemist Warehouse says customer data accessed in cyber-attack, takes website offline",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeTNwUUh3Ti1yTThTRjFiU3k2RmVPeTg2T2dUb0JHYzA3OE5KYzkxTFJUSkFJbi1KeWVtVFo1WXVCZVNBSUFvSHJQNHZwQzZLZlNYTFNieENjdEIzQnBoVzk5V0YyaERfMWVsd1dtY3BLUzRfTTB4MnhEd3VDN2twU0d1cFdjaXpWbGt5RzJBZlRSdlRGU1RvLTFSekhZSnF1?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "attach",
+  "rule": "repeat coverage of Chemist Warehouse",
+  "title": "Chemist Warehouse hit by cyber attack as website gets taken down",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVRwSUZDZ1ltUzNvdTQ5Q0NxR1VxT2xBSzZndnhrLU1vV3RURXJCYUJqVGp2X2NaZFBIWW13dVh4ZUxzRnhoY3NvWTlxY0x4NklESVdrOTlzM0FDSXh1b2NNMGlCS3NhbTdYSjZGVXhDR0tkM1pWdTBkZkJHNGlySUF0SmoyeXh4Um8tc2R0NkI2Y21EVlZPNmJhMnR2d3dlOWcwS21hdko5WmpUbGtYeEc5SkV2SGhEUkVaeFRjdW54WjBvU1hZcXU2Z3I0dldVYmFibWlrQjNIZEVR0gHiAUFVX3lxTE93OHdibVBBZnlHWWpzYllZVnBKTktSenlfby0zQTRrd0V2OF8wWjFFR01va3VOVHp6bDhBUWtjU2RTVm5XdDJ1emVzSEpMNnhXTHk3LTFrWmQwd2kwcURUamp0WVpQYXYxN3BtdjFEZHRTU1VjNktza1JrYl9WdkdKZ3VkdDNMbjJjUVozRnFKSFdZLVdrSmRxN29vMFlVWTVoNzRxVzFRVG9qdWFtVHliY3hEWkoxMnRMa1ZDUmw0SmRycEg2ZjRESVY5N1p3UmpjbXRfeWJpU19NNDB6YVVKM0E?oc=5"
+ },
+ {
+  "date": "2027-01-02",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Woolworths Needs Until the End of January: How Long Would It Take You to Get Your Files Back?",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelM0OWlDTG1xRVJvVTgzNlNub2NrTXdaTHRGeGZqTDNja1lFWVpiMkZwOUY2NXo5X29pYTZHcWNoZ2g5SEM5RnFWTTRmWVdOV0hhaVgtNjhabjAyRXgzSDN4NTJIUlNsN2hDWTlNQTduUzNlWVJCbWpfMWVzdWw1U1JOVHN4WWpiWFp1aDMyd2w?oc=5"
  }
 ]

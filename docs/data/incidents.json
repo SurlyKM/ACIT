@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T16:27:40+00:00",
+  "updated": "2027-01-02T00:57:02+00:00",
   "start_date": "2026-10-01",
   "default_view_start": "2026-12-01",
   "population": {
@@ -9,17 +9,17 @@
    "source": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
   },
   "incident_count": 302,
-  "source_count": 2196,
+  "source_count": 2205,
   "pipeline": {
-   "articles_processed": 2321,
-   "duplicates_skipped": 14054,
-   "prefilter_skipped": 422,
-   "prefilter_attached": 211
+   "articles_processed": 2328,
+   "duplicates_skipped": 14280,
+   "prefilter_skipped": 423,
+   "prefilter_attached": 214
   },
   "source_health": {
    "Google News": {
     "ok": true,
-    "items": 155
+    "items": 154
    },
    "ASX announcements": {
     "ok": true,
@@ -43,7 +43,7 @@
    },
    "Assured breach tracker": {
     "ok": true,
-    "items": 1
+    "items": 0
    },
    "Ironsights breach feed": {
     "ok": true,
@@ -354,6 +354,51 @@
      "date": "2027-01-01",
      "primary": false,
      "note": "Confirmed data breach; website taken offline."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZLWQxNmYyUE44UFRTWE9ReE1MZWNEaERXZTdsbkljTUpibUkzQTFmclJBbHlJdVNQOU4wRml3TnFCUTdjMkdyTjJ1b2JXenAxU0pqVXpCZlRGR2lTMWZDOHdjMWEtaWFVT2FtMA?oc=5",
+     "outlet": "Beinsure",
+     "title": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand",
+     "date": "2027-01-01",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeTNwUUh3Ti1yTThTRjFiU3k2RmVPeTg2T2dUb0JHYzA3OE5KYzkxTFJUSkFJbi1KeWVtVFo1WXVCZVNBSUFvSHJQNHZwQzZLZlNYTFNieENjdEIzQnBoVzk5V0YyaERfMWVsd1dtY3BLUzRfTTB4MnhEd3VDN2twU0d1cFdjaXpWbGt5RzJBZlRSdlRGU1RvLTFSekhZSnF1?oc=5",
+     "outlet": "dukagjini.com",
+     "title": "Chemist Warehouse says customer data accessed in cyber-attack, takes website offline",
+     "date": "2027-01-01",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVRwSUZDZ1ltUzNvdTQ5Q0NxR1VxT2xBSzZndnhrLU1vV3RURXJCYUJqVGp2X2NaZFBIWW13dVh4ZUxzRnhoY3NvWTlxY0x4NklESVdrOTlzM0FDSXh1b2NNMGlCS3NhbTdYSjZGVXhDR0tkM1pWdTBkZkJHNGlySUF0SmoyeXh4Um8tc2R0NkI2Y21EVlZPNmJhMnR2d3dlOWcwS21hdko5WmpUbGtYeEc5SkV2SGhEUkVaeFRjdW54WjBvU1hZcXU2Z3I0dldVYmFibWlrQjNIZEVR0gHiAUFVX3lxTE93OHdibVBBZnlHWWpzYllZVnBKTktSenlfby0zQTRrd0V2OF8wWjFFR01va3VOVHp6bDhBUWtjU2RTVm5XdDJ1emVzSEpMNnhXTHk3LTFrWmQwd2kwcURUamp0WVpQYXYxN3BtdjFEZHRTU1VjNktza1JrYl9WdkdKZ3VkdDNMbjJjUVozRnFKSFdZLVdrSmRxN29vMFlVWTVoNzRxVzFRVG9qdWFtVHliY3hEWkoxMnRMa1ZDUmw0SmRycEg2ZjRESVY5N1p3UmpjbXRfeWJpU19NNDB6YVVKM0E?oc=5",
+     "outlet": "News24",
+     "title": "Chemist Warehouse hit by cyber attack as website gets taken down",
+     "date": "2027-01-01",
+     "primary": false
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM3ZLeUgtVk1hSF9JU0pTRVQ0bl9ReUZGb2lVY1I4X2xMb0RnRDBNSlMyTk56NFg3M1B6SlZYdjFzMmtHOHNSYUNhOHI1WnVYVWUzaEhWMDdqei10Y282VGdPQjBSZ0pFSVJWdVEyaUNqUVYwbFhXLTZJUVVsN3ZJRw?oc=5",
+     "outlet": "The 420.in",
+     "title": "Chemist Warehouse cyberattack exposes data of 4,300 customers; website taken offline",
+     "date": "2027-01-01",
+     "primary": false,
+     "note": "Reported cyberattack exposed data of 4,300 customers; website taken offline."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclprWE5tYUtyYXM3UU00c0FSMWZiTjlLUllWTUtfQ3k2c1NYTE5QVVBVMzFzZkNLOE1GNTFRRXllZVktWVNxaUxHZEt0VnJ3LTFhYS11NVRFT0lhNllQeWtBQzZRV3dNRTFkWEUxdW9tTTRCaFF5THlUNVdIM25wZDNNZ2piMWE1YnVjTWVQajF1Zw?oc=5",
+     "outlet": "The Next Web",
+     "title": "Chemist Warehouse data breach hits about 4,300 online customers",
+     "date": "2027-01-01",
+     "primary": false,
+     "note": "Breach reported affecting about 4,300 online customers; no other details available"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczczZGw2MFpuN3RzSDJiX0JiTDRNNDYyOEgyVkpqRUJmdWI5Y2Q1cnVFWV8yY1A0QWp4d2NyMmtEWUgwblR6enhGZ2JpWXY0Skg4SDA1cE5zemZwaTZXZ1JmTDhVTHZPU05jdDNqYVJ4UDJ3QXdOV0lwUUFNRWwtc21rUmRtS0FaQUxDbjNDYmZHYVRzcHBzY213?oc=5",
+     "outlet": "Gizmo Times",
+     "title": "Chemist Warehouse confirms data breach affecting around 4,300 customers in Australia and New Zealand",
+     "date": "2027-01-01",
+     "primary": false,
+     "note": "Breach confirmed; around 4,300 customers in Australia and New Zealand affected."
     }
    ]
   },
@@ -555,6 +600,14 @@
      "date": "2027-01-01",
      "primary": false,
      "note": "Headline only; reports hackers hit this retailer alongside two others."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzVVXzcxQ3RyNEw0RzktWXFHaVRWYWFvVlFxYTVsVG5vR0VsTllFUzlsVDNQcGVqeEx1MFpXZmFaYWJLZ1VFY3cyT0poNXJ6NGNlOHdkQzlSWTVwM0tWM0gwcFd0bnI2UTUzOG1nc2ZXODZ4b2ZUSzNyakcwV2ZDbHd0bDIyUk4zQkFUN0xtMEZIVjNMWng4dHNnVU9Mdw?oc=5",
+     "outlet": "Gizmo Times",
+     "title": "Smiggle and Peter Alexander notify customers in Australia and New Zealand of data breaches",
+     "date": "2027-01-01",
+     "primary": false,
+     "note": "Notifying customers in Australia and New Zealand of a data breach."
     }
    ]
   },
@@ -670,6 +723,14 @@
      "date": "2027-01-01",
      "primary": false,
      "note": "Headline only; reports hackers hit this retailer alongside two others."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzVVXzcxQ3RyNEw0RzktWXFHaVRWYWFvVlFxYTVsVG5vR0VsTllFUzlsVDNQcGVqeEx1MFpXZmFaYWJLZ1VFY3cyT0poNXJ6NGNlOHdkQzlSWTVwM0tWM0gwcFd0bnI2UTUzOG1nc2ZXODZ4b2ZUSzNyakcwV2ZDbHd0bDIyUk4zQkFUN0xtMEZIVjNMWng4dHNnVU9Mdw?oc=5",
+     "outlet": "Gizmo Times",
+     "title": "Smiggle and Peter Alexander notify customers in Australia and New Zealand of data breaches",
+     "date": "2027-01-01",
+     "primary": false,
+     "note": "Notifying customers in Australia and New Zealand of a data breach."
     }
    ]
   },
@@ -30679,6 +30740,14 @@
      "date": "2027-01-01",
      "primary": false,
      "note": "Reported major data breach; sales hit estimated at AU$1 billion."
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd3pIVVFWX3FxRE1pWFZUTFE1UU40cnhoN3JrMU9rTGQ1el9PRmVGaTJxSHRxSVV6Z1pMd0diQmJkLXRzY2ZzZEdMQjRSSnNtZHpiUjJIc0FWNnBQNEI4bHViNkNtNHZmUlI0ekdYdVhlSFVKcjZ6YmRnSDNKVmhNSmlPdU9FbmlGMDdJ?oc=5",
+     "outlet": "Mirage News",
+     "title": "Woolworths Posts $1 billion in Cyber Attack Loss",
+     "date": "2027-01-01",
+     "primary": false,
+     "note": "Reported cyber attack cost of about $1 billion; only headline available."
     }
    ],
    "milestones": [
