@@ -1,75 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "decision": "skip",
-  "rule": "skip pattern 'how to'",
-  "title": "Making sense of cyber headlines: scams to watch for and how to protect yourself",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLS1IWEc1Yi04WlBEbjVaUDRHNXJxcTNRbHIxdENSV0ppZDdaM1ZzQUlzb1ZpaklOOEdHdHN1TDdlSWZOMFM3bDQ1ZUZ5enZyYnZyS3BldWFtREVrN0FkclZzbm9DSWtMTmZuTjgwVUgxVWRSNnM5VWNFSXNyZ25FRWZ2aG1WY1I4a25RUGdENC1VRUhDd1RJdU9nMkNaXzZNclFYRXZMcVRtY3VuNXZ4UDVxSXJLdWs?oc=5"
- },
- {
-  "date": "2026-12-11",
-  "decision": "attach",
-  "rule": "repeat coverage of Bunnings",
-  "title": "Australian Shares End Sharply Lower; Cybersecurity Incidents Continue With Breach at Wesfarmers",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaUFDblpQTDIzLURIWW85TkkxMW9sblBwRUg5QjFHRkdoX09KNGZMQmRSeFEtSllCeFV1LWs5SE5TWlNXRHgxSkV0eUlUYnhhTVFmM2RnbERzZXRXbHF5NVJzSUN1SE5qNnF2ajYxdkZzTWYydWhKbEt2QU9PSnhfZzNiVUlxcGJaR2l5ZQ?oc=5"
- },
- {
-  "date": "2026-12-11",
-  "decision": "attach",
-  "rule": "repeat coverage of David Jones",
-  "title": "David Jones customer details hacked",
-  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOaGNQcHE2NHc2X1VPX00tTE84a3pZVWNMQjB6UHBSZVV5bURPdkJ3SDBoZjBfMXFLZnJSZ1lldXNueG1kQi1lQ0QtSWFzOVhyVHA4VVdlVTZVSHlsRlQxZ2FEMktlWl9SU0g0UFhUeVVvSlludjNPSDRFWnZsZkhRR0xGY1kyMnpDcXY4VzdZdXJoSENHYW1QRGFWN0E4cHRkTlozcTVJS3JUd2FGWDZwNThLZjl2bTlfMEFQalNVN1IxV1luRTVhc2xfbkdaaVVDVnlDYzdBOUl1bTg2dFpSNG1UY3FPaVJQSUt1dU1HWmpXQjN1d0ttOGttU1k2ZzZwa0QwSkpobENiTWhwQjVLUnNOTF9TLWfSAZwCQVVfeXFMTlV5d3RwZzQyMF9fOEZWdFBNanRGb0ZNc1FoV3hSdkpDTEFMZ1lhMUdqZnNWaS1YUzVPYmNqX3ViNzAtcmZhNGNMdGZkTjVndTJ4Rm5DY1JuYXVuRmxEV0M4WF8xQ3dzcWZ2Skpjbk1BNjNTVThiUVRfdDNQazQwVVhBWm9kNXlxdXkxTnNyLXIxcjhibFlmVFQzVmNRbWNraGlVX0ZpblZCZ1AtQlZ4TmFscmwzWG5aRjIyRi1DUXY3bEVHMkh0WTFxY0VWc0pWR3R3MEZma3pTRkxoV2FKOWdxMVMxRjJrQ3lmZzdZS0lnM2t6QlV4ZzUxYUZyWjdObXRYNjFBS1I2eXR0NEg3T3lnUG1fZHBkdWlRRTg?oc=5"
- },
- {
-  "date": "2026-11-26",
-  "decision": "attach",
-  "rule": "repeat coverage of Flight Centre Travel Group",
-  "title": "Passport information may have been exposed in Flight Centre cyber incident",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ29FbGFxWXFiVV9rU25zdjdhdG0xSGVHdTVvZFV0bENpNkF0Mi1LcDBpVzd3SzhjYk9hMlBublB4VG0xakNIRGhYcGJuVnFkcmcxMHNwdjljZ1V1RGRuOFNjajB5MFBKYjFlN1ZpTHVmSzFwcGoybkJxR2lwZGlKejJLdTljdTRUekVsU2xTYlpUZG9JYWZsZzJYZHMzWVpzVUE?oc=5"
- },
- {
-  "date": "2026-11-03",
-  "decision": "attach",
-  "rule": "repeat coverage of NSW Health",
-  "title": "Cybersecurity breach at NSW Health declared 'major incident'",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlprYTFMV2c5elRudzVVRXRQbWdLdGxlbFBiU1dKcTBMMGxlTlFKNl9WZnJpVmhHMEhxcDU3a28xQlQwNzBhcnFpckM5OVF1cmxQUk5hd29xNGttdW1wcVpTeVJqdjNOSE01ZS1UVV9xOWhCdENrY1FMWVo1YlhQbjBxdHk3VjRLSVNkQ0JxRDJsbTFMa0RsX1JyajNWN21zVF9Tb3dpaW1rSXJxekFVVl9EUQ?oc=5"
- },
- {
-  "date": "2026-11-20",
-  "decision": "attach",
-  "rule": "repeat coverage of Medicare",
-  "title": "Medicare breach review prompts AI collaboration demand",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOalpudTNnSVRKekRzbU9qcUJhdTZxVFBEakQyX1lKeF9CZHlfVXNZT0VOeXNjeEU4ZXZrd3l6cGthaE9vMGM5dzcyN0h1ZGVvR0llbDlKSVVvX0lGM0xVMFd5ZHprQjVYQXNWcURpcmVxYy1ZMFJmOWtnSkJGZkhmcjFwSXhZanM1cWlkYUlZZ09MLWRNZXQxYg?oc=5"
- },
- {
-  "date": "2026-11-22",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Australia spy chief warns of data centre, AI risks: Age",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUS0zNzB0MVBwX1UzY281NGNJcGxRUnl3S01Md1dnblhKaHdfM1pLWkEwOV9UTEo4RXhKSmZRQUp2SktzODkwR2lldzBzVVVGTllrSE5HbVgzNzhjRUpiZy1MY3cySFBLd25SWWpyWWJUZTlmMGdTZVR4NENlLURHcGlnNWRxSjE4ZlZxOU9lZi1BRTRNT3h6OWhNRUJ1Q0dRb0dIbzJCWjEtVzdSRjkzMFhabEpvUkU?oc=5"
- },
- {
-  "date": "2026-11-01",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Five ways you can grow your wealth",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcDZXMHo1cnB5YWFVRjBsWTdkYmxqREI4dmV3UWNZVGtXakZJU3BueEJNLXl6Vy1RV0xiLUdnNWk0bXVKeFlmOVM1d2JXQklTSGhwcFYxOVVuUUV4YnhkUlkxY0lYV05INnRjN3RsZ1dCM1piS2lDZS1ONUJUSl9Dak1oWDJ5dnZkM2lHaVk2RXR5YTNrT0JnT1FubHVsMXFoU3JhUWpoMnc1YzQ?oc=5"
- },
- {
-  "date": "2026-10-25",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Aldi stops mandatory bag checks on shoppers",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbmN4OHFyQTU0UDBLNUlOcnVRTnAxUWd1SkN3NTRMME9MRDF1am91X0VxMWI2QkliLWs3VjZta3hGLUsyNFl1T2t4M1hhQkRNN3cxY2FFZGF2RFBhV21LeEJrb3B0NUFmQ3h0UE9lMDU2eVNSdlVwcnpBLVQyVU1XWnNwWl90d1hRV2VRcXkxbTc2bUNBeTNOTzJCaGpzNmZzcWZnR1BzT1Z4aGNUWFN0bk8zRTFyX1k?oc=5"
- },
- {
-  "date": "2026-10-21",
-  "decision": "skip",
-  "rule": "no incident word",
-  "title": "Calls to ban disposable coffee cups in NSW",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS1BPenQ1M3FDOV9ZbnIyMHlndy1hMnJWTGFLRXNLcU8yZmtvTXFZM2lrOEpUOFRDRFpoS0pPOWdfYmFhYzlsdHVmZUp0SmJJX0V0MFU2NEV1UVhQcGhEZ296NThkbXZ5bkpfZ25BeGVOdjNjVW00ZktnRklwQ0x0OTB3Z2JCeUVrLXhiVHFwTzRIN2FOaFY0US12VHFSN1JWczlPOVY1OHJHUTlMUmRidFN2MDdQdw?oc=5"
- },
- {
   "date": "2026-11-15",
   "decision": "attach",
   "rule": "repeat coverage of Coles",
@@ -3498,5 +3428,75 @@
   "rule": "no incident word",
   "title": "Woolworths Needs Until the End of January: How Long Would It Take You to Get Your Files Back?",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelM0OWlDTG1xRVJvVTgzNlNub2NrTXdaTHRGeGZqTDNja1lFWVpiMkZwOUY2NXo5X29pYTZHcWNoZ2g5SEM5RnFWTTRmWVdOV0hhaVgtNjhabjAyRXgzSDN4NTJIUlNsN2hDWTlNQTduUzNlWVJCbWpfMWVzdWw1U1JOVHN4WWpiWFp1aDMyd2w?oc=5"
+ },
+ {
+  "date": "2027-01-02",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Experts warn of looming threat to millions of Aussies’ bank accounts and private messages",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRllERVRTXy1QWHpGNkFZekxkYmF0U0VEOUJ4QlJhd1FfejVMT2YyZTF5cTVUV1FtbWlrdzJkNXlFUFI3Wjd2MDlncXcySzQ5WWhidUkxa3hSUW5zRkMxbmV5TmtMM0x5a292Z1VTRXRWeDlqZHdTWWFuaXJ3c2p2RXhraWtIT2lJUjVpdHlDYVhKLTNHelNEWWtDai1aNzZmdlRCRnFxOHVLM0tfQV9rXzZwSkJfYjJnNlRSb2ZreUlURi0wX3NwTk5SWdIB0AFBVV95cUxOWDFFb2tSZ0F4U3FtWWxpWVhERlNYRkFEYXZhemNYa0lheGYzN2RKd1d4VlIxcnNYWDhzcFBoVl9CTEFtQ0pPT2FXdGVpN1V0MWpxVzVUZF83aFRET0VwUlJwS1JHUEY1YWd2TFpLWVlXYXY4MjBZc2hhcHNhNWZkZ2FJVjBBTV9Fc21uN1pVMURNRXJfeC05WGlQTmNaOTd0YmR6YnQ1NmtVbk5wMWtvYVYyY2tpZzJtNjVVeFdwMTdqNklnZTZFYzlEdDNNVXJq?oc=5"
+ },
+ {
+  "date": "2027-01-02",
+  "decision": "attach",
+  "rule": "repeat coverage of mycar Tyre & Auto",
+  "title": "Australian car service chain mycar says booking breach may have exposed partial card details",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiQnQtRGFHRTN4R2F1RzdOZFBTUUNVa29sRm5uemVfcW0tMW12anZZMkl5Vmp3RGtSM09vVVF0Nm16WS1VNEhtX3RCWV9PZWEzcjR4b0dVQmFwNVNoZ3c3WHBCMWYzLXBELWZRckcydTgwbG00ZEExODM5WUMzZw?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Woolworths returns online with browse-only site and the source code confirms a rebuild on Shopify",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlBacjRJNVE5SGVLNWJfa05laVNQMzJBcDczZGF0SEMxVGRMYzZ4QTM5SFVIQURCeEJPc3VfOFpBeXhPa25mc095YmtfeWJ6VFBHOTJuWTJvU1dKMWFoNmR5VzE5dU1zaWZUaU14UUlGQnZQSmJ5bkxhYXVRNWNkVGhaaEhTTXJMaHpsOWVfNWRSMk5UT29XWDNnTGdfNF9YVUNCZlFzOElZR2pXazk2bGp1VnR4Q3RhdWlpVg?oc=5"
+ },
+ {
+  "date": "2027-01-02",
+  "decision": "attach",
+  "rule": "repeat coverage of Smiggle",
+  "title": "Smiggle Data Breach Exposes Customer Contact Details",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOajB6STBxUXhkcTNKdm1QUGVsZVZRS002RDVKb0JVZV94SHZTOFZ2dnkyTjFqM2U5SF80S0ZCSXhvMFJBX29obTB2SmR6OHNkRGhpQnk1MGRJQ1NoaVdxWk9yNlU3MmsyeVN5Nmw4WkN2ZnhwY0Z5NlhxWWpoUVRDNnI2ZV84a2ZkcVE?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "skip pattern 'scam warning'",
+  "title": "‘Stop, check, reject’: Major scam warning for 2027",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNakJzaTJpb0otcW93emxwRXF5elROUVVDNHBKRDduMUhYYnhaS1gyWlN1OUQ3YWgzQmtPQzU0dW81SGdBUjMwZ1hqR3lKcl9iWFRIeUZRUXNBaG9CU0VRcEhKMlR2NUJLVGhRLUF6Qmd0SmpDMzNIZDNMQUlnUEQ3RXlOTzJyWHdKWHpDaVFxRGk0dFBGelpMa2s0eTN6RzBFQ1NMU2s4RXo2UDY1akdIQ1BpZk1HbWhod2NuXzhxTXA0UVlOLXNKak9rb0cycS1sMW9FYm9CbXVVaXJyZ2d5YjNTeHYxTFFGd0FoUnpaY2laTlBVT1FkLW5MdjFpM05IcmJNanBOOXNWRFAwZmYyOFV30gGXAkFVX3lxTE54ZnZKbjRNWEROTm1Tb1BualA5SXVlVGROY1UwNGZ6RzlDbnM0TEVSRktNNEoyQWtMcm9FcEI4V1I5VnB4cjNiRDFWcnZVUXNrUE1xUjZWT2h0R1cxd3BLOUVrT3F4bURsck5pbm9xVUNIdjZZQ3BrcXFCa3lsV0FVakJ4UE5IbUpEVEJFVEpMdGtfLXExYndDM2dnYkFLanlGRV9GMF9jNGFDQldjSkJMSjdnZ3VlLXB2OHNPbmQ4TmprR2R3YnNYZWd5b09oWVdIMm04X25fdmJ6UGlJYVlrUENOcVcyMjNFdGh2d2o1eVF5Nmg4TUJ1LTlFOFJ3UGp3SUtIS2FycTQ4VTVJbmRNMkRWdWFibw?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Growing pains: Aussie shares underperform again in 2026",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamRVTVZreHh4T3RaRlJ3azE1RjBRNDVpSHE3RXRjSlI2YXpMQ0NUdWhpUDNIX2tDTHVfLWUxdmpaY1lPREg2SV9fRGhzbzNDMURfREczc3EtTXZlNG9zb19WejVyVG5GcnR5bEc5bUt2RHBYT1FfYlY4TDFVUFhCb2lYYTVJbkZHQWh3STdiTUhrRkhRQzBHZDJHeVBJS0o1ZGRFdXhuVQ?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Can an ailing economy save the Albanese government?",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQei02dXJ3d0E0ZEljT3lIOEhzOHN0NHF6WnZsWTNyaFF4LWxuU25CYnRVYkpmU0M4UTFHZlN1Tll3dExtc1ZQZEdYbG5sTkdKZUVDVHhtWVlFUnREcWhuVE9PRF9BS1ZDMk5QaU9oSEF4TEdYamdnZElBZ0huNkhrVnBneTBCVnQzdXZTb09yRHZ0OHJvcDdCeFUzcXhES25BSHJJ?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Victorious Sydney to Hobart crew to inspire next wave",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWhfUlBxWmkwR0RKZ0JYUExkVjEyTC0ySFJKVUpkWjg3aHlTOFBucjNtVDY0Unp1OEVFZC1ZUl9MRG5KLWtEN0d2eWlQTDNuTVBNNFBJYnFGRFhRVVBrWXgtWnFCZ09kZng1dGVJOUpyNjVOb09IOFNFNXJxOEcyTzliLWlhM0hrOE5od1UwNGhqLWRsZnJQSDlmQWhQMzV2QzdZcXJn?oc=5"
+ },
+ {
+  "date": "2026-12-31",
+  "decision": "attach",
+  "rule": "repeat coverage of CommSec",
+  "title": "Today’s News Headlines: CommSec hit by cyber attack exposing customer data",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLU5SS09IcW1ZYU14WktCY1BsVnRScU1HYW9LQW0yeVhSRktVd3hlZXFpbU5RMmxfbUgwNVB2WmZrQ29pRnl2ZkZnMU1LMHdrdFBtLVZZZjU3cmhmRFBBRTdSMEJoNElQQXFjaWtocDVZSXd1X1RFX1RwcjEtR1Zuckk4RnJpbGZXVFdvMk91VDIzdXBBWTRXalRBcHNQclA1RkhtZVZBNllUeVN2MXdibE5aalBlSmszSmlYcVBNcTE1UFVhaW5BRUtpRE5YT0hWVnRGa011clhkUdIB3wFBVV95cUxOVjVneC1lY0NWbWhBalFscERTOE81aGxXckU1RjBiNWpCLVlXeXZ6MnNIYkF5aWhpRjBjUjFCc0N4dEY0VFFGZnNSMm40X3JNbk16WnFmeFpwd3pFZ2lDZ2YydDlEZVR2bi1kX1FDWnhoU1FHQ1dZems3bXpmVjNiQlBGTkpCWm5uc0tjZWFHdEp6S2phNzZqdkE0a1U5aEZMQlFVa0N4Wm12UVc1OWl2VmxyNnc5c1psWEl4ajROelNvMWZGMTJ3a3JNMWo3LWZubG8zcDYxdnBvcVVpNDg0?oc=5"
+ },
+ {
+  "date": "2027-01-01",
+  "decision": "skip",
+  "rule": "no incident word",
+  "title": "Warning as cyclone threaten to hit Aus",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRk5nLUhqMWZya1JNbnlVZWNUSU5ZVEdVY0FVTUo1dFo4amhtSDdsMXRaYkZCdW9uUG4tc0lpd2RHdHhDM3NjMVVYOExRMm8xd1hxU05JcC1ubFZUdGZSLW1oc09UQk95M3FXUGYzamZ4LXdPZ0NzdERVd251cHJkbU1TT18ycHJwcTMxTWd1RDY3aEhQMF9FSllwX0VfcjN3M0tJTFJTMGh5UmZZbm5FdWpvbHRJeEJyLW5LV1doLWhPWnRERkxyU0tOMDU2VndwclVwQTUtTTgyMG1QX3hPQ3RtaG9ORkpWaGI2cTlwLXl3b2UzRzBGcVNGOGlfN2RDM3c?oc=5"
  }
 ]
